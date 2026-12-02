@@ -1,0 +1,9 @@
+models/
+work/
+video/node_modules/
+video/package-lock.json
+video/parts/
+video/stills/
+video/check/
+video/cues.json
+video/*.wav

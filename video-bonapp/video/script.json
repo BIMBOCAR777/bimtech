@@ -1,0 +1,128 @@
+[
+ {
+  "id": "l1",
+  "scene": 1,
+  "text": "Votre restaurant est débordé ?",
+  "tts": "Votre restaurant est débordé ?",
+  "pause": 0.15
+ },
+ {
+  "id": "l2",
+  "scene": 1,
+  "text": "Des commandes perdues…",
+  "tts": "Des commandes perdues !",
+  "pause": 0.08
+ },
+ {
+  "id": "l3",
+  "scene": 1,
+  "text": "cuisine sous pression…",
+  "tts": "Cuisine sous pression !",
+  "pause": 0.08
+ },
+ {
+  "id": "l4",
+  "scene": 1,
+  "text": "des clients qui attendent !",
+  "tts": "Des clients qui attendent !",
+  "pause": 0.35
+ },
+ {
+  "id": "l5a",
+  "scene": 2,
+  "text": "Stop.",
+  "tts": "Stop !",
+  "pause": 0.32
+ },
+ {
+  "id": "l5b",
+  "scene": 2,
+  "text": "Voici BONAPP !",
+  "tts": "Voici Bon app !",
+  "pause": 0.25
+ },
+ {
+  "id": "l6",
+  "scene": 2,
+  "text": "L'application qui gère votre restaurant, pensée pour le Mali.",
+  "tts": "L'application qui gère votre restaurant, pensée pour le Mali.",
+  "pause": 0.4
+ },
+ {
+  "id": "l7",
+  "scene": 3,
+  "text": "Vos clients scannent le QR code…",
+  "tts": "Vos clients scannent le QR code,",
+  "pause": 0.1
+ },
+ {
+  "id": "l8",
+  "scene": 3,
+  "text": "et commandent depuis leur téléphone, à table ou en livraison.",
+  "tts": "et commandent depuis leur téléphone, à table, ou en livraison.",
+  "pause": 0.4
+ },
+ {
+  "id": "l9",
+  "scene": 4,
+  "text": "En cuisine, la commande arrive en temps réel, avec une alerte sonore.",
+  "tts": "En cuisine, la commande arrive en temps réel, avec une alerte sonore !",
+  "pause": 0.2
+ },
+ {
+  "id": "l10",
+  "scene": 4,
+  "text": "Fini les papiers perdus !",
+  "tts": "Fini les papiers perdus !",
+  "pause": 0.4
+ },
+ {
+  "id": "l11",
+  "scene": 5,
+  "text": "Ventes, menu, tables : vous pilotez tout depuis un seul tableau de bord.",
+  "tts": "Ventes, menu, tables : vous pilotez tout, depuis un seul tableau de bord.",
+  "pause": 0.4
+ },
+ {
+  "id": "l12",
+  "scene": 6,
+  "text": "La connexion coupe ?",
+  "tts": "La connexion coupe ?",
+  "pause": 0.15
+ },
+ {
+  "id": "l13",
+  "scene": 6,
+  "text": "Pas de panique : BONAPP continue de fonctionner.",
+  "tts": "Pas de panique ! Bon app continue de fonctionner.",
+  "pause": 0.4
+ },
+ {
+  "id": "l14",
+  "scene": 7,
+  "text": "Testez BONAPP gratuitement pendant un mois !",
+  "tts": "Testez Bon app gratuitement, pendant un mois !",
+  "pause": 0.15
+ },
+ {
+  "id": "l15",
+  "scene": 7,
+  "text": "Installation et formation offertes.",
+  "tts": "Installation et formation, offertes !",
+  "pause": 0.4
+ },
+ {
+  "id": "l16",
+  "scene": 8,
+  "text": "BONAPP : votre restaurant passe en mode pro.",
+  "tts": "Bon app : votre restaurant passe en mode pro !",
+  "pause": 0.2
+ },
+ {
+  "id": "l17",
+  "scene": 8,
+  "text": "Écrivez-nous vite sur WhatsApp !",
+  "tts": "Écrivez-nous vite sur Ouatsape !",
+  "pause": 0.0
+ }
+]

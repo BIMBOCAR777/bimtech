@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>BonApp — motion design</title>
+<style>
+@font-face{font-family:Brico;font-weight:600;src:url(node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Brico;font-weight:700;src:url(node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Brico;font-weight:800;src:url(node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Int;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Int;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Int;font-weight:700;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Int;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2) format('woff2')}
+:root{
+  --orange:#FF5A1F; --orange2:#FF8A3D; --yellow:#FFC42E; --cream:#FFF4E6; --brown:#1C0F08; --brown2:#2B1810;
+  --red:#E8392B; --green:#1FBF5B; --wa:#25D366; --ink:#1C0F08;
+  --emoji:"Noto Color Emoji";
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Int,system-ui,sans-serif;color:var(--cream);background:var(--brown)}
+#cam{position:absolute;inset:0}
+.scene{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.abs{position:absolute}
+.brico{font-family:Brico,Int,sans-serif}
+.emo{font-family:var(--emoji)}
+svg{display:block}
+
+/* kicker */
+.kicker{position:absolute;top:196px;left:50%;display:flex;align-items:center;gap:18px;padding:12px 30px 12px 12px;border-radius:99px;background:var(--brown);color:var(--cream);font:800 30px/1 Int;letter-spacing:5px;text-transform:uppercase;white-space:nowrap}
+.kicker b{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--orange);color:#fff;font:800 28px/1 Brico;letter-spacing:0}
+.k-dark{background:rgba(255,244,230,.1);border:2px solid rgba(255,244,230,.14)}
+
+/* ---------- Scene 1 ---------- */
+#s1{background:radial-gradient(1200px 900px at 50% 40%,#2a1510 0%,#120a07 70%)}
+#s1 .alarm{position:absolute;inset:0;background:radial-gradient(900px 1200px at 50% 50%,transparent 45%,rgba(232,57,43,.55) 100%);opacity:0}
+#tickets{position:absolute;inset:0;z-index:1}
+.ticket{position:absolute;width:210px;height:290px;background:#FBF6EE;border-radius:10px;padding:20px 18px;color:#3a2a20;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ticket h4{font:800 26px/1 Brico;letter-spacing:1px;margin-bottom:14px;color:var(--red)}
+.ticket p{font:600 19px/1.35 Int;margin-bottom:6px}
+.ticket i{display:block;height:9px;border-radius:5px;background:#e3d8c8;margin:12px 0}
+.ticket:after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:12px;background:radial-gradient(circle at 8px 0,#FBF6EE 7px,transparent 8px) 0 0/22px 12px repeat-x}
+.s1-head{position:absolute;z-index:5;top:300px;left:0;right:0;text-align:center}
+.s1-head .kick{font:700 58px/1 Int;color:var(--cream);opacity:0;text-shadow:0 0 4px #120a07,0 0 4px #120a07,0 4px 16px rgba(0,0,0,.85)}
+#deborde{font:800 176px/1 Brico;color:var(--red);letter-spacing:-4px;margin-top:18px;white-space:nowrap;text-shadow:0 10px 0 #5c130c}
+#deborde .ch{display:inline-block}
+.pcard{position:absolute;z-index:6;left:100px;width:880px;height:150px;border-radius:34px;background:#24150F;border:3px solid #43261b;display:flex;align-items:center;gap:30px;padding:0 34px;opacity:0;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.pcard .pic{width:92px;height:92px;flex:none;border-radius:26px;background:var(--red);display:grid;place-items:center}
+.pcard span{font:700 60px/1 Brico;color:var(--cream);letter-spacing:-1px;white-space:nowrap}
+#pc1{top:720px}#pc2{top:910px}#pc3{top:1100px}
+.wait{position:absolute;right:-26px;top:-34px;background:var(--yellow);color:var(--brown);font:800 36px/1 Brico;padding:14px 20px;border-radius:18px;transform:rotate(6deg)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#stop{position:absolute;z-index:9;left:50%;top:50%;width:560px;height:560px;margin:-330px 0 0 -280px;display:grid;place-items:center;opacity:0;filter:drop-shadow(0 24px 40px rgba(0,0,0,.5))}#stop svg{position:absolute;inset:0}#stop span{position:relative}
+#stop span{font:800 170px/1 Brico;color:#fff;letter-spacing:-3px}
+#stopRing{position:absolute;z-index:8;left:50%;top:50%;width:560px;height:560px;margin:-330px 0 0 -280px;border:10px solid #fff;border-radius:50%;opacity:0}
+
+/* ---------- Scene 2 ---------- */
+#s2{background:var(--orange)}
+.rays{position:absolute;left:50%;top:640px;width:2600px;height:2600px;margin:-1300px 0 0 -1300px;background:repeating-conic-gradient(rgba(255,244,230,.16) 0deg 9deg,transparent 9deg 30deg);border-radius:50%;opacity:0}
+.logo-wrap{position:absolute;left:0;right:0;text-align:center}
+.appicon{width:270px;height:270px;margin:0 auto;border-radius:76px;background:var(--cream);display:grid;place-items:center;box-shadow:0 30px 60px rgba(90,25,0,.35)}
+.wordmark{font:800 210px/1 Brico;letter-spacing:-7px;margin-top:40px;white-space:nowrap}
+.wordmark .ch{display:inline-block}
+.w-bon{color:var(--cream)}.w-app{color:var(--brown)}
+#logo2{top:330px}
+.tag2{position:absolute;top:1010px;left:0;right:0;text-align:center;font:700 62px/1.18 Int;color:var(--brown);letter-spacing:-1px}
+.tag2 .tl{overflow:hidden;padding:4px 0}
+.tag2 .tl span{display:inline-block}
+.mali-pill{position:absolute;top:1200px;left:50%;display:flex;align-items:center;gap:22px;background:var(--brown);color:var(--cream);font:800 50px/1 Brico;padding:22px 40px 22px 24px;border-radius:99px;white-space:nowrap;opacity:0}
+.flag{display:flex;width:96px;height:64px;border-radius:12px;overflow:hidden;flex:none}
+.flag b{flex:1}.flag b:nth-child(1){background:#14B53A}.flag b:nth-child(2){background:#FCD116}.flag b:nth-child(3){background:#CE1126}
+
+/* ---------- Scene 3 ---------- */
+.light{background:var(--cream);color:var(--brown)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+#s3 .b1{width:760px;height:760px;left:-260px;top:1080px;background:#FFE1C7}
+#s3 .b2{width:620px;height:620px;right:-240px;top:160px;background:#FFE9B8}
+.tent{position:absolute;left:62px;top:470px;width:390px;height:580px;background:#fff;border-radius:30px;box-shadow:0 30px 60px rgba(70,30,10,.18);overflow:hidden;text-align:center;opacity:0}
+.tent-top{background:var(--orange);color:#fff;font:800 56px/1 Brico;padding:26px 0}
+.tent .qr{width:270px;height:270px;margin:34px auto 26px}
+.tent-foot{font:700 34px/1.2 Int;color:var(--brown)}
+.phone{position:absolute;left:500px;top:300px;width:500px;height:1010px;border-radius:74px;background:#141414;padding:16px;box-shadow:0 40px 80px rgba(60,25,5,.35),inset 0 0 0 3px #333;opacity:0}
+.phone .screen{position:relative;width:100%;height:100%;border-radius:60px;overflow:hidden;background:#fff}
+.phone .notch{position:absolute;top:22px;left:50%;width:150px;height:40px;margin-left:-75px;background:#141414;border-radius:20px;z-index:20}
+.cam{position:absolute;inset:0;background:#3b322c;display:grid;place-items:center}
+.cam .qr-small{width:250px;height:250px;background:#fff;padding:14px;border-radius:14px}
+.cam .brk{position:absolute;left:50%;top:50%;width:340px;height:340px;margin:-170px 0 0 -170px}
+.cam .brk i{position:absolute;width:70px;height:70px;border:9px solid var(--yellow)}
+.cam .brk i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0;border-radius:22px 0 0 0}
+.cam .brk i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0;border-radius:0 22px 0 0}
+.cam .brk i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0;border-radius:0 0 0 22px}
+.cam .brk i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0;border-radius:0 0 22px 0}
+.scanline{position:absolute;left:50%;width:300px;margin-left:-150px;height:6px;border-radius:3px;background:var(--yellow);box-shadow:0 0 24px 6px rgba(255,196,46,.7);top:330px}
+.camlabel{position:absolute;bottom:120px;left:0;right:0;text-align:center;font:700 30px/1 Int;color:#fff}
+.menu{position:absolute;inset:0;background:#FFF9F2;padding:90px 26px 0}
+.mhead{margin-bottom:22px}
+.mresto{font:800 54px/1 Brico;color:var(--brown);letter-spacing:-1px}
+.mtable{font:600 26px/1 Int;color:#9a7f6b;margin-top:10px}
+.mitem{display:flex;align-items:center;gap:18px;background:#fff;border-radius:26px;padding:16px;margin-bottom:16px;box-shadow:0 8px 20px rgba(80,40,10,.08)}
+.mimg{width:92px;height:92px;flex:none;border-radius:22px;background:#FFE7CF;display:grid;place-items:center;font:58px/1 var(--emoji)}
+.mtxt{flex:1}
+.mtxt b{display:block;font:800 30px/1.08 Brico;letter-spacing:-.3px;color:var(--brown)}
+.mtxt span{display:block;font:700 26px/1 Int;color:var(--orange);margin-top:8px}
+.madd{width:62px;height:62px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font:700 42px/1 Int;position:relative}
+.madd em{position:absolute;top:-12px;right:-12px;width:36px;height:36px;border-radius:50%;background:var(--brown);color:#fff;font:800 22px/36px Int;text-align:center;font-style:normal;opacity:0}
+.cart{position:absolute;left:22px;right:22px;bottom:34px;height:112px;border-radius:30px;background:var(--brown);color:var(--cream);display:flex;align-items:center;justify-content:space-between;padding:0 18px 0 30px;font:700 28px/1 Int}
+.cart b{background:var(--orange);color:#fff;font:800 30px/1 Brico;padding:22px 26px;border-radius:22px}
+.sent{position:absolute;inset:0;background:var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;color:#fff;text-align:center;opacity:0}
+.sent .okc{width:190px;height:190px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.sent b{font:800 58px/1.05 Brico;letter-spacing:-1px;padding:0 30px}
+.sent span{font:600 30px/1 Int;opacity:.9}
+.finger{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:rgba(255,255,255,.55);border:5px solid rgba(28,15,8,.75);box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;z-index:30}
+.ripple{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:5px solid var(--orange);opacity:0;z-index:29}
+.pill{position:absolute;left:50px;display:flex;align-items:center;gap:16px;background:var(--brown);color:var(--cream);font:800 42px/1 Brico;padding:14px 28px 14px 14px;border-radius:99px;white-space:nowrap;opacity:0;box-shadow:0 18px 36px rgba(60,25,5,.25)}
+.pill i{width:72px;height:72px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+#pTable{top:1110px}#pLivr{top:1230px}
+
+/* ---------- Scene 4 ---------- */
+.dark{background:radial-gradient(1100px 900px at 50% 30%,#2b1a12 0%,#130c09 75%)}
+.kds{position:absolute;left:50px;top:320px;width:980px;height:800px;border-radius:44px;background:#22180F;border:3px solid #3d2b20;box-shadow:0 40px 80px rgba(0,0,0,.5);opacity:0}
+.kds-head{height:118px;display:flex;align-items:center;gap:22px;padding:0 34px;border-bottom:3px solid #3d2b20}
+.kt{font:800 46px/1 Brico;color:var(--cream);flex:1;letter-spacing:-.5px}
+.live{display:flex;align-items:center;gap:12px;font:800 24px/1 Int;letter-spacing:3px;color:#ff8a7a;background:rgba(232,57,43,.16);padding:12px 18px;border-radius:99px}
+.live i{width:16px;height:16px;border-radius:50%;background:var(--red)}
+.bell{position:relative;width:78px;height:78px;border-radius:50%;background:var(--yellow);display:grid;place-items:center}
+.bell svg{transform-origin:50% 15%}
+.ring{position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;border:5px solid var(--yellow);opacity:0}
+.krow{position:absolute;left:0;right:0;top:121px;bottom:0;overflow:hidden}
+.tk{position:absolute;left:0;top:34px;width:290px;height:600px;border-radius:30px;background:#2F2219;border:3px solid #4a3528;padding:26px 24px;color:var(--cream)}
+.tkh b{display:block;font:800 52px/1 Brico;letter-spacing:-1px}
+.tkh span{display:block;font:700 28px/1 Int;color:#d6bca6;margin-top:10px}
+.tk ul{list-style:none;margin-top:26px;border-top:3px dashed #4a3528;padding-top:22px}
+.tk li{font:600 28px/1.25 Int;margin-bottom:14px}
+.tks{position:absolute;left:24px;right:24px;bottom:84px;text-align:center;font:800 28px/1 Int;padding:18px 0;border-radius:18px}
+.s-new{background:var(--orange);color:#fff}.s-prep{background:#4a3528;color:var(--yellow)}.s-ok{background:rgba(31,191,91,.2);color:#5fe08f}
+.tktime{position:absolute;left:0;right:0;bottom:30px;text-align:center;font:700 28px/1 Int;color:#bfa58f;font-variant-numeric:tabular-nums}
+.tk.new{background:#3a2416;border-color:var(--orange);box-shadow:0 0 0 0 rgba(255,90,31,.0)}
+.rt{position:absolute;top:1170px;left:0;right:0;text-align:center;font:800 96px/1 Brico;color:var(--cream);letter-spacing:-2px;opacity:0;white-space:nowrap}
+.rt em{font-style:normal;color:var(--yellow)}
+.paper{position:absolute;left:50%;top:1150px;width:200px;height:250px;margin-left:-100px;opacity:0}
+.paper .ticket{position:absolute;left:0;top:0;transform:none;width:200px;height:250px}
+.xmark{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;opacity:0}
+.xmark:before,.xmark:after{content:"";position:absolute;left:50%;top:50%;width:330px;height:40px;margin:-20px 0 0 -165px;background:var(--red);border-radius:20px;box-shadow:0 8px 0 #7a1a12}
+.xmark:before{transform:rotate(45deg)}.xmark:after{transform:rotate(-45deg)}
+
+/* ---------- Scene 5 ---------- */
+#s5 .b1{width:700px;height:700px;right:-300px;top:1150px;background:#FFE1C7}
+.dash{position:absolute;left:50px;top:300px;width:980px;height:1080px;border-radius:48px;background:#fff;box-shadow:0 40px 90px rgba(70,30,10,.2);opacity:0}
+.dtop{position:absolute;left:34px;right:34px;top:30px;height:70px;display:flex;align-items:center;justify-content:space-between}
+.dlogo{display:flex;align-items:center;gap:16px;font:800 44px/1 Brico;color:var(--brown);letter-spacing:-1px}
+.dlogo i{width:62px;height:62px;border-radius:18px;background:var(--orange);display:grid;place-items:center}
+.ddate{font:700 26px/1 Int;color:#9a7f6b;background:#FFF4E6;padding:14px 20px;border-radius:99px}
+.tile{position:absolute;border-radius:34px;background:#FFF7EE;border:3px solid #F6E6D3;padding:30px;opacity:0;overflow:hidden}
+.tlab{font:800 30px/1 Int;letter-spacing:3px;text-transform:uppercase;color:#9a7f6b}
+#tA{left:34px;top:130px;width:912px;height:400px}
+#tB{left:34px;top:560px;width:441px;height:486px}
+#tC{left:505px;top:560px;width:441px;height:486px}
+.tnum{font:800 112px/1 Brico;color:var(--brown);letter-spacing:-3px;margin-top:22px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tup{display:inline-block;margin-top:18px;background:rgba(31,191,91,.15);color:#129447;font:800 30px/1 Int;padding:12px 18px;border-radius:99px}
+.bars{position:absolute;right:34px;bottom:34px;width:330px;height:190px;display:flex;align-items:flex-end;gap:14px}
+.bars i{flex:1;height:100%;background:var(--orange);border-radius:10px 10px 4px 4px;transform-origin:50% 100%;opacity:.35}
+.bars i:last-child{opacity:1}
+.mrow{display:flex;align-items:center;gap:14px;margin-top:24px}
+.mrow .e{font:44px/1 var(--emoji)}
+.mrow b{flex:1;font:800 30px/1.1 Brico;color:var(--brown)}
+.mrow b small{display:block;font:700 20px/1 Int;color:var(--red);margin-top:4px;opacity:0}
+.tog{width:84px;height:48px;border-radius:24px;background:var(--green);position:relative;flex:none}
+.tog i{position:absolute;top:6px;left:42px;width:36px;height:36px;border-radius:50%;background:#fff}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.tbl{height:100px;border-radius:24px;background:#EFE2D2;display:grid;place-items:center;font:800 30px/1 Brico;color:#9a7f6b}
+.tleg{margin-top:24px;font:700 26px/1 Int;color:var(--brown)}
+.tleg b{color:var(--orange)}
+
+/* ---------- Scene 6 ---------- */
+#s6{background:#10131F}
+#s6 .tint{position:absolute;inset:0;background:radial-gradient(1000px 900px at 50% 40%,#0f3a25 0%,#08180f 75%);opacity:0}
+.wifi{position:absolute;left:50%;top:330px;width:420px;height:340px;margin-left:-210px}
+.wifi svg{overflow:visible}
+.offpill{position:absolute;top:740px;left:50%;display:flex;align-items:center;gap:16px;font:800 44px/1 Brico;padding:18px 34px;border-radius:99px;background:rgba(232,57,43,.18);color:#ff8a7a;border:3px solid rgba(232,57,43,.5);white-space:nowrap;opacity:0}
+.offpill i{width:20px;height:20px;border-radius:50%;background:var(--red)}
+.synced{position:absolute;top:740px;left:50%;display:flex;align-items:center;gap:16px;font:800 44px/1 Brico;padding:18px 34px;border-radius:99px;background:rgba(31,191,91,.2);color:#6ff0a0;border:3px solid rgba(31,191,91,.6);white-space:nowrap;opacity:0}
+.ocard{position:absolute;left:100px;top:880px;width:880px;border-radius:40px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.12);padding:30px;opacity:0}
+.ohead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ohead b{font:800 46px/1 Brico}
+.ostat{font:700 24px/1 Int;color:var(--yellow);background:rgba(255,196,46,.14);padding:12px 16px;border-radius:99px}
+.orow{display:flex;align-items:center;justify-content:space-between;height:96px;border-radius:24px;background:rgba(255,255,255,.08);padding:0 26px;margin-top:16px;font:700 34px/1 Int;opacity:0}
+.orow i{font-style:normal;font:800 28px/1 Int;color:#6ff0a0;display:flex;align-items:center;gap:10px}
+
+/* ---------- Scene 7 ---------- */
+#s7{background:var(--yellow);color:var(--brown)}
+.burst{position:absolute;left:50%;top:860px;width:2800px;height:2800px;margin:-1400px 0 0 -1400px;border-radius:50%;background:repeating-conic-gradient(rgba(255,90,31,.22) 0deg 8deg,transparent 8deg 24deg)}
+.o1{position:absolute;top:300px;left:0;right:0;text-align:center;font:800 100px/1 Brico;letter-spacing:-3px;white-space:nowrap}
+.o2{position:absolute;top:430px;left:0;right:0;text-align:center}
+.o2 span{display:inline-block;background:var(--red);color:#fff;font:800 104px/1 Brico;letter-spacing:-2px;padding:18px 36px 24px;border-radius:26px;transform:rotate(-3deg)}
+.o3{position:absolute;top:640px;left:0;right:0;text-align:center;font:800 280px/1 Brico;letter-spacing:-10px;white-space:nowrap;color:var(--brown);text-shadow:0 14px 0 rgba(255,90,31,.55)}
+.stamp{position:absolute;left:700px;top:560px;font:800 58px/1 Brico;color:var(--orange);border:8px solid var(--orange);border-radius:22px;padding:12px 22px;transform:rotate(14deg);background:var(--cream);opacity:0}
+.chk{position:absolute;left:110px;width:860px;height:118px;border-radius:32px;background:#fff;display:flex;align-items:center;gap:26px;padding:0 26px;font:800 48px/1 Brico;color:var(--brown);letter-spacing:-1px;white-space:nowrap;box-shadow:0 20px 40px rgba(120,60,0,.18);opacity:0}
+.chk i{width:74px;height:74px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+#c1{top:1030px}#c2{top:1170px}
+
+/* ---------- Scene 8 ---------- */
+#s8{background:radial-gradient(900px 900px at 50% 36%,#4a210f 0%,var(--brown) 70%)}
+#logo8{top:250px}
+#logo8 .w-app{color:var(--orange)}
+#logo8 .appicon{background:var(--orange)}
+.t8{position:absolute;top:880px;left:0;right:0;text-align:center;font:800 84px/1.12 Brico;letter-spacing:-2px;color:var(--cream)}
+.t8 .tl{overflow:hidden}
+.t8 .tl>span{display:inline-block}
+.pro{display:inline-block;background:var(--yellow);color:var(--brown);padding:0 22px 6px;border-radius:18px;transform:rotate(-3deg)}
+.wa{position:absolute;top:1130px;left:50%;width:900px;margin-left:-450px;height:140px;border-radius:70px;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;gap:24px;font:800 52px/1 Brico;letter-spacing:-1px;white-space:nowrap;box-shadow:0 24px 50px rgba(37,211,102,.35);opacity:0}
+.wa-ring{position:absolute;top:1130px;left:50%;width:900px;margin-left:-450px;height:140px;border-radius:70px;border:6px solid var(--wa);opacity:0}
+.contact{position:absolute;top:1300px;left:0;right:0;text-align:center;font:800 56px/1 Brico;color:var(--cream);opacity:0;letter-spacing:1px}
+.sig{position:absolute;top:1300px;left:0;right:0;text-align:center;font:600 36px/1 Int;color:rgba(255,244,230,.7);opacity:0}
+.sig b{color:var(--cream);font-weight:800}
+
+/* ---------- captions ---------- */
+#caps{position:absolute;left:40px;right:40px;top:1440px;height:220px;text-align:center;z-index:50}
+.capline{position:absolute;left:0;right:0;top:0;text-align:center;opacity:0}
+.capline>div{display:inline-block;max-width:960px;background:rgba(18,9,5,.84);padding:16px 30px 20px;border-radius:30px;font:800 54px/1.2 Brico;color:var(--cream);letter-spacing:-.5px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.capline span{display:inline-block;transform-origin:50% 70%}
+.vign{position:absolute;inset:0;background:radial-gradient(1300px 1500px at 50% 45%,transparent 60%,rgba(0,0,0,.35) 100%);pointer-events:none;z-index:40}
+</style>
+</head>
+<body>
+<div id="stage">
+ <div id="cam">
+
+  <!-- S1 : le problème -->
+  <section class="scene" id="s1">
+    <div class="alarm"></div>
+    <div id="tickets"></div>
+    <div class="s1-head"><div class="kick">Votre restaurant est</div><div id="deborde">DÉBORDÉ&nbsp;?</div></div>
+    <div class="pcard" id="pc1"><div class="pic"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9.5 8.5l5 5M14.5 8.5l-5 5"/></svg></div><span>Commandes perdues</span></div>
+    <div class="pcard" id="pc2"><div class="pic"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-2.7 7-6.6 0-3.6-2.6-5.8-4.2-8.4-.8 1.8-1.6 2.7-2.8 3.2C12.4 6.5 11 4 8.6 2c.4 3.2-3.6 6.4-3.6 11.4C5 19.3 8 22 12 22z"/></svg></div><span>Cuisine sous pression</span></div>
+    <div class="pcard" id="pc3"><div class="pic"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path id="hMin" d="M12 12V5.5"/><path id="hHour" d="M12 12h4"/></svg></div><span>Clients qui attendent</span><b class="wait" id="wait">+25 min</b></div>
+    <div id="stopRing"></div>
+    <div id="stop"><svg width="560" height="560" viewBox="0 0 100 100"><polygon points="29.3,0 70.7,0 100,29.3 100,70.7 70.7,100 29.3,100 0,70.7 0,29.3" fill="#E8392B"/><polygon points="31.4,5 68.6,5 95,31.4 95,68.6 68.6,95 31.4,95 5,68.6 5,31.4" fill="none" stroke="#fff" stroke-width="2.6"/></svg><span>STOP</span></div>
+  </section>
+
+  <!-- S2 : révélation -->
+  <section class="scene" id="s2">
+    <div class="rays"></div>
+    <div class="logo-wrap" id="logo2">
+      <div class="appicon"><svg width="190" height="190" viewBox="0 0 100 100"><g fill="#FF5A1F"><circle cx="50" cy="25" r="6"/><path d="M14 68a36 36 0 0 1 72 0z"/><rect x="6" y="72" width="88" height="9" rx="4.5"/></g><path d="M30 55a22 22 0 0 1 12-17" stroke="#FFF4E6" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+      <div class="wordmark"><span class="w-bon">Bon</span><span class="w-app">App</span></div>
+    </div>
+    <div class="tag2"><div class="tl"><span>L'application qui gère</span></div><div class="tl"><span>votre restaurant</span></div></div>
+    <div class="mali-pill" id="mali"><i class="flag"><b></b><b></b><b></b></i>Pensée pour le Mali</div>
+  </section>
+
+  <!-- S3 : commande -->
+  <section class="scene light" id="s3">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="kicker"><b>01</b>Commande</div>
+    <div class="tent" id="tent"><div class="tent-top">Table 7</div><div class="qr" id="qr1"></div><div class="tent-foot">Scannez pour<br>commander</div></div>
+    <div class="phone" id="phone3"><div class="screen">
+      <div class="notch"></div>
+      <div class="cam" id="cam3"><div class="qr qr-small" id="qr2"></div><div class="brk"><i></i><i></i><i></i><i></i></div><div class="scanline" id="scan"></div><div class="camlabel">Scannez le QR code</div></div>
+      <div class="menu" id="menu3">
+        <div class="mhead"><div class="mresto">Ma Maison</div><div class="mtable">Table 7 · Menu du jour</div></div>
+        <div class="mitem"><div class="mimg">🍛</div><div class="mtxt"><b>Riz gras</b><span>2 500 F</span></div><div class="madd" id="add1">+<em>1</em></div></div>
+        <div class="mitem"><div class="mimg">🍗</div><div class="mtxt"><b>Poulet yassa</b><span>3 500 F</span></div><div class="madd" id="add2">+<em>1</em></div></div>
+        <div class="mitem"><div class="mimg">🥘</div><div class="mtxt"><b>Tô sauce gombo</b><span>1 500 F</span></div><div class="madd">+</div></div>
+        <div class="mitem"><div class="mimg">🍹</div><div class="mtxt"><b>Jus de bissap</b><span>500 F</span></div><div class="madd">+</div></div>
+        <div class="cart" id="cart3"><span id="cartTxt">1 article · 2 500 F</span><b id="cartBtn">Commander</b></div>
+      </div>
+      <div class="sent" id="sent3"><div class="okc"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#1FBF5B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path id="okpath" d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div><b>Commande envoyée&nbsp;!</b><span>La cuisine l'a reçue</span></div>
+    </div></div>
+    <div class="ripple" id="ripple"></div>
+    <div class="finger" id="finger"></div>
+    <div class="pill" id="pTable"><i><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="6"/><path d="M3 4v6M5 4v6M3 7h2M4 10v10M21 4c-1.5 1-2 3-2 6h2v10"/></svg></i>À table</div>
+    <div class="pill" id="pLivr"><i><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h7l3-6h-4l-2 6M15 6h2.5l2 5M3 13h6v-3H4z"/></svg></i>En livraison</div>
+  </section>
+
+  <!-- S4 : cuisine -->
+  <section class="scene dark" id="s4">
+    <div class="kicker k-dark"><b>02</b>Cuisine</div>
+    <div class="kds" id="kds">
+      <div class="kds-head"><div class="kt">Écran cuisine</div><div class="live" id="live"><i id="liveDot"></i>EN DIRECT</div>
+        <div class="bell" id="bell"><span class="ring" id="ring1"></span><span class="ring" id="ring2"></span><svg id="bellSvg" width="46" height="46" viewBox="0 0 24 24" fill="#1C0F08"><path d="M12 2.5c-3.3 0-6 2.7-6 6v4.2L4.3 16c-.3.6.1 1.3.8 1.3h13.8c.7 0 1.1-.7.8-1.3L18 12.7V8.5c0-3.3-2.7-6-6-6z"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0z"/></svg></div></div>
+      <div class="krow">
+        <div class="tk" id="tkA"><div class="tkh"><b>#041</b><span>Livraison</span></div><ul><li>2× Tô sauce gombo</li><li>2× Jus de bissap</li></ul><div class="tks s-prep">En préparation</div><div class="tktime">06:12</div></div>
+        <div class="tk" id="tkB"><div class="tkh"><b>#040</b><span>Table 3</span></div><ul><li>1× Attiéké poisson</li><li>1× Jus de gingembre</li></ul><div class="tks s-ok">Prêt ✓</div><div class="tktime">12:40</div></div>
+        <div class="tk" id="tkC"><div class="tkh"><b>#039</b><span>Table 1</span></div><ul><li>3× Riz gras</li><li>1× Dégué</li></ul><div class="tks s-ok">Servi ✓</div><div class="tktime">18:05</div></div>
+        <div class="tk new" id="tkN"><div class="tkh"><b>#042</b><span>Table 7</span></div><ul><li>1× Riz gras</li><li>1× Poulet yassa</li></ul><div class="tks s-new">Nouveau</div><div class="tktime" id="tkTime">00:00</div></div>
+      </div>
+    </div>
+    <div class="rt" id="rt">Temps réel <em>⚡</em></div>
+    <div class="paper" id="paper"><div class="ticket"><h4>TABLE 7</h4><p>1× Riz gras</p><i></i><p>1× Yassa</p><i></i><i style="width:60%"></i></div><div class="xmark" id="xmark"></div></div>
+  </section>
+
+  <!-- S5 : tableau de bord -->
+  <section class="scene light" id="s5">
+    <div class="blob b1"></div>
+    <div class="kicker"><b>03</b>Tableau de bord</div>
+    <div class="dash" id="dash">
+      <div class="dtop"><div class="dlogo"><i><svg width="40" height="40" viewBox="0 0 100 100"><g fill="#fff"><circle cx="50" cy="25" r="7"/><path d="M14 68a36 36 0 0 1 72 0z"/><rect x="6" y="72" width="88" height="10" rx="5"/></g></svg></i>BonApp</div><div class="ddate">Aujourd'hui</div></div>
+      <div class="tile" id="tA"><div class="tlab">Ventes du jour</div><div class="tnum" id="num">0 F</div><div class="tup">▲ +18 %</div>
+        <div class="bars"><i style="height:38%"></i><i style="height:52%"></i><i style="height:45%"></i><i style="height:66%"></i><i style="height:58%"></i><i style="height:79%"></i><i style="height:100%"></i></div></div>
+      <div class="tile" id="tB"><div class="tlab">Menu</div>
+        <div class="mrow"><span class="e">🍛</span><b>Riz gras</b><div class="tog"><i></i></div></div>
+        <div class="mrow"><span class="e">🍗</span><b>Poulet yassa</b><div class="tog"><i></i></div></div>
+        <div class="mrow"><span class="e">🥘</span><b>Tô gombo<small id="epuise">Épuisé</small></b><div class="tog" id="tog3"><i></i></div></div>
+        <div class="mrow"><span class="e">🍹</span><b>Bissap</b><div class="tog"><i></i></div></div>
+      </div>
+      <div class="tile" id="tC"><div class="tlab">Tables</div>
+        <div class="tgrid"><div class="tbl">T1</div><div class="tbl">T2</div><div class="tbl">T3</div><div class="tbl">T4</div><div class="tbl">T5</div><div class="tbl">T6</div><div class="tbl">T7</div><div class="tbl">T8</div><div class="tbl">T9</div></div>
+        <div class="tleg"><b id="occ">0</b> / 9 occupées</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 : hors ligne -->
+  <section class="scene" id="s6">
+    <div class="tint" id="tint"></div>
+    <div class="kicker k-dark"><b>04</b>Hors ligne</div>
+    <div class="wifi" id="wifi"><svg width="420" height="340" viewBox="0 0 420 340" fill="none" stroke-linecap="round">
+      <g id="arcs" stroke="#FFF4E6" stroke-width="34">
+        <path id="a3" d="M30 140a255 255 0 0 1 360 0"/>
+        <path id="a2" d="M88 200a170 170 0 0 1 244 0"/>
+        <path id="a1" d="M146 258a85 85 0 0 1 128 0"/>
+      </g>
+      <circle id="wdot" cx="210" cy="306" r="26" fill="#FFF4E6"/>
+      <path id="slash" d="M60 40L360 330" stroke="#E8392B" stroke-width="34" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg></div>
+    <div class="offpill" id="offpill"><i></i>Hors ligne</div>
+    <div class="synced" id="synced">✓ Synchronisé</div>
+    <div class="ocard" id="ocard">
+      <div class="ohead"><b>Commandes</b><span class="ostat" id="ostat">Enregistrées sur l'appareil</span></div>
+      <div class="orow" id="or1">#043 · Table 2<i>✓ Enregistrée</i></div>
+      <div class="orow" id="or2">#044 · Livraison<i>✓ Enregistrée</i></div>
+      <div class="orow" id="or3">#045 · Table 5<i>✓ Enregistrée</i></div>
+    </div>
+  </section>
+
+  <!-- S7 : offre -->
+  <section class="scene" id="s7">
+    <div class="burst" id="burst"></div>
+    <div class="o1" id="o1">Testez BonApp</div>
+    <div class="o2" id="o2"><span>GRATUITEMENT</span></div>
+    <div class="o3" id="o3">1 MOIS</div>
+    <div class="stamp" id="stamp">OFFERT</div>
+    <div class="chk" id="c1"><i><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Installation offerte</div>
+    <div class="chk" id="c2"><i><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Formation de votre équipe</div>
+  </section>
+
+  <!-- S8 : outro -->
+  <section class="scene" id="s8">
+    <div class="logo-wrap" id="logo8">
+      <div class="appicon"><svg width="190" height="190" viewBox="0 0 100 100"><g fill="#FFF4E6"><circle cx="50" cy="25" r="6"/><path d="M14 68a36 36 0 0 1 72 0z"/><rect x="6" y="72" width="88" height="9" rx="4.5"/></g><path d="M30 55a22 22 0 0 1 12-17" stroke="#FF5A1F" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+      <div class="wordmark"><span class="w-bon">Bon</span><span class="w-app">App</span></div>
+    </div>
+    <div class="t8"><div class="tl"><span>Votre restaurant</span></div><div class="tl"><span>passe en mode <b class="pro" id="pro">PRO</b></span></div></div>
+    <div class="wa-ring" id="waRing"></div>
+    <div class="wa" id="wa"><svg width="78" height="78" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.6L3.3 29l7-1.8c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6S23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1-1.6-1.6-3.5-1.6-5.5C5.4 9.8 10.1 5.2 16 5.2s10.6 4.6 10.6 10.4S21.9 26.2 16 26.2zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>Écrivez-nous sur WhatsApp</div>
+    <div class="contact" id="contact"></div>
+    <div class="sig" id="sig">Démo gratuite · par <b>BIMDIGITAL</b></div>
+  </section>
+
+ </div>
+ <div class="vign"></div>
+ <div id="caps"></div>
+ <div id="flash"></div>
+</div>
+<script>
+// Numéro WhatsApp à afficher sous le bouton final (laisser vide pour ne rien afficher)
+window.CONTACT = "";
+</script>
+<script src="timings.js"></script>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="anim.js"></script>
+</body>
+</html>

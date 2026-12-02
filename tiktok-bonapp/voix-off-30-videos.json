@@ -1,0 +1,1802 @@
+[
+ {
+  "video": "J01",
+  "date": "Lun. 7 déc.",
+  "titre": "Il manque 5 000 F. Encore.",
+  "aspect": "Encaissement et ventes du jour",
+  "ecran_0_2s": "Il manque 5 000 F. ENCORE. 😤",
+  "animation": [
+   "T1 : billets qui s'envolent d'un tiroir-caisse, « −5 000 F » rouge qui clignote.",
+   "T2 : un calendrier de 30 cases se remplit de « −5 000 », le total grossit jusqu'à « −150 000 F / mois » (tremblement).",
+   "T3 : glissé rapide, logo BonApp, le téléphone monte du bas de l'écran.",
+   "T4 : écran « Ventes du jour », les commandes s'empilent, le total se calcule.",
+   "Tampon vert « Caisse juste ✓ ».",
+   "T7 : « Envoie à un patron 📲 » + WhatsApp + Essai gratuit."
+  ],
+  "legende": "Ta caisse ne tombe jamais juste ? Voici comment savoir où passe l'argent de ton restaurant 👇 #bamako #restaurantbamako #gestionrestaurant #caisse #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Le soir, tu comptes la caisse… et il manque cinq mille francs. Encore.",
+    "tts": "Le soir, tu comptes la caisse… et il manque cinq mille francs. Encore.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Cinq mille par jour, c'est cent cinquante mille francs par mois. Un salaire qui disparaît.",
+    "tts": "Cinq mille par jour, c'est cent cinquante mille francs par mois. Un salaire qui disparaît.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, chaque commande est enregistrée, et chaque franc encaissé est noté.",
+    "tts": "Avec Bon app, chaque commande est enregistrée, et chaque franc encaissé est noté.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Le soir, tu ouvres les ventes du jour : tu sais exactement ce que tu dois avoir en caisse.",
+    "tts": "Le soir, tu ouvres les ventes du jour : tu sais exactement ce que tu dois avoir en caisse.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Plus de doute. Plus de dispute.",
+    "tts": "Plus de doute. Plus de dispute.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie cette vidéo à un patron qui recompte sa caisse tous les soirs.",
+    "tts": "Envoie cette vidéo à un patron qui recompte sa caisse tous les soirs.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J02",
+  "date": "Mar. 8 déc.",
+  "titre": "Ce papier t'a coûté un plat",
+  "aspect": "Prise de commande sur téléphone, envoyée en cuisine",
+  "ecran_0_2s": "Ce papier vient de te coûter un plat 🧾",
+  "animation": [
+   "T1 : gros plan sur un ticket griffonné, les mots tremblent et deviennent illisibles.",
+   "Icône poulet qui se transforme en poisson, « ×2 ingrédients » en rouge.",
+   "T3 puis T4 : téléphone du serveur, le doigt touche « Poulet braisé », « Table 4 ».",
+   "T5 : le ticket numérique file vers l'écran cuisine, sonnette.",
+   "Deux mots barrés : « illisible », « refait ».",
+   "T7 : « Garde la vidéo 🔖 » + WhatsApp + Essai gratuit."
+  ],
+  "legende": "Commandes mal écrites, plats refaits : la solution pour ton restaurant à Bamako 👇 #bamako #restaurantmali #serveur #gestionrestaurant #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Ce bout de papier vient de te coûter un plat.",
+    "tts": "Ce bout de papier vient de te coûter un plat.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Le serveur écrit vite, la cuisine lit mal, et le poulet braisé devient un poisson frit. Tu paies les ingrédients deux fois.",
+    "tts": "Le serveur écrit vite, la cuisine lit mal, et le poulet braisé devient un poisson frit. Tu paies les ingrédients deux fois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, le serveur prend la commande sur son téléphone.",
+    "tts": "Avec Bon app, le serveur prend la commande sur son téléphone.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Elle arrive directement en cuisine, écrite proprement, avec le numéro de table.",
+    "tts": "Elle arrive directement en cuisine, écrite proprement, avec le numéro de table.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Zéro écriture illisible. Zéro plat refait.",
+    "tts": "Zéro écriture illisible. Zéro plat refait.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Garde cette vidéo, et montre-la à ton équipe demain.",
+    "tts": "Garde cette vidéo, et montre-la à ton équipe demain.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J03",
+  "date": "Mer. 9 déc.",
+  "titre": "20 poulets achetés, 14 vendus, 0 en stock",
+  "aspect": "Suivi du stock d'ingrédients",
+  "ecran_0_2s": "20 poulets achetés. 14 vendus. 0 en stock. 🐔",
+  "animation": [
+   "T2 : trois compteurs côte à côte « Achetés 20 », « Vendus 14 », « En stock 0 », puis un gros « ? ».",
+   "Six poulets qui s'évaporent en fumée, pièces qui tombent.",
+   "T3 : logo BonApp.",
+   "T4 : écran stock, ligne « Poulet » avec entrées / ventes / reste, l'écart surligné en rouge.",
+   "Flèche « marge » qui remonte.",
+   "T7 : « Republie 🔁 » + WhatsApp + Essai gratuit."
+  ],
+  "legende": "Ton stock disparaît et tu ne sais pas où ? Gestion de stock pour restaurant au Mali 👇 #bamako #restaurantbamako #stock #gestionrestaurant #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Vingt poulets achetés. Quatorze vendus. Zéro en stock. Où sont passés les six autres ?",
+    "tts": "Vingt poulets achetés. Quatorze vendus. Zéro en stock. Où sont passés les six autres ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Le stock, c'est là que l'argent d'un restaurant disparaît, sans bruit.",
+    "tts": "Le stock, c'est là que l'argent d'un restaurant disparaît, sans bruit.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, tu suis tes ingrédients dans l'application.",
+    "tts": "Avec Bon app, tu suis tes ingrédients dans l'application.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu compares ce qui est entré, ce qui a été vendu, et ce qui reste. L'écart saute aux yeux.",
+    "tts": "Tu compares ce qui est entré, ce qui a été vendu, et ce qui reste. L'écart saute aux yeux.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tu achètes juste ce qu'il faut, et ta marge remonte.",
+    "tts": "Tu achètes juste ce qu'il faut, et ta marge remonte.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Republie, pour que tous les restaurateurs la voient.",
+    "tts": "Republie, pour que tous les restaurateurs la voient.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J04",
+  "date": "Jeu. 10 déc.",
+  "titre": "BonApp, c'est que pour les grands restaurants ?",
+  "aspect": "Pour quels restaurants (toutes tailles, formules)",
+  "ecran_0_2s": "Maquis, dibiterie, fast-food… cette vidéo est pour toi 👇",
+  "animation": [
+   "T1 : les mots « Maquis », « Dibiterie », « Fast-food », « Café », « Grillade » tombent l'un après l'autre.",
+   "Bulle de question + gros « NON » qui s'écrase.",
+   "Trois icônes de galères qui s'allument une à une.",
+   "T4 : quatre cartes de formules qui glissent (Gratuit, Starter, Pro, Business).",
+   "Petit resto et grand resto qui reçoivent la même étoile « PRO ».",
+   "T7 : bulle commentaire « Mon resto : … » + WhatsApp."
+  ],
+  "legende": "Application de gestion pour maquis, fast-food et restaurants à Bamako 🇲🇱 #bamako #maquis #fastfood #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Maquis, dibiterie, fast-food, café, grillade : si tu vends à manger au Mali, regarde jusqu'au bout.",
+    "tts": "Maquis, dibiterie, fast-food, café, grillade : si tu vends à manger au Mali, regarde jusqu'au bout.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "On nous demande : « BonApp, c'est seulement pour les grands restaurants ? » Non.",
+    "tts": "On nous demande : « Bon app, c'est seulement pour les grands restaurants ? » Non.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Les petits ont les mêmes galères : commandes oubliées, caisse qui ne tombe pas juste, stock qui disparaît.",
+    "tts": "Les petits ont les mêmes galères : commandes oubliées, caisse qui ne tombe pas juste, stock qui disparaît.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "BonApp s'adapte : une formule gratuite pour démarrer, et des formules plus complètes quand tu grandis.",
+    "tts": "Bon app s'adapte : une formule gratuite pour démarrer, et des formules plus complètes quand tu grandis.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Petit ou grand, tu gères comme un pro.",
+    "tts": "Petit ou grand, tu gères comme un pro.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Écris en commentaire quel type de restaurant tu as.",
+    "tts": "Écris en commentaire quel type de restaurant tu as.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J05",
+  "date": "Ven. 11 déc.",
+  "titre": "Le ticket est tombé derrière le frigo",
+  "aspect": "Écran cuisine en temps réel avec alerte sonore",
+  "ecran_0_2s": "La table 7 attend depuis 40 min ⏳",
+  "animation": [
+   "T1 : horloge qui tourne vite au-dessus de « Table 7 », puis un ticket qui glisse derrière un frigo.",
+   "Client qui se lève et sort (silhouette), porte qui claque.",
+   "T3 : flash, logo BonApp.",
+   "T5 : écran cuisine, les tickets arrivent avec « ding ! », numérotés dans l'ordre.",
+   "Cuisinier (icône) qui coche un ticket.",
+   "T7 : « Suite demain ➡️ Abonne-toi » + WhatsApp."
+  ],
+  "legende": "Commandes oubliées en cuisine ? Voici l'écran cuisine de BonApp 🔔 #bamako #cuisine #restaurantbamako #gestionrestaurant #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "La table sept attend depuis quarante minutes. Son ticket ? Tombé derrière le frigo.",
+    "tts": "La table sept attend depuis quarante minutes. Son ticket ? Tombé derrière le frigo.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "En cuisine, un papier qui tombe, c'est un client oublié. Et un client oublié ne revient pas.",
+    "tts": "En cuisine, un papier qui tombe, c'est un client oublié. Et un client oublié ne revient pas.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, chaque commande arrive sur l'écran de la cuisine, avec une alerte sonore.",
+    "tts": "Avec Bon app, chaque commande arrive sur l'écran de la cuisine, avec une alerte sonore.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Les commandes s'affichent dans l'ordre d'arrivée. Impossible d'en oublier une.",
+    "tts": "Les commandes s'affichent dans l'ordre d'arrivée. Impossible d'en oublier une.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tes cuisiniers ne cherchent plus. Ils cuisinent.",
+    "tts": "Tes cuisiniers ne cherchent plus. Ils cuisinent.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Abonne-toi : demain, on te montre comment la salle sait quand c'est prêt.",
+    "tts": "Abonne-toi : demain, on te montre comment la salle sait quand c'est prêt.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J06",
+  "date": "Sam. 12 déc.",
+  "titre": "« C'est prêt ? » « Pas encore. »",
+  "aspect": "Statuts « en préparation » et « prêt » visibles en salle",
+  "ecran_0_2s": "« C'est prêt ? » « Pas encore. » ×20",
+  "animation": [
+   "T1 : deux bulles de dialogue qui reviennent en boucle, compteur « ×20 ».",
+   "Petit bonhomme qui fait des allers-retours de plus en plus vite, thermomètre du plat qui descend.",
+   "T3 : logo BonApp.",
+   "T5 : la cuisine touche « En préparation » (orange) puis « Prêt » (vert).",
+   "Le téléphone du serveur vibre : « Table 3 : prêt ✓ ».",
+   "T7 : « Envoie à ton serveur 🏃🏾 » + WhatsApp."
+  ],
+  "legende": "Salle et cuisine enfin connectées : ton serveur sait quand le plat est prêt 🍽️ #bamako #serveur #restaurantmali #cuisine #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« C'est prêt ? » « Pas encore. » Vingt fois par soir.",
+    "tts": "« C'est prêt ? » « Pas encore. » Vingt fois par soir.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Ton serveur fait des allers-retours au lieu de servir, et les plats refroidissent au passe.",
+    "tts": "Ton serveur fait des allers-retours au lieu de servir, et les plats refroidissent au passe.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, la cuisine touche « en préparation », puis « prêt ».",
+    "tts": "Avec Bon app, la cuisine touche « en préparation », puis « prêt ».",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Le serveur le voit tout de suite sur son téléphone, et vient chercher le plat au bon moment.",
+    "tts": "Le serveur le voit tout de suite sur son téléphone, et vient chercher le plat au bon moment.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Moins de pas. Des plats servis chauds.",
+    "tts": "Moins de pas. Des plats servis chauds.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie ça à ton serveur qui court toute la soirée.",
+    "tts": "Envoie ça à ton serveur qui court toute la soirée.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J07",
+  "date": "Dim. 13 déc. (9 h)",
+  "titre": "Ton menu papier est déjà faux",
+  "aspect": "Menu digital par QR code, prix modifiables en quelques secondes",
+  "ecran_0_2s": "Ton menu papier est déjà FAUX ❌",
+  "animation": [
+   "T1 : menu papier avec des prix barrés au stylo, tampon rouge « FAUX ».",
+   "Trois cartes qui défilent : « Réimprimer 🖨️ », « Vendre à perte 📉 », « Dispute 😤 ».",
+   "T3 puis T4 : QR code sur une table, le téléphone scanne (trait lumineux), le menu s'ouvre avec photos.",
+   "Le prix « 1 500 F » devient « 1 750 F », coche verte, ondes « à jour partout ».",
+   "Imprimante barrée.",
+   "T7 : bulle « MENU » + WhatsApp + Essai gratuit."
+  ],
+  "legende": "Menu QR code pour restaurant à Bamako : change tes prix en quelques secondes 📲 #bamako #menuqrcode #restaurantbamako #mali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Les prix ont encore bougé au marché ? Ton menu papier est déjà faux.",
+    "tts": "Les prix ont encore bougé au marché ? Ton menu papier est déjà faux.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Soit tu réimprimes tout, soit tu vends à perte, soit tu te disputes avec le client sur le prix.",
+    "tts": "Soit tu réimprimes tout, soit tu vends à perte, soit tu te disputes avec le client sur le prix.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, ton menu est sur le téléphone de tes clients : ils scannent le QR code sur la table.",
+    "tts": "Avec Bon app, ton menu est sur le téléphone de tes clients : ils scannent le QR code sur la table.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Un prix change ? Tu le modifies en quelques secondes, et il est à jour partout.",
+    "tts": "Un prix change ? Tu le modifies en quelques secondes, et il est à jour partout.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Plus d'impression. Plus de dispute.",
+    "tts": "Plus d'impression. Plus de dispute.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Écris MENU en commentaire, et on t'envoie un exemple de menu BonApp.",
+    "tts": "Écris MENU en commentaire, et on t'envoie un exemple de menu Bon app.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J08",
+  "date": "Lun. 14 déc.",
+  "titre": "« C'est pas moi. »",
+  "aspect": "Un accès par membre de l'équipe : qui a pris et encaissé quoi",
+  "ecran_0_2s": "3 serveurs. 1 erreur. « C'est pas moi. » 🤷🏾‍♂️",
+  "animation": [
+   "T1 : trois silhouettes de serveurs, trois bulles « C'est pas moi » qui s'empilent.",
+   "Nuage gris d'orage au-dessus de l'équipe.",
+   "T3 : logo BonApp.",
+   "T4 : écran avec trois profils (Awa, Moussa, Fanta), chaque commande porte un badge au nom du serveur.",
+   "Étoile dorée sur le meilleur serveur.",
+   "T7 : « Envoie à un gérant 📲 » + WhatsApp."
+  ],
+  "legende": "Erreurs de caisse et personne n'est responsable ? Un accès par serveur avec BonApp 👇 #bamako #gerant #restaurantbamako #equipe #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Il manque de l'argent. Trois serveurs. Et tous disent : « C'est pas moi. »",
+    "tts": "Il manque de l'argent. Trois serveurs. Et tous disent : « C'est pas moi. »",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Quand tout le monde touche à tout sans laisser de trace, personne n'est responsable, et l'ambiance se gâte.",
+    "tts": "Quand tout le monde touche à tout sans laisser de trace, personne n'est responsable, et l'ambiance se gâte.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Dans BonApp, chaque membre de l'équipe a son propre accès.",
+    "tts": "Dans Bon app, chaque membre de l'équipe a son propre accès.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu sais qui a pris quelle commande, et qui l'a encaissée.",
+    "tts": "Tu sais qui a pris quelle commande, et qui l'a encaissée.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Chacun répond de son travail. Et les bons serveurs sont enfin reconnus.",
+    "tts": "Chacun répond de son travail. Et les bons serveurs sont enfin reconnus.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie ça à un gérant qui vit cette situation.",
+    "tts": "Envoie ça à un gérant qui vit cette situation.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J09",
+  "date": "Mar. 15 déc.",
+  "titre": "Tu es au mariage. Ton resto tourne comment ?",
+  "aspect": "Suivi à distance : commandes et ventes en direct",
+  "ecran_0_2s": "Tu n'es pas au resto. Tu sais ce qui s'y passe ? 👀",
+  "animation": [
+   "T1 : ambiance fête (confettis, musique), une bulle « Et le resto ? » apparaît.",
+   "Restaurant dessiné avec un grand point d'interrogation, caisse floutée.",
+   "T3 : logo BonApp.",
+   "T4 : téléphone avec carte « En direct », commandes qui arrivent, ventes du jour qui montent.",
+   "Volant de voiture / manette « Tu pilotes ».",
+   "T7 : « Identifie un patron 👇 » + WhatsApp."
+  ],
+  "legende": "Suis ton restaurant depuis ton téléphone, même quand tu n'es pas là 📱 #bamako #patron #restaurantmali #entrepreneurmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Tu es au mariage de ton cousin. Ton restaurant, lui, est ouvert. Il se passe quoi, là-bas ?",
+    "tts": "Tu es au mariage de ton cousin. Ton restaurant, lui, est ouvert. Il se passe quoi, là-bas ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Sans toi sur place, tu ne sais ni combien de clients sont venus, ni combien est entré en caisse.",
+    "tts": "Sans toi sur place, tu ne sais ni combien de clients sont venus, ni combien est entré en caisse.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, tu ouvres ton téléphone, où que tu sois.",
+    "tts": "Avec Bon app, tu ouvres ton téléphone, où que tu sois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu vois les commandes en cours et les ventes du jour, en direct.",
+    "tts": "Tu vois les commandes en cours et les ventes du jour, en direct.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tu ne surveilles plus ton restaurant. Tu le pilotes.",
+    "tts": "Tu ne surveilles plus ton restaurant. Tu le pilotes.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Identifie un patron qui ne prend jamais un jour de repos.",
+    "tts": "Identifie un patron qui ne prend jamais un jour de repos.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J10",
+  "date": "Mer. 16 déc.",
+  "titre": "Pas besoin d'une machine hors de prix",
+  "aspect": "Formule gratuite, sur le téléphone que tu as déjà",
+  "ecran_0_2s": "Logiciel de resto = machine hors de prix ? FAUX",
+  "animation": [
+   "T1 : une grosse caisse enregistreuse avec une étiquette de prix « ??? F » qui explose en « FAUX ».",
+   "Grand restaurant brillant d'un côté, petit maquis de l'autre, cadenas sur le petit.",
+   "T3 : le cadenas saute, logo BonApp.",
+   "T4 : un téléphone Android simple, quatre fonctions qui s'allument, badge « 0 F ».",
+   "Panier d'achat vide avec « Rien à acheter ».",
+   "T7 : bulle « GRATUIT » + WhatsApp."
+  ],
+  "legende": "Logiciel de gestion de restaurant gratuit, sur ton téléphone, à Bamako 🇲🇱 #bamako #logicielrestaurant #gratuit #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Pour gérer son restaurant avec un logiciel, il faut acheter une machine hors de prix ? Faux.",
+    "tts": "Pour gérer son restaurant avec un logiciel, il faut acheter une machine hors de prix ? Faux.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Beaucoup de patrons pensent que c'est réservé aux grands restaurants.",
+    "tts": "Beaucoup de patrons pensent que c'est réservé aux grands restaurants.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp marche sur le téléphone ou la tablette que tu as déjà.",
+    "tts": "Bon app marche sur le téléphone ou la tablette que tu as déjà.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Et il existe une formule gratuite, pour toujours : commandes, cuisine, encaissement et ventes du jour.",
+    "tts": "Et il existe une formule gratuite, pour toujours : commandes, cuisine, encaissement et ventes du jour.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tu commences sans rien acheter.",
+    "tts": "Tu commences sans rien acheter.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Écris GRATUIT en commentaire, et on t'explique comment démarrer.",
+    "tts": "Écris GRATUIT en commentaire, et on t'explique comment démarrer.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J11",
+  "date": "Jeu. 17 déc.",
+  "titre": "Ça fait 15 minutes qu'il lève la main",
+  "aspect": "Le client commande seul depuis sa table (QR code)",
+  "ecran_0_2s": "Ça fait 15 min qu'il lève la main 🙋🏾‍♂️",
+  "animation": [
+   "T1 : un bras levé qui fatigue, chronomètre « 15:00 ».",
+   "Serveurs (icônes) qui courent dans tous les sens, aucun ne regarde la table.",
+   "T3 puis T4 : QR code posé sur la table, scan.",
+   "Le client touche « Commander », le ticket file vers la cuisine (T5).",
+   "Serveur qui pose un plat avec le sourire.",
+   "T7 : « Envoie à ton gérant 📲 » + WhatsApp + Essai gratuit."
+  ],
+  "legende": "Tes clients commandent depuis leur table avec un QR code : moins d'attente, plus de ventes 📲 #bamako #qrcode #restaurantbamako #commande #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Ça fait quinze minutes qu'il lève la main. Personne ne le voit.",
+    "tts": "Ça fait quinze minutes qu'il lève la main. Personne ne le voit.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Le samedi soir, tes serveurs ne peuvent pas être partout à la fois.",
+    "tts": "Le samedi soir, tes serveurs ne peuvent pas être partout à la fois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, le client scanne le QR code sur sa table,",
+    "tts": "Avec Bon app, le client scanne le QR code sur sa table,",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "choisit ses plats, et commande depuis son propre téléphone. La commande part directement en cuisine.",
+    "tts": "choisit ses plats, et commande depuis son propre téléphone. La commande part directement en cuisine.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tes serveurs servent, au lieu de courir après les commandes.",
+    "tts": "Tes serveurs servent, au lieu de courir après les commandes.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie cette vidéo à ton gérant.",
+    "tts": "Envoie cette vidéo à ton gérant.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J12",
+  "date": "Ven. 18 déc.",
+  "titre": "Réseau : 0 barre. Clients : 12 tables.",
+  "aspect": "Mode hors ligne : les commandes continuent quand la connexion coupe",
+  "ecran_0_2s": "Réseau : 0 barre. Clients : 12 tables 📵",
+  "animation": [
+   "T2 : barres de réseau qui tombent à 0, compteur de tables qui monte à 12.",
+   "Écran qui « grésille », icône de wifi barrée.",
+   "T3 : logo BonApp, le téléphone s'allume.",
+   "T4 : badge « Hors ligne » orange, les commandes s'empilent quand même, puis le réseau revient et tout part (flèches vertes).",
+   "Gros « ✓ Rien perdu ».",
+   "T7 : bulle « Combien de coupures ? » + WhatsApp."
+  ],
+  "legende": "Restaurant au Mali et connexion qui coupe ? BonApp continue de prendre les commandes 📵 #bamako #connexion #restaurantmali #gestionrestaurant #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Réseau : zéro barre. Clients : douze tables.",
+    "tts": "Réseau : zéro barre. Clients : douze tables.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Au Mali, la connexion coupe quand elle veut. Et ton service, lui, ne peut pas s'arrêter.",
+    "tts": "Au Mali, la connexion coupe quand elle veut. Et ton service, lui, ne peut pas s'arrêter.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp s'installe sur le téléphone comme une vraie application.",
+    "tts": "Bon app s'installe sur le téléphone comme une vraie application.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Si le réseau coupe, ton serveur continue d'enregistrer les commandes. Elles partent toutes seules dès que la connexion revient.",
+    "tts": "Si le réseau coupe, ton serveur continue d'enregistrer les commandes. Elles partent toutes seules dès que la connexion revient.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Pas de panique. Pas de commande perdue.",
+    "tts": "Pas de panique. Pas de commande perdue.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Ta connexion coupe combien de fois par jour ? Réponds en commentaire.",
+    "tts": "Ta connexion coupe combien de fois par jour ? Réponds en commentaire.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J13",
+  "date": "Sam. 19 déc.",
+  "titre": "Deux familles, une seule table",
+  "aspect": "Réservations dans l'application",
+  "ecran_0_2s": "2 familles. 1 table. Même heure. 😬",
+  "animation": [
+   "T1 : deux groupes de silhouettes qui arrivent devant une même table, éclair entre les deux.",
+   "Un post-it qui s'envole et disparaît.",
+   "T3 : logo BonApp.",
+   "T4 : planning du soir avec créneaux « 19 h · Famille Traoré · 6 pers. » qui se remplissent.",
+   "Table avec une seule famille souriante, check vert.",
+   "T7 : « Fêtes de fin d'année 🎉 Envoie à un organisateur » + WhatsApp."
+  ],
+  "legende": "Réservations de restaurant pour les fêtes : fini les doubles réservations 🎉 #bamako #reservation #fetes #restaurantbamako #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Deux familles. Une seule table. Même heure.",
+    "tts": "Deux familles. Une seule table. Même heure.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "La réservation était notée sur un bout de papier… que personne n'a retrouvé.",
+    "tts": "La réservation était notée sur un bout de papier… que personne n'a retrouvé.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, les réservations sont dans l'application.",
+    "tts": "Avec Bon app, les réservations sont dans l'application.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Nom, heure, nombre de personnes : toute l'équipe voit le planning de la soirée.",
+    "tts": "Nom, heure, nombre de personnes : toute l'équipe voit le planning de la soirée.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Plus de double réservation. Plus de client vexé.",
+    "tts": "Plus de double réservation. Plus de client vexé.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie ça à quelqu'un qui organise un repas de fin d'année au restaurant.",
+    "tts": "Envoie ça à quelqu'un qui organise un repas de fin d'année au restaurant.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J14",
+  "date": "Dim. 20 déc. (9 h)",
+  "titre": "Un menu sans photo",
+  "aspect": "Menu avec photos, prix et description",
+  "ecran_0_2s": "Ton menu sans photo te fait perdre des ventes 📸",
+  "animation": [
+   "T1 : menu texte gris et triste, le même plat coché encore et encore.",
+   "Deux plats cachés sous un drap (capitaine, jus de gingembre), points d'interrogation.",
+   "T3 puis T4 : le menu BonApp s'ouvre, les photos apparaissent une par une (pop-in).",
+   "Panier qui se remplit : +1, +2, +3.",
+   "Appareil photo + soleil : astuce « lumière du jour ».",
+   "T7 : « Garde la vidéo 🔖 » + WhatsApp."
+  ],
+  "legende": "Menu digital avec photos pour ton restaurant : tes clients commandent plus 📸 #bamako #menudigital #restaurantmali #cuisinemalienne #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Un menu sans photo, c'est un client qui commande toujours la même chose.",
+    "tts": "Un menu sans photo, c'est un client qui commande toujours la même chose.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Il ne connaît pas ton capitaine braisé, ni ton jus de gingembre maison. Alors il ne les prend pas.",
+    "tts": "Il ne connaît pas ton capitaine braisé, ni ton jus de gingembre maison. Alors il ne les prend pas.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, chaque plat a sa photo, son prix et sa description, sur le téléphone du client.",
+    "tts": "Avec Bon app, chaque plat a sa photo, son prix et sa description, sur le téléphone du client.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Il voit, il a faim, il commande. Et il découvre tes autres plats.",
+    "tts": "Il voit, il a faim, il commande. Et il découvre tes autres plats.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Une belle photo, c'est un vendeur qui ne se fatigue jamais.",
+    "tts": "Une belle photo, c'est un vendeur qui ne se fatigue jamais.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Garde la vidéo, et demain, prends tes plats en photo à la lumière du jour.",
+    "tts": "Garde la vidéo, et demain, prends tes plats en photo à la lumière du jour.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J15",
+  "date": "Lun. 21 déc.",
+  "titre": "Plus d'huile. 20 h. Salle pleine.",
+  "aspect": "Alerte quand un ingrédient passe sous le seuil",
+  "ecran_0_2s": "Plus d'huile. 20 h. Salle pleine. 🛢️",
+  "animation": [
+   "T1 : bidon d'huile qui se vide en trois secondes, horloge « 20:00 », salle pleine.",
+   "Silhouette qui court, tickets qui se figent.",
+   "T3 : logo BonApp.",
+   "T4 : jauge « Huile » qui descend, passe la ligne rouge, notification « Stock bas : huile ».",
+   "Liste de courses qui se coche à l'avance.",
+   "T7 : bulle « Mon produit : … » + WhatsApp."
+  ],
+  "legende": "Rupture de stock en plein service ? BonApp t'alerte avant 🛢️ #bamako #stock #restaurantbamako #cuisine #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Plus d'huile. Vingt heures. Salle pleine.",
+    "tts": "Plus d'huile. Vingt heures. Salle pleine.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Quelqu'un court au marché, les commandes s'arrêtent, et les clients s'impatientent.",
+    "tts": "Quelqu'un court au marché, les commandes s'arrêtent, et les clients s'impatientent.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp te prévient avant : dès qu'un ingrédient passe sous ton seuil, tu as une alerte.",
+    "tts": "Bon app te prévient avant : dès qu'un ingrédient passe sous ton seuil, tu as une alerte.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Huile, oignons, poulet, boissons : tu rachètes à temps, pas en panique.",
+    "tts": "Huile, oignons, poulet, boissons : tu rachètes à temps, pas en panique.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Un service qui ne s'arrête jamais en plein rush.",
+    "tts": "Un service qui ne s'arrête jamais en plein rush.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Quel produit te manque toujours au pire moment ? Dis-le en commentaire.",
+    "tts": "Quel produit te manque toujours au pire moment ? Dis-le en commentaire.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J16",
+  "date": "Mar. 22 déc.",
+  "titre": "« L'informatique, c'est pas mon truc. »",
+  "aspect": "Installation et formation offertes, sur place",
+  "ecran_0_2s": "« L'informatique, c'est pas mon truc. » 🙅🏾‍♂️",
+  "animation": [
+   "T1 : bulle de citation avec un ordinateur qui fume.",
+   "Trois peurs qui apparaissent en icônes : sablier, équipe perdue, écran cassé.",
+   "T3 : logo BonApp, petite moto qui arrive devant un restaurant.",
+   "Tableau blanc « Formation », équipe autour d'un téléphone, badge « Offert ».",
+   "T6 : à gauche l'icône WhatsApp, à droite BonApp, signe « = ».",
+   "T7 : « Identifie un patron 👇 » + WhatsApp."
+  ],
+  "legende": "Pas à l'aise avec la technologie ? On installe BonApp et on forme ton équipe, sur place 🤝 #bamako #formation #restaurantmali #patron #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Moi, l'informatique, c'est pas mon truc. »",
+    "tts": "« Moi, l'informatique, c'est pas mon truc. »",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Tu as peur de perdre du temps, que ton équipe ne suive pas, ou de tout casser.",
+    "tts": "Tu as peur de perdre du temps, que ton équipe ne suive pas, ou de tout casser.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, on vient chez toi.",
+    "tts": "Avec Bon app, on vient chez toi.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "On installe tout, et on forme ton équipe sur place. C'est offert.",
+    "tts": "On installe tout, et on forme ton équipe sur place. C'est offert.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Si ton serveur sait envoyer un message WhatsApp, il sait utiliser BonApp.",
+    "tts": "Si ton serveur sait envoyer un message Ouatsape, il sait utiliser Bon app.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Tu connais un patron qui dit ça ? Identifie-le.",
+    "tts": "Tu connais un patron qui dit ça ? Identifie-le.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J17",
+  "date": "Mer. 23 déc.",
+  "titre": "« Il reste une table pour six ? »",
+  "aspect": "Plan de salle : tables libres et occupées d'un coup d'œil",
+  "ecran_0_2s": "« Il reste une table pour 6 ? » 🤔",
+  "animation": [
+   "T1 : bulle de question, serveur qui part en courant (traînée de mouvement).",
+   "Famille debout à l'entrée, montre qui tourne.",
+   "T3 : logo BonApp.",
+   "T4 : plan de salle vu du dessus, tables vertes (libres) et rouges (occupées), une table de 6 clignote en vert.",
+   "La famille s'assoit, check.",
+   "T7 : « Série BonApp ➡️ Abonne-toi » + WhatsApp."
+  ],
+  "legende": "Plan de salle sur téléphone : place tes clients sans les faire attendre 🪑 #bamako #plandesalle #restaurantbamako #accueil #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Il reste une table pour six ? » Et ton serveur part faire le tour de la salle.",
+    "tts": "« Il reste une table pour six ? » Et ton serveur part faire le tour de la salle.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Pendant ce temps, la famille attend debout à l'entrée.",
+    "tts": "Pendant ce temps, la famille attend debout à l'entrée.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, ton plan de salle est dans le téléphone.",
+    "tts": "Avec Bon app, ton plan de salle est dans le téléphone.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tables libres, occupées, en commande : tu le vois d'un coup d'œil, et tu places tes clients tout de suite.",
+    "tts": "Tables libres, occupées, en commande : tu le vois d'un coup d'œil, et tu places tes clients tout de suite.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Un accueil rapide. Une salle mieux remplie.",
+    "tts": "Un accueil rapide. Une salle mieux remplie.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Abonne-toi pour la suite de la série.",
+    "tts": "Abonne-toi pour la suite de la série.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J18",
+  "date": "Jeu. 24 déc.",
+  "titre": "19 h 30. 15 commandes. 1 cuisine.",
+  "aspect": "Écran cuisine : commandes dans l'ordre, salle informée",
+  "ecran_0_2s": "19 h 30. 15 commandes. 1 cuisine. 🔥",
+  "animation": [
+   "T2 : compteur de commandes 1 → 15 très vite, flammes stylisées.",
+   "Tas de tickets qui s'effondre.",
+   "T3 : logo BonApp avec une petite guirlande.",
+   "T5 : colonne de tickets numérotés 1, 2, 3…, le premier passe au vert « prêt ».",
+   "Chef (icône) calme, check.",
+   "T7 : « Bonnes fêtes 🎄 Partage à un restaurateur » + WhatsApp."
+  ],
+  "legende": "Le rush des fêtes sans chaos en cuisine 🔥 Bonnes fêtes aux restaurateurs de Bamako #bamako #fetes #cuisine #restaurantbamako #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Dix-neuf heures trente. Quinze commandes en même temps. Une seule cuisine.",
+    "tts": "Dix-neuf heures trente. Quinze commandes en même temps. Une seule cuisine.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Les papiers s'empilent, on cuisine dans le désordre, et ce sont les premières tables qui attendent le plus.",
+    "tts": "Les papiers s'empilent, on cuisine dans le désordre, et ce sont les premières tables qui attendent le plus.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, l'écran cuisine affiche les commandes dans l'ordre d'arrivée.",
+    "tts": "Avec Bon app, l'écran cuisine affiche les commandes dans l'ordre d'arrivée.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Le chef sait quoi lancer maintenant, et la salle voit ce qui est prêt.",
+    "tts": "Le chef sait quoi lancer maintenant, et la salle voit ce qui est prêt.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Même un soir de fête, ton service reste propre.",
+    "tts": "Même un soir de fête, ton service reste propre.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Bonnes fêtes aux restaurateurs qui travaillent ce soir. Partage-leur cette vidéo.",
+    "tts": "Bonnes fêtes aux restaurateurs qui travaillent ce soir. Partage-leur cette vidéo.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J19",
+  "date": "Ven. 25 déc.",
+  "titre": "« Ces applis, c'est pour l'Europe »",
+  "aspect": "Pensé pour le Mali : FCFA, Android, connexion qui coupe",
+  "ecran_0_2s": "« Ces applis, c'est pour l'Europe. Pas pour Bamako. »",
+  "animation": [
+   "T1 : bulle de citation sur fond de carte du monde.",
+   "Trois étiquettes barrées : « € », « Wi-Fi parfait », « PC ».",
+   "T3 : la carte zoome sur le Mali puis Bamako, logo BonApp.",
+   "T4 : téléphone Android avec « F CFA », badge « Hors ligne » et écran BonApp.",
+   "Drapeau du Mali discret 🇲🇱, poignée de main.",
+   "T7 : « Republie 🇲🇱 » + WhatsApp."
+  ],
+  "legende": "Une application de gestion de restaurant faite à Bamako, pour le Mali 🇲🇱 #bamako #mali #techmali #startupmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Ces applications-là, c'est pour l'Europe. Pas pour Bamako. »",
+    "tts": "« Ces applications-là, c'est pour l'Europe. Pas pour Bamako. »",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Prix en euros, internet parfait, gros ordinateurs : la plupart des logiciels ne sont pas faits pour nous.",
+    "tts": "Prix en euros, internet parfait, gros ordinateurs : la plupart des logiciels ne sont pas faits pour nous.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp, si. Il est fait à Bamako, pour les restaurants du Mali.",
+    "tts": "Bon app, si. Il est fait à Bamako, pour les restaurants du Mali.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Prix en francs CFA, téléphone Android, connexion qui coupe : tout a été pensé pour notre réalité.",
+    "tts": "Prix en francs CFA, téléphone Android, connexion qui coupe : tout a été pensé pour notre réalité.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Une appli d'ici, avec un support d'ici.",
+    "tts": "Une appli d'ici, avec un support d'ici.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Republie si tu crois en la tech malienne.",
+    "tts": "Republie si tu crois en la tech malienne.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J20",
+  "date": "Sam. 26 déc.",
+  "titre": "« Désolé, y'en a plus. »",
+  "aspect": "Retirer un plat épuisé du menu en un geste",
+  "ecran_0_2s": "« Désolé, y'en a plus. » 😑",
+  "animation": [
+   "T1 : bulle de citation, visage de client qui passe de 😊 à 😑.",
+   "Sablier, puis assiette vide qui tourne.",
+   "T3 : logo BonApp.",
+   "T4 : liste du menu, un interrupteur « Disponible » passe sur « Épuisé », la ligne du plat se grise et disparaît.",
+   "Client qui choisit un autre plat, check.",
+   "T7 : bulle « Raconte 👇 » + WhatsApp."
+  ],
+  "legende": "Plat épuisé ? Retire-le du menu de tes clients en un geste avec BonApp ✋ #bamako #restaurantmali #menu #serviceclient #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Désolé, y'en a plus. » La phrase qui énerve tous les clients.",
+    "tts": "« Désolé, y'en a plus. » La phrase qui énerve tous les clients.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Il a choisi, il a attendu, et on revient lui dire que le plat est fini.",
+    "tts": "Il a choisi, il a attendu, et on revient lui dire que le plat est fini.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Dans BonApp, un plat est terminé ? Tu le désactives en un geste.",
+    "tts": "Dans Bon app, un plat est terminé ? Tu le désactives en un geste.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Il disparaît du menu de tes clients et de tes serveurs. Plus personne ne peut le commander.",
+    "tts": "Il disparaît du menu de tes clients et de tes serveurs. Plus personne ne peut le commander.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Le client choisit seulement ce qui est disponible. Service propre.",
+    "tts": "Le client choisit seulement ce qui est disponible. Service propre.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Ça t'est déjà arrivé ? Raconte en commentaire.",
+    "tts": "Ça t'est déjà arrivé ? Raconte en commentaire.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J21",
+  "date": "Dim. 27 déc. (9 h)",
+  "titre": "« Mon téléphone n'a plus de place. »",
+  "aspect": "Pas besoin du Play Store : s'installe depuis un lien (PWA)",
+  "ecran_0_2s": "« Mon téléphone n'a plus de place. » 📵",
+  "animation": [
+   "T1 : barre de stockage rouge « 99 % plein ».",
+   "Avalanche de photos et de vocaux, message « Espace insuffisant ».",
+   "T3 : logo BonApp.",
+   "T4 : lien qui s'ouvre, bouton « Ajouter à l'écran d'accueil », l'icône BonApp se pose parmi les autres.",
+   "Petit téléphone avec un pouce levé.",
+   "T7 : « Envoie à un ami 😅 » + WhatsApp."
+  ],
+  "legende": "Pas de place sur ton téléphone ? BonApp s'installe sans Play Store 📲 #bamako #android #restaurantmali #application #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Une application ? Mon téléphone n'a plus de place. »",
+    "tts": "« Une application ? Mon téléphone n'a plus de place. »",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Photos, vidéos WhatsApp : la mémoire est pleine, et le Play Store refuse tout.",
+    "tts": "Photos, vidéos Ouatsape : la mémoire est pleine, et le Plé Store refuse tout.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp, tu n'as pas besoin de le télécharger sur le Play Store.",
+    "tts": "Bon app, tu n'as pas besoin de le télécharger sur le Plé Store.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu ouvres le lien, tu l'ajoutes à ton écran d'accueil, et il s'ouvre comme une vraie application.",
+    "tts": "Tu ouvres le lien, tu l'ajoutes à ton écran d'accueil, et il s'ouvre comme une vraie application.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Même un petit téléphone Android suffit.",
+    "tts": "Même un petit téléphone Android suffit.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie ça à quelqu'un qui supprime ses photos tous les mois.",
+    "tts": "Envoie ça à quelqu'un qui supprime ses photos tous les mois.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J22",
+  "date": "Lun. 28 déc.",
+  "titre": "47 messages non lus, 3 sont des commandes",
+  "aspect": "Commandes en livraison depuis le menu en ligne",
+  "ecran_0_2s": "47 messages non lus. 3 sont des commandes. 📩",
+  "animation": [
+   "T2 : badge de notifications qui monte à 47, bulles de vocaux et stickers qui défilent.",
+   "Trois bulles « commande » qui se noient dans le flot.",
+   "T3 : logo BonApp.",
+   "T4 puis T5 : menu en ligne, bouton « Livraison », la commande arrive en cuisine avec les plats listés.",
+   "T6 : à gauche le fil WhatsApp en désordre, à droite la commande BonApp nette.",
+   "T7 : bulle « LIVRAISON » + WhatsApp."
+  ],
+  "legende": "Tu prends tes commandes de livraison sur WhatsApp ? Il y a plus simple 📦 #bamako #livraison #restaurantbamako #commande #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Quarante-sept messages WhatsApp non lus. Trois sont des commandes. Lesquelles ?",
+    "tts": "Quarante-sept messages Ouatsape non lus. Trois sont des commandes. Lesquelles ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Une commande noyée entre les vocaux et les stickers, c'est un client qui mange ailleurs.",
+    "tts": "Une commande noyée entre les vocaux et les stickers, c'est un client qui mange ailleurs.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, ton client commande en livraison depuis ton menu en ligne.",
+    "tts": "Avec Bon app, ton client commande en livraison depuis ton menu en ligne.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "La commande arrive directement en cuisine, avec le détail des plats. Rien ne se perd dans la discussion.",
+    "tts": "La commande arrive directement en cuisine, avec le détail des plats. Rien ne se perd dans la discussion.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tu gardes WhatsApp pour parler, pas pour chercher.",
+    "tts": "Tu gardes Ouatsape pour parler, pas pour chercher.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Écris LIVRAISON en commentaire si tu prends tes commandes sur WhatsApp.",
+    "tts": "Écris LIVRAISON en commentaire si tu prends tes commandes sur Ouatsape.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J23",
+  "date": "Mar. 29 déc.",
+  "titre": "Premier jour du nouveau serveur",
+  "aspect": "Menu et prix dans le téléphone du serveur, total calculé",
+  "ecran_0_2s": "Nouveau serveur. Il ne connaît AUCUN prix. 😰",
+  "animation": [
+   "T1 : badge « Nouveau » sur un serveur, points d'interrogation autour de lui.",
+   "Bulles « C'est combien ? » qui s'accumulent, puis un prix inventé qui clignote en rouge.",
+   "T3 : logo BonApp.",
+   "T4 : le serveur touche 3 plats, le total s'additionne, la commande file en cuisine (T5).",
+   "Badge « Nouveau » qui devient « Pro ».",
+   "T7 : « Abonne-toi ➕ » + WhatsApp."
+  ],
+  "legende": "Former un nouveau serveur en une journée : le menu et les prix sont dans son téléphone 📱 #bamako #serveur #recrutement #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Premier jour du nouveau serveur. Il ne connaît aucun prix, aucun plat.",
+    "tts": "Premier jour du nouveau serveur. Il ne connaît aucun prix, aucun plat.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Il te demande toutes les deux minutes. Ou pire : il invente.",
+    "tts": "Il te demande toutes les deux minutes. Ou pire : il invente.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, tout le menu est dans son téléphone, avec les prix exacts.",
+    "tts": "Avec Bon app, tout le menu est dans son téléphone, avec les prix exacts.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Il touche les plats, le total se calcule tout seul, et la commande part en cuisine.",
+    "tts": "Il touche les plats, le total se calcule tout seul, et la commande part en cuisine.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Dès le premier jour, il travaille comme un ancien.",
+    "tts": "Dès le premier jour, il travaille comme un ancien.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Abonne-toi si tu recrutes souvent.",
+    "tts": "Abonne-toi si tu recrutes souvent.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J24",
+  "date": "Mer. 30 déc.",
+  "titre": "Ton associé veut les chiffres",
+  "aspect": "Rapports exportés en PDF ou en tableau",
+  "ecran_0_2s": "Ton associé veut les chiffres. Tu sors… le cahier 📒",
+  "animation": [
+   "T1 : bulle « Les chiffres ? », un cahier corné qui tombe sur la table.",
+   "Pages raturées qui défilent, calculatrice qui fume.",
+   "T3 : logo BonApp.",
+   "T4 : bouton « Exporter » → deux fichiers « PDF » et « Tableau », qui s'envolent vers une bulle WhatsApp.",
+   "Trois icônes qui reçoivent le rapport : associé, banque, comptable.",
+   "T7 : « Envoie à ton associé 🤝 » + WhatsApp."
+  ],
+  "legende": "Bilan de fin d'année de ton restaurant : des rapports propres en PDF 📊 #bamako #bilan #comptabilite #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Ton associé veut voir les chiffres de l'année. Et toi, tu sors… le cahier.",
+    "tts": "Ton associé veut voir les chiffres de l'année. Et toi, tu sors… le cahier.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Des pages raturées, des additions à refaire, et une discussion qui commence mal.",
+    "tts": "Des pages raturées, des additions à refaire, et une discussion qui commence mal.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Avec BonApp, tes ventes sont déjà rangées.",
+    "tts": "Avec Bon app, tes ventes sont déjà rangées.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu exportes ton rapport en PDF ou en tableau, et tu l'envoies sur WhatsApp en quelques secondes.",
+    "tts": "Tu exportes ton rapport en PDF ou en tableau, et tu l'envoies sur Ouatsape en quelques secondes.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Ton associé, ta banque ou ton comptable ont enfin des chiffres propres.",
+    "tts": "Ton associé, ta banque ou ton comptable ont enfin des chiffres propres.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie cette vidéo à ton associé. Il comprendra.",
+    "tts": "Envoie cette vidéo à ton associé. Il comprendra.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J25",
+  "date": "Jeu. 31 déc.",
+  "titre": "« Et si mon concurrent voyait mes chiffres ? »",
+  "aspect": "Chaque restaurant a son espace fermé et protégé",
+  "ecran_0_2s": "Et si ton concurrent voyait tes chiffres ? 🔒",
+  "animation": [
+   "T1 : silhouette avec des jumelles qui regarde une vitrine de restaurant.",
+   "Trois dossiers « Ventes », « Clients », « Menu » qui s'empilent.",
+   "T3 : logo BonApp.",
+   "T4 : plusieurs restaurants dans des bulles séparées, chacune avec un cadenas ; une flèche qui essaie de passer est bloquée.",
+   "Gros cadenas qui se ferme, « À toi ».",
+   "T7 : bulle « Ta question ? » + WhatsApp."
+  ],
+  "legende": "Tes données de restaurant sont-elles protégées ? Réponse en 30 secondes 🔒 #bamako #securite #restaurantmali #donnees #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "« Et si mon concurrent voyait mes chiffres ? » C'est souvent la première question des patrons.",
+    "tts": "« Et si mon concurrent voyait mes chiffres ? » C'est souvent la première question des patrons.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Tes ventes, tes clients, ton menu : c'est ton business. Ça ne regarde personne.",
+    "tts": "Tes ventes, tes clients, ton menu : c'est ton business. Ça ne regarde personne.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Dans BonApp, chaque restaurant a son propre espace, fermé.",
+    "tts": "Dans Bon app, chaque restaurant a son propre espace, fermé.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Des règles de sécurité empêchent un restaurant de voir les données d'un autre, même si tout le monde utilise la même application.",
+    "tts": "Des règles de sécurité empêchent un restaurant de voir les données d'un autre, même si tout le monde utilise la même application.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Tes chiffres restent à toi.",
+    "tts": "Tes chiffres restent à toi.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Tu as une autre question sur BonApp ? Pose-la en commentaire, on te répond en vidéo.",
+    "tts": "Tu as une autre question sur Bon app ? Pose-la en commentaire, on te répond en vidéo.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J26",
+  "date": "Ven. 1er janv.",
+  "titre": "500 F par jour",
+  "aspect": "Formule Starter : 15 000 F par mois",
+  "ecran_0_2s": "500 F par jour pour gérer ton resto 💰",
+  "animation": [
+   "T2 : pièce de 500 F qui tourne, « /jour ».",
+   "Une assiette et la pièce sur une balance, équilibre.",
+   "T3 puis T4 : cinq fonctions qui s'allument en liste.",
+   "Carte « Gratuit · 0 F » qui glisse à côté.",
+   "Ticket perdu avec « −2 500 F » (exemple).",
+   "T7 : bulle « PRIX » + WhatsApp."
+  ],
+  "legende": "Combien coûte une application de gestion de restaurant au Mali ? 500 F par jour 💰 #bamako #prix #restaurantmali #logicielrestaurant #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Cinq cents francs par jour. C'est le prix de BonApp Starter.",
+    "tts": "Cinq cents francs par jour. C'est le prix de Bon app Starter.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "À peine le prix d'un petit plat, pour un restaurant organisé du matin au soir.",
+    "tts": "À peine le prix d'un petit plat, pour un restaurant organisé du matin au soir.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Tu as les commandes, la cuisine en direct, l'encaissement, ton stock, et tes ventes de la semaine et du mois.",
+    "tts": "Tu as les commandes, la cuisine en direct, l'encaissement, ton stock, et tes ventes de la semaine et du mois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Et si tu veux juste essayer, la formule gratuite existe, sans limite de temps.",
+    "tts": "Et si tu veux juste essayer, la formule gratuite existe, sans limite de temps.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Combien te coûte une seule commande perdue ?",
+    "tts": "Combien te coûte une seule commande perdue ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Écris PRIX en commentaire, et on t'envoie toutes les formules.",
+    "tts": "Écris PRIX en commentaire, et on t'envoie toutes les formules.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J27",
+  "date": "Sam. 2 janv.",
+  "titre": "Ton resto a fait combien en décembre ?",
+  "aspect": "Ventes de la semaine et du mois, sans calcul",
+  "ecran_0_2s": "Ton resto a fait combien en décembre ? 🤔",
+  "animation": [
+   "T1 : grand point d'interrogation sur « Décembre », confettis qui retombent.",
+   "Trois sacs qui se vident : « Loyer », « Salaires », « Marché ».",
+   "T3 : logo BonApp.",
+   "T4 : graphique de barres jour / semaine / mois qui pousse, comparaison « vs novembre ».",
+   "« 2027 » avec un graphique qui monte.",
+   "T7 : « Garde la vidéo 🔖 » + WhatsApp."
+  ],
+  "legende": "Le chiffre d'affaires de ton restaurant, jour par jour et mois par mois 📈 #bamako #chiffredaffaires #restaurantmali #gestion #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Question simple : ton restaurant a fait combien en décembre ? Pas « à peu près ». Combien ?",
+    "tts": "Question simple : ton restaurant a fait combien en décembre ? Pas « à peu près ». Combien ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "La salle était pleine pendant les fêtes. Mais entre le loyer, les salaires et le marché, il reste quoi ?",
+    "tts": "La salle était pleine pendant les fêtes. Mais entre le loyer, les salaires et le marché, il reste quoi ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp additionne tes ventes pour toi : par jour, par semaine, par mois.",
+    "tts": "Bon app additionne tes ventes pour toi : par jour, par semaine, par mois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu vois si ce mois-ci est meilleur que le précédent, sans cahier ni calculatrice.",
+    "tts": "Tu vois si ce mois-ci est meilleur que le précédent, sans cahier ni calculatrice.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Cette année, tu décides avec des chiffres, pas au feeling.",
+    "tts": "Cette année, tu décides avec des chiffres, pas au feeling.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Mets cette vidéo en favori, et regarde-la à la fin de chaque mois.",
+    "tts": "Mets cette vidéo en favori, et regarde-la à la fin de chaque mois.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J28",
+  "date": "Dim. 3 janv. (9 h)",
+  "titre": "Tu ouvres ton resto ? Évite cette erreur",
+  "aspect": "Bien démarrer dès le premier client",
+  "ecran_0_2s": "Tu ouvres ton resto en 2027 ? Évite cette erreur ⚠️",
+  "animation": [
+   "T1 : panneau « Ouverture bientôt », un cahier qui arrive avec un panneau ⚠️.",
+   "Calendrier qui saute 6 mois, cahier qui déborde de ratures.",
+   "T3 : logo BonApp.",
+   "T4 : trois blocs (Menu, Commandes, Caisse) qui s'emboîtent comme des briques.",
+   "Ruban d'inauguration coupé.",
+   "T7 : « Envoie à un futur restaurateur 📲 » + WhatsApp."
+  ],
+  "legende": "Ouvrir un restaurant à Bamako en 2027 : pars sur de bonnes bases 🚀 #bamako #ouvrirunrestaurant #entrepreneurmali #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Tu ouvres ton restaurant cette année ? Ne fais pas l'erreur de tout noter dans un cahier.",
+    "tts": "Tu ouvres ton restaurant cette année ? Ne fais pas l'erreur de tout noter dans un cahier.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Six mois après, tu ne sais plus ce qui marche, ni où part l'argent.",
+    "tts": "Six mois après, tu ne sais plus ce qui marche, ni où part l'argent.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Commence directement avec BonApp.",
+    "tts": "Commence directement avec Bon app.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Ton menu, tes commandes et ta caisse sont organisés dès le premier client.",
+    "tts": "Ton menu, tes commandes et ta caisse sont organisés dès le premier client.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Les bonnes habitudes, c'est maintenant. Pas dans six mois.",
+    "tts": "Les bonnes habitudes, c'est maintenant. Pas dans six mois.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Envoie cette vidéo à un ami qui veut ouvrir un restaurant.",
+    "tts": "Envoie cette vidéo à un ami qui veut ouvrir un restaurant.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J29",
+  "date": "Lun. 4 janv.",
+  "titre": "Il vient chaque vendredi depuis deux ans",
+  "aspect": "Fichier clients et fidélité",
+  "ecran_0_2s": "Il vient chaque vendredi. Tu connais son prénom ? 🤝",
+  "animation": [
+   "T1 : calendrier, tous les vendredis s'allument, une silhouette revient chaque fois.",
+   "Coffre au trésor rempli de visages de clients, cadenas « pas de liste ».",
+   "T3 : logo BonApp.",
+   "T4 : fiche client « Client fidèle · 104 visites · Plat préféré : riz gras », bouton « Récompenser ».",
+   "Le client revient avec trois amis.",
+   "T7 : bulle « Depuis … ans » + WhatsApp."
+  ],
+  "legende": "Fidéliser les clients de ton restaurant : connais-les, récompense-les 🤝 #bamako #fidelite #clients #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Il vient chaque vendredi depuis deux ans. Tu connais son prénom ? Son plat préféré ?",
+    "tts": "Il vient chaque vendredi depuis deux ans. Tu connais son prénom ? Son plat préféré ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Tes clients fidèles sont ton vrai trésor. Mais sans liste, tu ne peux ni les remercier, ni les faire revenir.",
+    "tts": "Tes clients fidèles sont ton vrai trésor. Mais sans liste, tu ne peux ni les remercier, ni les faire revenir.",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "BonApp garde la liste de tes clients et de leurs commandes.",
+    "tts": "Bon app garde la liste de tes clients et de leurs commandes.",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Tu sais qui revient, ce qu'il aime, et tu peux le récompenser.",
+    "tts": "Tu sais qui revient, ce qu'il aime, et tu peux le récompenser.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "Un client reconnu, c'est un client qui ramène ses amis.",
+    "tts": "Un client reconnu, c'est un client qui ramène ses amis.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Ton client le plus fidèle vient depuis combien de temps ? Dis-le en commentaire.",
+    "tts": "Ton client le plus fidèle vient depuis combien de temps ? Dis-le en commentaire.",
+    "pause": 0.35
+   }
+  ]
+ },
+ {
+  "video": "J30",
+  "date": "Mar. 5 janv.",
+  "titre": "Tu choisis la prochaine fonction",
+  "aspect": "Paiement mobile (bientôt) : la feuille de route avec les restaurateurs",
+  "ecran_0_2s": "Tu choisis la prochaine fonction de BonApp 🗳️",
+  "animation": [
+   "T1 : urne de vote qui tombe au centre, confettis.",
+   "Badge « Bientôt » sur une icône de paiement mobile.",
+   "Trois grosses cartes de couleur (orange, bleu, bleu clair) avec les noms en texte, sans logos officiels.",
+   "Compteur de votes qui s'anime à côté de chaque carte.",
+   "Mains qui construisent ensemble (briques).",
+   "T7 : « Vote 👇 · Résultat bientôt » + WhatsApp."
+  ],
+  "legende": "Orange Money, Moov Money ou Wave : lequel veux-tu en premier dans BonApp ? Vote 👇 #bamako #orangemoney #mobilemoney #restaurantmali #BonApp",
+  "script": [
+   {
+    "id": "l1",
+    "scene": 1,
+    "text": "Aujourd'hui, c'est toi qui décides de la prochaine fonction de BonApp.",
+    "tts": "Aujourd'hui, c'est toi qui décides de la prochaine fonction de Bon app.",
+    "pause": 0.35
+   },
+   {
+    "id": "l2",
+    "scene": 2,
+    "text": "Le paiement mobile arrive bientôt. Mais par lequel on commence ?",
+    "tts": "Le paiement mobile arrive bientôt. Mais par lequel on commence ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l3",
+    "scene": 3,
+    "text": "Orange Money ? Moov Money ? Ou Wave ?",
+    "tts": "Orange Money ? Mouv Money ? Ou Ouève ?",
+    "pause": 0.35
+   },
+   {
+    "id": "l4",
+    "scene": 4,
+    "text": "Vote en commentaire. Le plus demandé passe en premier.",
+    "tts": "Vote en commentaire. Le plus demandé passe en premier.",
+    "pause": 0.35
+   },
+   {
+    "id": "l5",
+    "scene": 5,
+    "text": "BonApp se construit avec les restaurateurs.",
+    "tts": "Bon app se construit avec les restaurateurs.",
+    "pause": 0.35
+   },
+   {
+    "id": "l6",
+    "scene": 6,
+    "text": "Abonne-toi pour voir le résultat du vote.",
+    "tts": "Abonne-toi pour voir le résultat du vote.",
+    "pause": 0.35
+   }
+  ]
+ }
+]

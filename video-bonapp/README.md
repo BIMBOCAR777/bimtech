@@ -28,3 +28,11 @@ Image de couverture : [`cover.png`](cover.png).
 - Animation : `video/index.html` + `video/anim.js` (GSAP), capturée image par image avec Playwright (`tools/render.js`).
 - Son : musique afro-house et bruitages générés par code (`tools/build_audio.py`), donc sans droits d'auteur ; la musique baisse automatiquement quand la voix parle.
 - Aperçu dans un navigateur : ouvrir `video/index.html` après un `./build.sh` (clic pour lancer avec le son).
+
+## Série TikTok : 30 vidéos
+
+Le dossier `tiktok/` contient l'analyse de ce qui marche sur TikTok appliquée à BonApp et les 30 scripts (voix off seconde par seconde, déroulé motion design, légende, hashtags, calendrier du 7 décembre au 15 janvier) :
+
+- `tiktok/BonApp_TikTok_30_videos.pdf` : version à lire ou à imprimer
+- `tiktok/BonApp_TikTok_30_videos.md` : même contenu, modifiable
+- `tiktok/source/` : les scripts sont dans `scripts_data.py`. Pour régénérer le Markdown et le HTML : `python3 gen.py <dossier>` (nécessite `pip install markdown`), puis `node pdf.js <dossier>/doc.html <sortie>.pdf` pour le PDF.

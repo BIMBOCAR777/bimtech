@@ -164,11 +164,11 @@ Higgsfield (voix plus expressive) a été essayé, mais il fallait 4,1 crédits 
 
 - **Déjà dans ton dépôt** (dossier `.claude/skills`) : `animate`, `animation-vocabulary`, `review-animations`, `emil-design-eng`. Ils sont faits pour les animations d'interfaces web, mais leurs règles (courbes, durées, ce qu'il faut animer ou non) s'appliquent aux animations GSAP des vidéos.
 - **Sur la branche `claude/add-video-agent-skills`** (13 skills vidéo de Melvynx, pas encore fusionnés dans `main`) :
-  - `short-editing` : montage motion design « papier » d'une prise face caméra, avec son propre moteur de rendu (Node, Chrome, ffmpeg). Idéal pour tes vidéos où tu parles face caméra.
-  - `studio-script` : écriture de scripts courts avec 3 accroches notées par vidéo.
-  - `outliers` : trouve les vidéos TikTok d'un compte qui font 3 fois sa médiane, et en tire des scripts (nécessite Treg).
-  - `publish` : publication sur TikTok, Reels et Shorts (nécessite Treg).
-  - Et aussi `editing`, `vox`, `short-translate` (doublage avec ElevenLabs, clé requise), `broll`, `clips`, `steal`, `studio-setup`, `insta-audit`, `codex-images`.
+    - `short-editing` : montage motion design « papier » d'une prise face caméra, avec son propre moteur de rendu (Node, Chrome, ffmpeg). Idéal pour tes vidéos où tu parles face caméra.
+    - `studio-script` : écriture de scripts courts avec 3 accroches notées par vidéo.
+    - `outliers` : trouve les vidéos TikTok d'un compte qui font 3 fois sa médiane, et en tire des scripts (nécessite Treg).
+    - `publish` : publication sur TikTok, Reels et Shorts (nécessite Treg).
+    - Et aussi `editing`, `vox`, `short-translate` (doublage avec ElevenLabs, clé requise), `broll`, `clips`, `steal`, `studio-setup`, `insta-audit`, `codex-images`.
 - **`motion-director`** : son installation est restée bloquée dans une autre session (le fichier zip n'a pas été ajouté au dépôt).
 
 **Pour fabriquer les vidéos, copie ce message dans une nouvelle session Claude Code sur ton dépôt :**

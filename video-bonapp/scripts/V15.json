@@ -1,0 +1,32 @@
+{
+  "id": "V15", "slug": "commander-avant-maintenant", "title": "Commander au resto : avant / maintenant",
+  "pillar": 4, "ep": 3, "date": "ven. 25 déc.", "time": "20h00", "target": 15,
+  "cover": "*AVANT*|ou maintenant ?", "coverE": "↔️",
+  "kw": "Commander au resto à Bamako",
+  "signal": "Commentaires",
+  "action": "Réponds en commentaire : « avant » ou « maintenant » ?",
+  "caption": "Commander au resto à Bamako : avant vs maintenant 📲 #bamako #malitiktok #restaurantbamako #qrcode",
+  "note": "Format très court : vise un taux de vidéos vues en entier élevé.",
+  "music": "groove",
+  "beats": [
+    {
+      "vo": "Commander au resto : avant… et maintenant.",
+      "scene": "split",
+      "p": { "focus": [null, "l", "r"],
+             "left": { "h": "AVANT", "e": "🙋🏾‍♂️", "loop": "swing", "lines": ["⏱️ *15 min*", "« S'il vous plaît ! »", "🧑🏾‍💼💨 passe sans voir"], "at": ["@1~0.4", "@1~0.7", "@1~0.9"] },
+             "right": { "h": "MAINTENANT", "e": "📱", "lines": ["📷 Je scanne", "👆🏾 Je choisis", "✅ En cuisine"], "at": ["@2~0.2", "@2~0.45", "@2~0.7"] },
+             "xAt": "@1~0.95", "okAt": "@2~0.8" }
+    },
+    { "vo": "Avant : tu lèves la main, tu attends, tu cries « S'il vous plaît ! »" },
+    { "vo": "Maintenant : tu scannes, tu choisis, c'est déjà en cuisine.", "sfx": [["ding", "vo+0.95"]] },
+    {
+      "vo": "Et ton resto, il est encore dans quelle colonne ?",
+      "scene": "title",
+      "p": { "lines": "TON RESTO,|!AVANT! OU|+MAINTENANT ?+", "size": 120, "y": 760,
+             "extra": [
+               { "t": "chip", "c": "Réponds en commentaire 👇", "size": 50, "y": 1060, "in": "pop", "at": "@0~0.7" },
+               { "t": "logo", "size": 0.45, "y": 1180, "in": "fade", "at": 0.4 }
+             ] }
+    }
+  ]
+}

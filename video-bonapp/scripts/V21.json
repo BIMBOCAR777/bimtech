@@ -1,0 +1,55 @@
+{
+  "id": "V21", "slug": "j-avais-dit-sans-piment", "title": "J'avais dit SANS piment !",
+  "pillar": 1, "ep": 5, "date": "lun. 4 janv.", "time": "15h30", "target": 15,
+  "cover": "J'avais dit|*SANS piment !*", "coverE": "🥵",
+  "kw": "Erreur de commande au resto",
+  "signal": "Humour, partages",
+  "action": "Tague l'ami qui demande toujours « sans piment ».",
+  "caption": "Le serveur a mal entendu… encore 🌶️ #bamako #malitiktok #restaurantbamako #humour",
+  "note": "À vérifier avant de publier : le champ « remarque / commentaire » existe bien dans la commande client et s'affiche en cuisine.",
+  "music": [[0, "tension"], [2, "groove"]],
+  "beats": [
+    {
+      "vo": "J'avais dit SANS piment !", "tts": "J'avais dit : sans piment !",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "🥵", "size": 330, "y": 720, "in": "pop", "loop": "tremble" },
+        { "t": "emoji", "c": "🔥", "size": 150, "x": 270, "y": 560, "in": "pop", "at": 0.1, "loop": "pulse", "amp": 0.12, "hz": 9 },
+        { "t": "emoji", "c": "🔥", "size": 150, "x": 810, "y": 560, "in": "pop", "at": 0.15, "loop": "pulse", "amp": 0.12, "hz": 8 },
+        { "t": "emoji", "c": "🌶️", "size": 120, "x": 300, "y": 900, "in": "pop", "at": 0.3, "loop": "swing" },
+        { "t": "bubble", "c": "SANS PIMENT ?!", "cls": "red tail-l", "size": 84, "y": 1080, "in": "pop", "at": 0.25, "loop": "shake", "amp": 6 }
+      ] },
+      "fx": [["shake", 0.2, 0.5, 14]]
+    },
+    {
+      "vo": "Le serveur a mal entendu. La cuisine a mal lu.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "🙋🏾‍♂️", "size": 190, "x": 180, "y": 600, "in": "pop", "at": 0 },
+        { "t": "emoji", "c": "🧑🏾‍💼", "size": 190, "x": 540, "y": 600, "in": "pop", "at": 0.1 },
+        { "t": "emoji", "c": "👨🏾‍🍳", "size": 190, "x": 880, "y": 600, "in": "pop", "at": 0.2 },
+        { "t": "small", "c": "Client", "x": 180, "y": 730, "in": "fade", "at": 0.1 },
+        { "t": "small", "c": "Serveur", "x": 540, "y": 730, "in": "fade", "at": 0.2 },
+        { "t": "small", "c": "Cuisine", "x": 880, "y": 730, "in": "fade", "at": 0.3 },
+        { "t": "bubble", "c": "« sans piment »", "size": 58, "x": 300, "y": 900, "in": "pop", "at": 0.2, "out": "@0~0.3" },
+        { "t": "bubble", "c": "« cent piments ? »", "cls": "dark tail-l", "size": 58, "x": 540, "y": 960, "in": "pop", "at": "@0~0.3", "out": "@0~0.66", "loop": "swing", "amp": 4 },
+        { "t": "bubble", "c": "« AVEC piment ! »", "cls": "red tail-r", "size": 58, "x": 700, "y": 1020, "in": "stamp", "at": "@0~0.68" }
+      ] }
+    },
+    {
+      "vo": "Avec BonApp, ton client écrit lui-même sa commande, et sa remarque arrive en cuisine, noir sur blanc.",
+      "scene": "flow",
+      "p": { "label": "Avec *BonApp*", "views": [["note", 0, { "text": "Sans piment 🙏" }], ["sent", "@0~0.55"]], "at": "@0~0.55",
+             "orders": [{ "t": "Table 2", "tag": "nouvelle", "items": ["1 × Poulet braisé"], "note": "⚠️ SANS PIMENT", "at": "@0~0.75" }] }
+    },
+    {
+      "vo": "Plus de malentendus. BonApp.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "😌", "size": 300, "y": 680, "in": "pop", "loop": "float" },
+        { "t": "chip", "c": "✓ Plus de malentendus", "cls": "grn", "size": 58, "y": 960, "in": "pop", "at": 0.2, "sfx": [["success", 0.2]] },
+        { "t": "logo", "size": 0.6, "y": 1140, "in": "pop", "at": "@0~0.6" }
+      ] }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+ "id": "V11",
+ "slug": "delestage-en-plein-service",
+ "title": "Délestage en plein service",
+ "pillar": 1,
+ "ep": 3,
+ "date": "lun. 21 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "DÉLESTAGE|*en plein service*",
+ "coverE": "💡",
+ "kw": "Délestage · resto à Bamako",
+ "signal": "Identification locale, partages",
+ "action": "Commente « DÉLESTAGE » si ça t'est déjà arrivé en plein service.",
+ "caption": "Délestage en plein service au resto : la solution tient dans ta poche 📱 #bamako #mali #restaurantbamako #delestage",
+ "note": "Ce script parle de coupure de COURANT (le téléphone a sa batterie et sa data), pas de coupure d'INTERNET. Ne pas promettre le fonctionnement sans internet tant que le mode hors ligne n'est pas terminé.",
+ "music": [
+  [
+   0,
+   "tension"
+  ],
+  [
+   2,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "Coupure de courant. En plein service.",
+   "scene": "stage",
+   "tr": "cut",
+   "fx": [
+    [
+     "dark",
+     0.45,
+     -1,
+     0.82
+    ]
+   ],
+   "sfx": [
+    [
+     "powerdown",
+     0.4
+    ]
+   ],
+   "p": {
+    "items": [
+     {
+      "t": "emoji",
+      "c": "💡",
+      "size": 300,
+      "y": 640,
+      "in": "pop",
+      "at": 0,
+      "k": [
+       [
+        0.42,
+        {
+         "o": 0.25
+        },
+        0.08,
+        "linear"
+       ],
+       [
+        0.55,
+        {
+         "o": 0.9
+        },
+        0.05,
+        "linear"
+       ],
+       [
+        0.65,
+        {
+         "o": 0.15
+        },
+        0.1,
+        "linear"
+       ]
+      ]
+     },
+     {
+      "t": "title",
+      "c": "DÉLESTAGE",
+      "size": 150,
+      "y": 960,
+      "color": "#fff",
+      "in": "stamp",
+      "at": 0.7,
+      "z": 9
+     }
+    ]
+   }
+  },
+  {
+   "vo": "La caisse s'éteint. L'ordinateur aussi.",
+   "scene": "icons",
+   "p": {
+    "title": "En plein service…",
+    "items": [
+     {
+      "e": "🧾",
+      "t": "Caisse",
+      "at": 0.05,
+      "off": "@0~0.32"
+     },
+     {
+      "e": "💻",
+      "t": "Ordinateur",
+      "at": 0.2,
+      "off": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "BonApp, lui, tourne sur ton téléphone, avec ta connexion mobile. Le courant coupe ? Les commandes continuent.",
+   "scene": "phone",
+   "fx": [
+    [
+     "dark",
+     0,
+     0.6,
+     0.6
+    ]
+   ],
+   "p": {
+    "y": 790,
+    "s": 0.92,
+    "enter": "pop",
+    "views": [
+     [
+      "orders",
+      0.2,
+      {
+       "every": 1.1
+      }
+     ]
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "🔋 Batterie",
+      "size": 38,
+      "x": 190,
+      "y": 520,
+      "in": "left",
+      "at": "@0~0.3"
+     },
+     {
+      "t": "chip",
+      "c": "📶 Data mobile",
+      "size": 38,
+      "x": 860,
+      "y": 600,
+      "in": "right",
+      "at": "@0~0.42"
+     },
+     {
+      "t": "chip",
+      "c": "⚡ Courant coupé",
+      "cls": "red",
+      "size": 38,
+      "x": 200,
+      "y": 1040,
+      "in": "left",
+      "at": "@0~0.66"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Pas besoin de caisse, pas besoin d'ordinateur : ton resto tient dans ta poche.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "title",
+      "c": "*0* ordinateur · *0* caisse",
+      "size": 78,
+      "y": 430,
+      "in": "pop",
+      "at": 0.05,
+      "sfx": "pop"
+     },
+     {
+      "t": "emoji",
+      "c": "📱",
+      "size": 360,
+      "y": 790,
+      "in": "zoom",
+      "at": "@0~0.45",
+      "loop": "float"
+     },
+     {
+      "t": "title",
+      "c": "Ton resto *dans ta poche*",
+      "size": 74,
+      "y": 1120,
+      "in": "rise",
+      "at": "@0~0.7"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Essaie un mois gratuit. Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+   "scene": "cta",
+   "p": {
+    "kind": "wa",
+    "line": "Écris *TIKTOK* sur WhatsApp",
+    "trial": true
+   }
+  }
+ ]
+}

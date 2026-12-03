@@ -1,0 +1,62 @@
+{
+  "id": "V28", "slug": "ton-serveur-merite-mieux", "title": "Ton serveur mérite mieux que courir",
+  "pillar": 4, "ep": 6, "date": "mer. 13 janv.", "time": "20h00", "target": 20,
+  "cover": "Ton serveur|*court trop*", "coverE": "🏃🏾‍♂️",
+  "kw": "Serveur de restaurant",
+  "signal": "Partages (serveurs → patrons)",
+  "action": "Serveurs : envoyez ça à votre patron.",
+  "caption": "Ton serveur mérite mieux que courir toute la journée 🏃🏾 #serveur #restaurantbamako #bamako #mali",
+  "note": "Message clé à garder : BonApp AIDE le personnel, il ne le remplace pas (sujet sensible). Nombre de pas illustratif.",
+  "music": "groove",
+  "beats": [
+    {
+      "vo": "Ton serveur, il fait combien d'allers-retours par service ?",
+      "scene": "counter",
+      "p": { "to": 12000, "unit": " pas", "at": 0.2, "d": 2.6, "color": "yel", "y": 640, "size": 170, "label": "👣 Compteur de pas", "labelY": 440,
+             "after": "par service ?", "afterGap": 150,
+             "extra": [{ "t": "emoji", "c": "🏃🏾‍♂️", "size": 220, "y": 1080, "loop": "pace", "amp": 300, "hz": 4, "in": "fade", "at": 0.1 }] }
+    },
+    {
+      "vo": "Prendre la commande, courir en cuisine, revenir, repartir…",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "🍽️", "size": 170, "x": 150, "y": 620, "in": "pop" },
+        { "t": "small", "c": "Salle", "x": 150, "y": 740, "in": "fade" },
+        { "t": "emoji", "c": "👨🏾‍🍳", "size": 170, "x": 930, "y": 620, "in": "pop", "at": 0.1 },
+        { "t": "small", "c": "Cuisine", "x": 930, "y": 740, "in": "fade", "at": 0.1 },
+        { "t": "emoji", "c": "🏃🏾‍♂️", "size": 220, "y": 860, "loop": "pace", "amp": 330, "hz": 7, "in": "fade", "at": 0.1 },
+        { "t": "chip", "c": "📝 Prendre la commande", "size": 46, "y": 1110, "in": "pop", "at": "@0~0.02", "out": "@0~0.3", "od": 0.1 },
+        { "t": "chip", "c": "🏃🏾‍♂️ Courir en cuisine", "size": 46, "y": 1110, "in": "pop", "at": "@0~0.3", "out": "@0~0.58", "od": 0.1 },
+        { "t": "chip", "c": "↩️ Revenir", "size": 46, "y": 1110, "in": "pop", "at": "@0~0.58", "out": "@0~0.8", "od": 0.1 },
+        { "t": "chip", "c": "🔁 Repartir…", "cls": "red", "size": 46, "y": 1110, "in": "pop", "at": "@0~0.8" }
+      ] }
+    },
+    {
+      "vo": "BonApp ne remplace pas ton serveur. Il lui enlève les allers-retours inutiles.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "🧑🏾‍💼", "size": 260, "x": 340, "y": 640, "in": "pop" },
+        { "t": "emoji", "c": "😮‍💨", "size": 140, "x": 560, "y": 540, "in": "pop", "at": "@0~0.6", "k": [["@0~0.6", { "x": 640, "o": 0 }, 1.2, "out"]] },
+        { "t": "chip", "c": "✓ Il ne le *remplace pas*", "cls": "grn", "size": 50, "y": 900, "in": "pop", "at": "@0~0.12" },
+        { "t": "emoji", "c": "↔️", "size": 160, "x": 760, "y": 660, "in": "pop", "at": "@0~0.6" },
+        { "t": "icon", "c": "slash", "size": 230, "x": 760, "y": 660, "in": "zoom", "at": "@0~0.72", "sfx": [["pop", "@0~0.72"]] },
+        { "t": "text", "c": "Moins d'allers-retours *inutiles*", "size": 54, "y": 1080, "in": "rise", "at": "@0~0.75" }
+      ] }
+    },
+    {
+      "vo": "Et il a enfin du temps pour tes clients.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "🧑🏾‍💼", "size": 250, "x": 330, "y": 760, "in": "pop", "loop": "bob", "amp": 8, "hz": 2 },
+        { "t": "emoji", "c": "👩🏾", "size": 230, "x": 760, "y": 780, "in": "pop", "at": 0.15 },
+        { "t": "emoji", "c": "🍛", "size": 130, "x": 560, "y": 980, "in": "drop", "at": 0.35 },
+        { "t": "bubble", "c": "Bon appétit ! 😊", "cls": "tail-l", "size": 56, "x": 420, "y": 500, "in": "pop", "at": "@0~0.45", "sfx": [["pop", "@0~0.45"]] }
+      ] }
+    },
+    {
+      "vo": "Partage à ton équipe. BonApp.",
+      "scene": "cta",
+      "p": { "kind": "share", "line": "Serveurs : envoyez ça|*à votre patron*", "lineY": 1035, "sub": "Partage à ton équipe 🤝", "subY": 1150 }
+    }
+  ]
+}

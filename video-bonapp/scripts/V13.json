@@ -1,0 +1,250 @@
+{
+ "id": "V13",
+ "slug": "mon-equipe-et-les-applis",
+ "title": "« Mon équipe n'est pas forte avec les applis »",
+ "pillar": 5,
+ "ep": 3,
+ "date": "mer. 23 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Mon équipe et|*les applis* 😅",
+ "coverE": "💬",
+ "coverSize": 120,
+ "kw": "Appli facile pour ton équipe",
+ "signal": "Lever une objection, commentaires",
+ "action": "Pose ta question en commentaire.",
+ "caption": "Ton équipe n'aime pas les applis ? Regarde 👀 #restaurateur #bamako #restaurantbamako #mali",
+ "note": "Le PDF demande de vraies captures d'écran de BonApp : l'interface montrée ici est une maquette à remplacer par les vraies captures avant publication.",
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   1,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "« Mon équipe n'est pas forte avec les applis. »",
+   "scene": "comment",
+   "p": {
+    "text": "Mon équipe ne saura pas utiliser ça… 😅",
+    "user": "@chez_fanta_bko",
+    "e": "👩🏾‍🍳",
+    "answer": "On te répond 👇",
+    "answerAt": "@0~0.85"
+   }
+  },
+  {
+   "vo": "Ils utilisent WhatsApp ? Alors ils sauront utiliser BonApp.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "text",
+      "c": "Ils utilisent *WhatsApp* ?",
+      "size": 66,
+      "y": 440,
+      "in": "rise"
+     },
+     {
+      "t": "icon",
+      "c": "waround",
+      "size": 240,
+      "x": 250,
+      "y": 740,
+      "in": "pop",
+      "at": 0.15,
+      "sfx": [
+       [
+        "pop",
+        0.15
+       ]
+      ]
+     },
+     {
+      "t": "big",
+      "c": "=",
+      "size": 240,
+      "y": 735,
+      "color": "var(--yellow)",
+      "in": "zoom",
+      "at": "@0~0.52",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.52"
+       ]
+      ]
+     },
+     {
+      "t": "mark",
+      "size": 240,
+      "x": 830,
+      "y": 740,
+      "in": "pop",
+      "at": "@0~0.72",
+      "sfx": [
+       [
+        "success",
+        "@0~0.75"
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "✓ Ils sauront utiliser *BonApp*",
+      "cls": "grn",
+      "size": 52,
+      "y": 1050,
+      "in": "pop",
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "De gros boutons, des commandes claires, et en cuisine, une alerte sonore.",
+   "scene": "phone",
+   "p": {
+    "x": 730,
+    "y": 800,
+    "s": 0.82,
+    "views": [
+     [
+      "menu",
+      0,
+      {
+       "adds": [
+        [
+         0,
+         "@0~0.18"
+        ],
+        [
+         4,
+         "@0~0.3"
+        ]
+       ]
+      }
+     ],
+     [
+      "cart",
+      "@0~0.45"
+     ]
+    ],
+    "taps": [
+     [
+      353,
+      229,
+      "@0~0.18"
+     ],
+     [
+      353,
+      757,
+      "@0~0.3"
+     ]
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "✓ Gros boutons",
+      "cls": "grn",
+      "size": 38,
+      "x": 270,
+      "y": 560,
+      "in": "left",
+      "at": "@0~0.12"
+     },
+     {
+      "t": "chip",
+      "c": "✓ Commandes claires",
+      "cls": "grn",
+      "size": 38,
+      "x": 270,
+      "y": 760,
+      "in": "left",
+      "at": "@0~0.42"
+     },
+     {
+      "t": "chip",
+      "c": "🔔 Alerte sonore",
+      "cls": "acc",
+      "size": 38,
+      "x": 270,
+      "y": 960,
+      "in": "left",
+      "at": "@0~0.78",
+      "sfx": [
+       [
+        "ding",
+        "@0~0.8"
+       ]
+      ],
+      "loop": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Et on forme ton équipe, gratuitement.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "emoji",
+      "c": "👩🏾‍🍳",
+      "size": 210,
+      "x": 300,
+      "y": 640,
+      "in": "pop",
+      "at": 0.05,
+      "loop": "bob",
+      "hz": 3
+     },
+     {
+      "t": "emoji",
+      "c": "🧑🏾‍💼",
+      "size": 210,
+      "x": 540,
+      "y": 600,
+      "in": "pop",
+      "at": 0.15,
+      "loop": "bob",
+      "hz": 3.4
+     },
+     {
+      "t": "emoji",
+      "c": "👨🏾‍🍳",
+      "size": 210,
+      "x": 780,
+      "y": 640,
+      "in": "pop",
+      "at": 0.25,
+      "loop": "bob",
+      "hz": 2.8
+     },
+     {
+      "t": "stamp",
+      "c": "FORMATION|OFFERTE",
+      "size": 78,
+      "y": 960,
+      "r": -8,
+      "in": "stamp",
+      "at": "@0~0.6"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Une autre question ? Pose-la en commentaire.",
+   "scene": "cta",
+   "p": {
+    "kind": "comment",
+    "line": "Une autre *question ?*",
+    "sub": "Pose-la en commentaire 👇"
+   }
+  }
+ ]
+}

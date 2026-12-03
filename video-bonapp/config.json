@@ -1,0 +1,12 @@
+{
+  "whatsapp": "",
+  "whatsapp_display": "",
+  "price_after_trial": "",
+  "test_3g_seconds": "",
+  "voice": "fr_FR-tom-medium",
+  "voice_speaker": null,
+  "length_scale": 0.9,
+  "fps": 30,
+  "tts_vars": {},
+  "capture_3g": ""
+}

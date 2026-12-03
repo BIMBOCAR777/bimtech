@@ -1,0 +1,177 @@
+{
+ "id": "V10",
+ "slug": "c-est-combien-bonapp",
+ "title": "« C'est combien, BonApp ? »",
+ "pillar": 5,
+ "ep": 2,
+ "date": "ven. 18 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "C'est combien,|*BonApp ?*",
+ "coverE": "💬",
+ "kw": "Prix BonApp",
+ "signal": "Messages WhatsApp",
+ "action": "Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+ "caption": "Le prix de BonApp, l'appli pour restaurants à Bamako 💬 #restaurantbamako #bamako #entrepreneurmali #mali",
+ "note": "NE PAS publier sans le vrai tarif (price_after_trial dans config.json). Si une formule gratuite reste disponible après l'essai, le dire. À publier en « réponse à un commentaire » dès qu'un vrai commentaire pose la question.",
+ "needs": [
+  "price_after_trial"
+ ],
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   1,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "« C'est combien, BonApp ? » On te répond.",
+   "scene": "comment",
+   "p": {
+    "text": "C'est combien, BonApp ? 🤔",
+    "user": "@resto_hamdallaye",
+    "e": "👨🏾‍🍳",
+    "answer": "On te répond 👇",
+    "answerAt": "@0~0.7"
+   }
+  },
+  {
+   "vo": "Pour commencer : zéro franc. Un mois gratuit pour tester.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "text",
+      "c": "Pour commencer",
+      "size": 64,
+      "y": 430,
+      "in": "rise"
+     },
+     {
+      "t": "big",
+      "c": "0 F",
+      "size": 400,
+      "y": 740,
+      "color": "var(--green)",
+      "in": "zoom",
+      "at": "@0~0.3",
+      "sfx": [
+       [
+        "impact",
+        "@0~0.3"
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "🎁 1 mois gratuit pour tester",
+      "cls": "grn",
+      "size": 58,
+      "y": 1060,
+      "in": "pop",
+      "at": "@0~0.65",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.65"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "L'installation ? Offerte. La formation de ton équipe ? Offerte aussi.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "text",
+      "c": "🛠️ L'installation",
+      "size": 70,
+      "y": 470,
+      "in": "left",
+      "at": 0.05
+     },
+     {
+      "t": "stamp",
+      "c": "OFFERTE",
+      "size": 72,
+      "y": 630,
+      "r": -7,
+      "in": "stamp",
+      "at": "@0~0.28"
+     },
+     {
+      "t": "text",
+      "c": "👩🏾‍🍳 La formation de ton équipe",
+      "size": 62,
+      "y": 860,
+      "in": "left",
+      "at": "@0~0.45"
+     },
+     {
+      "t": "stamp",
+      "c": "OFFERTE AUSSI",
+      "size": 72,
+      "y": 1030,
+      "r": 6,
+      "in": "stamp",
+      "at": "@0~0.86"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Après le mois d'essai : {price}.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "text",
+      "c": "Après le mois d'essai",
+      "size": 70,
+      "y": 470,
+      "in": "rise"
+     },
+     {
+      "t": "emoji",
+      "c": "📅",
+      "size": 220,
+      "y": 700,
+      "in": "pop",
+      "at": 0.15
+     },
+     {
+      "t": "title",
+      "c": "*{price}*",
+      "size": 96,
+      "y": 960,
+      "in": "pop",
+      "at": "@0~0.55",
+      "sfx": [
+       [
+        "cash",
+        "@0~0.55"
+       ]
+      ]
+     }
+    ]
+   },
+   "hold": 0.6
+  },
+  {
+   "vo": "Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+   "scene": "cta",
+   "p": {
+    "kind": "wa",
+    "line": "Écris *TIKTOK* sur WhatsApp",
+    "trial": true
+   }
+  }
+ ]
+}

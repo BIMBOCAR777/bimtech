@@ -1,0 +1,152 @@
+{
+ "id": "V19",
+ "slug": "check-list-avant-le-rush",
+ "title": "La check-list avant le rush",
+ "pillar": 3,
+ "ep": 4,
+ "date": "jeu. 31 déc.",
+ "time": "15h30",
+ "target": 25,
+ "cover": "CHECK-LIST|*RUSH*",
+ "coverE": "✅",
+ "kw": "Check-list avant le service",
+ "signal": "Enregistrements, partages à l'équipe",
+ "action": "Partage à ton équipe avant le service.",
+ "caption": "Check-list avant le rush : ce que les restos organisés font 30 min avant ✅ #astuceresto #restaurateur #bamako #cuisine",
+ "note": "Couverture très lisible (« CHECK-LIST RUSH ») : les vidéos à enregistrer sont revues depuis la grille du profil.",
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   4,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "La check-list à faire trente minutes avant le rush.",
+   "scene": "list",
+   "p": {
+    "title": "CHECK-LIST|*AVANT LE RUSH*",
+    "titleSize": 92,
+    "titleY": 430,
+    "layout": "check",
+    "ghost": true,
+    "y0": 660,
+    "gap": 190,
+    "items": [
+     {
+      "e": "🍲",
+      "t": "Plats stars *en place*",
+      "sub": "Mise en place faite"
+     },
+     {
+      "e": "🧑🏾‍💼",
+      "t": "Chaque serveur *a ses tables*",
+      "sub": "Qui gère quoi"
+     },
+     {
+      "e": "🔔",
+      "t": "*1 seul endroit* pour les commandes",
+      "sub": "Toutes, au même endroit"
+     }
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "⏱️ 30 min avant",
+      "cls": "acc",
+      "size": 52,
+      "y": 1200,
+      "in": "pop",
+      "at": "@0~0.6",
+      "out": "@1"
+     },
+     {
+      "t": "text",
+      "c": "🥘 🍚 🍗 🧅",
+      "size": 90,
+      "y": 1200,
+      "in": "pop",
+      "at": "@1~0.6",
+      "out": "@2"
+     },
+     {
+      "t": "text",
+      "c": "🟧🟧 🟦🟦 🟩🟩",
+      "size": 74,
+      "y": 1200,
+      "in": "pop",
+      "at": "@2~0.6",
+      "out": "@3"
+     },
+     {
+      "t": "chip",
+      "c": "🖥️ Un seul écran",
+      "size": 52,
+      "y": 1200,
+      "in": "pop",
+      "at": "@3~0.6"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Un : tes plats stars, déjà en mise en place."
+  },
+  {
+   "vo": "Deux : chaque serveur sait quelles tables il gère."
+  },
+  {
+   "vo": "Trois : un seul endroit où arrivent toutes les commandes."
+  },
+  {
+   "vo": "Avec BonApp, cet endroit, c'est l'écran cuisine.",
+   "scene": "kitchen",
+   "p": {
+    "y": 800,
+    "label": "Avec *BonApp*",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "Table 1",
+      "items": [
+       "2 × Riz gras"
+      ],
+      "at": 0.3
+     },
+     {
+      "t": "Table 4",
+      "items": [
+       "1 × Poulet braisé",
+       "1 × Bissap"
+      ],
+      "at": "@0~0.55",
+      "ding": false
+     },
+     {
+      "t": "Livraison",
+      "tag": "ACI 2000",
+      "items": [
+       "2 × Capitaine braisé"
+      ],
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Enregistre, et partage à ton équipe.",
+   "scene": "cta",
+   "p": {
+    "kind": "save",
+    "line": "Enregistre et|*partage à ton équipe*",
+    "sub": "Avant le service de ce soir ✅",
+    "lineY": 1035,
+    "subY": 1150
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "V25",
+ "slug": "ca-marche-avec-la-3g",
+ "title": "« Ça marche avec la 3G ? » Test en direct",
+ "pillar": 5,
+ "ep": 5,
+ "date": "ven. 8 janv.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Ça marche|*en 3G ?*",
+ "coverE": "📶",
+ "kw": "BonApp en 3G · test",
+ "signal": "Preuve, confiance",
+ "action": "Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+ "caption": "Test : commander au resto avec BonApp en 3G sur un petit Android ⏱️ #bamako #mali #restaurantbamako #test",
+ "note": "Vidéo hybride : la zone en pointillés doit recevoir la VRAIE capture d'écran filmée (config.json → capture_3g) et le vrai temps mesuré (test_3g_seconds). Ne jamais inventer le temps. Si le résultat est mauvais, corriger l'appli avant de publier.",
+ "needs": [
+  "test_3g_seconds",
+  "capture_3g"
+ ],
+ "music": [
+  [
+   0,
+   "tension"
+  ],
+  [
+   3,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "« Ça marche avec la 3G ? » On teste en direct.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "box",
+      "c": "📶 3G",
+      "w": 420,
+      "h": 240,
+      "size": 120,
+      "bg": "var(--card)",
+      "border": "5px solid var(--accent)",
+      "color": "var(--accent)",
+      "y": 620,
+      "in": "zoom",
+      "at": 0,
+      "sfx": [
+       [
+        "impact",
+        0.05
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "🔴 TEST EN DIRECT",
+      "cls": "red",
+      "size": 56,
+      "y": 860,
+      "in": "pop",
+      "at": "@0~0.6",
+      "loop": "blink",
+      "hz": 1.5
+     },
+     {
+      "t": "chrono",
+      "size": 120,
+      "y": 1080,
+      "in": "fade",
+      "at": "@0~0.75"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Petit téléphone Android, connexion 3G. On scanne, on commande…",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "box",
+      "c": "📱 CAPTURE RÉELLE|à filmer :|petit Android, 3G",
+      "w": 470,
+      "h": 840,
+      "size": 46,
+      "bg": "rgba(255,200,61,.07)",
+      "border": "6px dashed var(--yellow)",
+      "color": "var(--yellow)",
+      "x": 320,
+      "y": 800,
+      "in": "rise",
+      "at": 0,
+      "overlay": "capture_3g"
+     },
+     {
+      "t": "chip",
+      "c": "📶 3G",
+      "size": 50,
+      "x": 820,
+      "y": 430,
+      "in": "pop",
+      "at": 0.2
+     },
+     {
+      "t": "chip",
+      "c": "🤖 Android",
+      "size": 46,
+      "x": 820,
+      "y": 540,
+      "in": "pop",
+      "at": 0.35
+     },
+     {
+      "t": "chrono",
+      "size": 96,
+      "x": 815,
+      "y": 700,
+      "in": "fade",
+      "at": "@0~0.55",
+      "stop": "@1~0.62",
+      "final": "⏱ {test3g} s",
+      "to": "{test3g}"
+     },
+     {
+      "t": "html",
+      "c": "<div class='order' style='position:relative;width:380px'><div class='oh'><span>TABLE 4</span><small>nouvelle</small></div><div class='ob'>1 × Poulet braisé<br>1 × Bissap</div></div>",
+      "x": 815,
+      "y": 940,
+      "in": "pop",
+      "at": "@1~0.6",
+      "sfx": [
+       [
+        "ding",
+        "@1~0.6"
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "Arrivée en *{test3g} s*",
+      "cls": "grn",
+      "size": 50,
+      "x": 815,
+      "y": 1140,
+      "in": "pop",
+      "at": "@1~0.75"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Et la commande arrive en cuisine en {test3g} secondes."
+  },
+  {
+   "vo": "BonApp est pensé pour nos réseaux.",
+   "scene": "title",
+   "p": {
+    "lines": "Pensé pour|*nos réseaux*",
+    "size": 130,
+    "y": 780,
+    "e": "📶",
+    "eSize": 200
+   }
+  },
+  {
+   "vo": "Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+   "scene": "cta",
+   "p": {
+    "kind": "wa",
+    "line": "Écris *TIKTOK* sur WhatsApp",
+    "trial": true
+   }
+  }
+ ]
+}

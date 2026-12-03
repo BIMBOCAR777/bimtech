@@ -1,0 +1,154 @@
+{
+ "id": "V14",
+ "slug": "vendre-plus-pendant-les-fetes",
+ "title": "Vendre plus pendant les fêtes, sans nouveaux clients",
+ "pillar": 3,
+ "ep": 3,
+ "date": "jeu. 24 déc.",
+ "time": "15h30",
+ "target": 25,
+ "cover": "Vendre *plus*|pendant les fêtes",
+ "coverE": "🎉",
+ "coverSize": 120,
+ "kw": "Augmenter les ventes du resto",
+ "signal": "Enregistrements",
+ "action": "Enregistre pour le service de ce soir.",
+ "caption": "3 astuces pour augmenter les ventes de ton restaurant pendant les fêtes 🎉 #astuceresto #restaurantbamako #bamako #fetes",
+ "note": "Prix de la formule (3 000 F) illustratif.",
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   4,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "Vendre plus pendant les fêtes, sans un seul nouveau client ? Trois astuces.",
+   "scene": "title",
+   "p": {
+    "lines": "VENDRE *+ 💰*|SANS NOUVEAUX|CLIENTS",
+    "size": 112,
+    "y": 800,
+    "anim": "words",
+    "extra": [
+     {
+      "t": "text",
+      "c": "🎊 ✨ 🎉 ✨ 🎊 ✨ 🎉 ✨ 🎊",
+      "size": 70,
+      "y": 470,
+      "in": "drop",
+      "at": 0,
+      "loop": "swing",
+      "amp": 3,
+      "hz": 2
+     },
+     {
+      "t": "chip",
+      "c": "*3* astuces 👇",
+      "size": 60,
+      "y": 1130,
+      "in": "pop",
+      "at": "@0~0.82",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.82"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Un : propose toujours une boisson. Toujours.",
+   "scene": "list",
+   "p": {
+    "title": "*3 ASTUCES* 🎉",
+    "titleSize": 90,
+    "dimPast": true,
+    "y0": 600,
+    "gap": 200,
+    "items": [
+     {
+      "e": "🍹",
+      "t": "Propose *une boisson*",
+      "sub": "Toujours. Bissap, gingembre…"
+     },
+     {
+      "e": "🍛",
+      "t": "Crée *une formule*",
+      "sub": "1 plat + 1 boisson, prix rond"
+     },
+     {
+      "e": "⭐",
+      "t": "Plat rentable *en haut*",
+      "sub": "Le 1er que le client voit"
+     }
+    ],
+    "extra": [
+     {
+      "t": "emoji",
+      "c": "🍷",
+      "size": 170,
+      "x": 330,
+      "y": 1150,
+      "in": "pop",
+      "at": "@0~0.5",
+      "out": "@1",
+      "loop": "float"
+     },
+     {
+      "t": "emoji",
+      "c": "🧃",
+      "size": 170,
+      "x": 750,
+      "y": 1150,
+      "in": "pop",
+      "at": "@0~0.6",
+      "out": "@1",
+      "loop": "float"
+     },
+     {
+      "t": "chip",
+      "c": "Formule *3 000 F*",
+      "cls": "acc",
+      "size": 64,
+      "y": 1150,
+      "in": "stamp",
+      "at": "@1~0.6",
+      "out": "@2"
+     },
+     {
+      "t": "html",
+      "c": "<div class='paper' style='width:auto;white-space:nowrap;font-size:34px;line-height:1.5;text-align:left'><b>MENU</b><div>⭐ Poulet braisé · 2 500</div><div>Riz gras · 1 500</div></div>",
+      "y": 1160,
+      "in": "rise",
+      "at": "@2~0.45"
+     }
+    ],
+    "offset": 0
+   }
+  },
+  {
+   "vo": "Deux : crée une formule. Un plat et une boisson, à un prix rond."
+  },
+  {
+   "vo": "Trois : mets ton plat le plus rentable en haut du menu."
+  },
+  {
+   "vo": "Avec BonApp, tu changes ton menu QR en quelques secondes pour tester tout ça. Enregistre !",
+   "scene": "cta",
+   "p": {
+    "kind": "save",
+    "line": "Ton menu QR,|*modifié en quelques secondes*",
+    "lineY": 1035,
+    "sub": "Enregistre pour ce soir 🎉",
+    "subY": 1150
+   }
+  }
+ ]
+}

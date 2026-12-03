@@ -1,0 +1,58 @@
+{
+  "id": "V01", "slug": "le-ticket-perdu", "title": "Le ticket perdu",
+  "pillar": 1, "ep": 1, "date": "lun. 7 déc.", "time": "15h30", "target": 20,
+  "cover": "Le ticket|perdu", "coverE": "🧾",
+  "kw": "Restaurant à Bamako",
+  "signal": "Partages entre restaurateurs",
+  "action": "Envoie cette vidéo à un patron de resto qui perd encore des tickets.",
+  "caption": "Restaurant à Bamako : combien te coûtent les tickets perdus ? 🧾 #restaurantbamako #bamako #mali #restaurateur",
+  "music": [[0, "tension"], [3, "groove"]],
+  "beats": [
+    {
+      "vo": "Table 4 attend depuis 35 minutes.",
+      "scene": "clock",
+      "p": {
+        "label": "TABLE 4", "labelCls": "red", "v": "35:00", "run": true, "color": "red", "y": 760,
+        "extra": [
+          { "t": "paper", "lines": ["TABLE 4", "2 × Poulet", "1 × Riz gras"], "x": 760, "y": 1080, "r": 10, "in": "pop", "at": 0.15,
+            "k": [[0.7, { "x": 1300, "y": 250, "r": 95, "s": 0.8 }, 1.0, "in"]], "sfx": [["swoosh", 0.75]] }
+        ]
+      }
+    },
+    {
+      "vo": "Sa commande ? Perdue entre la salle et la cuisine.",
+      "scene": "stage",
+      "p": {
+        "items": [
+          { "t": "chip", "c": "🍽️ Salle", "x": 250, "y": 470, "in": "pop", "size": 46 },
+          { "t": "chip", "c": "👨🏾‍🍳 Cuisine", "x": 820, "y": 470, "in": "pop", "at": 0.1, "size": 46 },
+          { "t": "box", "c": "❄️<br><span style='font-size:40px'>FRIGO</span>", "w": 300, "h": 470, "x": 760, "y": 870, "bg": "linear-gradient(180deg,#E8EEF2,#C9D4DB)", "color": "#3a4a55", "border": "4px solid #9fb0bb", "size": 90, "in": "rise", "at": 0.05, "z": 3 },
+          { "t": "paper", "lines": ["TABLE 4", "2 × Poulet", "1 × Riz gras"], "x": 230, "y": 760, "s": 0.8, "r": -6, "in": "left", "at": 0, "z": 2,
+            "k": [[0.6, { "x": 520, "y": 640, "r": 25 }, 0.7, "out"], [1.3, { "x": 640, "y": 1060, "r": 80, "s": 0.55 }, 0.5, "in"], [1.8, { "x": 800, "y": 1080, "o": 0 }, 0.35, "inout"]],
+            "sfx": [["swoosh", 1.3]] },
+          { "t": "title", "c": "?", "size": 420, "x": 420, "y": 830, "color": "var(--red)", "in": "zoom", "at": 2.0, "loop": "swing", "amp": 6, "hz": 3, "sfx": [["buzz", 2.0]], "z": 4 }
+        ]
+      }
+    },
+    {
+      "vo": "Deux commandes perdues par jour à 3 000 francs, c'est 180 000 francs par mois.",
+      "scene": "counter",
+      "p": {
+        "formula": ["2 commandes perdues / jour", "× 3 000 F  × 30 jours"], "fAt": [0.1, 1.3], "fY": 480, "fGap": 110,
+        "to": 180000, "unit": "F", "after": "!perdus! chaque mois", "at": 3.2, "d": 1.3, "color": "red", "y": 860,
+        "extra": [{ "t": "small", "c": "Exemple de calcul", "y": 1130, "in": "fade", "at": 3.6 }]
+      }
+    },
+    {
+      "vo": "Avec BonApp, le client commande sur son téléphone, et la cuisine reçoit tout en temps réel.",
+      "scene": "flow",
+      "p": { "label": "Avec *BonApp*", "views": [["scan", 0], ["cart", 1.0], ["sent", 2.1]], "at": 2.1,
+             "orders": [{ "t": "Table 4", "tag": "nouvelle", "items": ["2 × Poulet braisé", "1 × Riz gras"], "at": 2.8 }] }
+    },
+    {
+      "vo": "Plus aucun ticket perdu. Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+      "scene": "cta",
+      "p": { "kind": "wa", "line": "Écris *TIKTOK* sur WhatsApp", "trial": true }
+    }
+  ]
+}

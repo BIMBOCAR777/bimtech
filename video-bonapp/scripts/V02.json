@@ -1,0 +1,147 @@
+{
+ "id": "V02",
+ "slug": "de-la-table-a-la-cuisine",
+ "title": "De la table à la cuisine",
+ "pillar": 2,
+ "ep": 1,
+ "date": "mar. 8 déc.",
+ "time": "15h30",
+ "target": 15,
+ "cover": "De la table|à la cuisine",
+ "coverE": "🔔",
+ "kw": "Commande au QR code · Bamako",
+ "signal": "Compréhension produit (résultat montré d'abord)",
+ "action": "Commente « DÉMO » et on te montre BonApp sur ton téléphone.",
+ "caption": "Commande au QR code dans un restaurant à Bamako : voilà comment ça marche 📲 #restaurantbamako #bamako #qrcode #mali",
+ "note": "Vidéo « produit » de référence : à épingler en haut du profil avec la vidéo de présentation et « Passer sur BonApp en 3 étapes ».",
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "Ding ! Une commande vient d'arriver en cuisine.",
+   "scene": "kitchen",
+   "p": {
+    "enter": "none",
+    "y": 800,
+    "label": "🔔 Nouvelle commande · *Table 3*",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "TABLE 3",
+      "tag": "nouvelle commande",
+      "items": [
+       "2 × Poulet braisé",
+       "1 × Riz gras",
+       "2 × Jus de gingembre"
+      ],
+      "at": 0.42,
+      "gone": "@1~0.75"
+     }
+    ],
+    "big": true
+   }
+  },
+  {
+   "vo": "Et pourtant, personne n'a bougé. On rembobine.",
+   "fx": [
+    [
+     "rewind",
+     1.35,
+     1.1
+    ]
+   ],
+   "sfx": [
+    [
+     "rewind",
+     1.35
+    ]
+   ]
+  },
+  {
+   "vo": "Le client scanne le QR code sur la table, choisit ses plats, et valide.",
+   "scene": "phone",
+   "p": {
+    "y": 780,
+    "s": 0.95,
+    "views": [
+     [
+      "scan",
+      0
+     ],
+     [
+      "menu",
+      "@0~0.4",
+      {
+       "adds": [
+        [
+         0,
+         "@0~0.62"
+        ],
+        [
+         1,
+         "@0~0.74"
+        ]
+       ]
+      }
+     ],
+     [
+      "cart",
+      "@0~0.9"
+     ]
+    ],
+    "taps": [
+     [
+      212,
+      450,
+      "@0~0.33"
+     ],
+     [
+      353,
+      229,
+      "@0~0.62"
+     ],
+     [
+      353,
+      361,
+      "@0~0.74"
+     ],
+     [
+      212,
+      824,
+      "vo@0+0.1"
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "La cuisine reçoit la commande en temps réel. C'est BonApp.",
+   "scene": "kitchen",
+   "p": {
+    "y": 800,
+    "label": "🔔 Nouvelle commande · *Table 3*",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "TABLE 3",
+      "tag": "nouvelle commande",
+      "items": [
+       "2 × Poulet braisé",
+       "1 × Riz gras",
+       "2 × Jus de gingembre"
+      ],
+      "at": 0.3
+     }
+    ],
+    "extra": [
+     {
+      "t": "logo",
+      "size": 0.5,
+      "y": 1200,
+      "in": "pop",
+      "at": "@0~0.75"
+     }
+    ],
+    "big": true
+   }
+  }
+ ]
+}

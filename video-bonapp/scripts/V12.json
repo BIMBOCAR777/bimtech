@@ -1,0 +1,185 @@
+{
+ "id": "V12",
+ "slug": "rien-a-telecharger",
+ "title": "Ton client n'a rien à télécharger",
+ "pillar": 2,
+ "ep": 3,
+ "date": "mar. 22 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Rien à|*télécharger*",
+ "coverE": "📲",
+ "kw": "Commander sans appli · Bamako",
+ "signal": "Lever une objection, partages",
+ "action": "Envoie ça au resto où tu manges tous les midis.",
+ "caption": "Commander au resto sans télécharger d'appli, c'est possible à Bamako 📲 #bamako #restaurantbamako #qrcode #malitiktok",
+ "note": "Avant de publier : tester sur un Android d'entrée de gamme et vérifier si le menu montre des photos.",
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "Ton client n'a aucune application à télécharger.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "icon",
+      "c": "appstore",
+      "size": 300,
+      "y": 680,
+      "in": "pop",
+      "at": 0
+     },
+     {
+      "t": "icon",
+      "c": "slash",
+      "size": 420,
+      "y": 680,
+      "in": "zoom",
+      "at": "@0~0.45",
+      "sfx": [
+       [
+        "buzz",
+        "@0~0.45",
+        0.4
+       ]
+      ]
+     },
+     {
+      "t": "title",
+      "c": "*0* TÉLÉCHARGEMENT",
+      "size": 92,
+      "y": 1030,
+      "in": "pop",
+      "at": "@0~0.6"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Il scanne le QR code avec l'appareil photo, et le menu s'ouvre directement.",
+   "scene": "phone",
+   "p": {
+    "y": 790,
+    "s": 0.95,
+    "views": [
+     [
+      "scan",
+      0,
+      {
+       "hint": "📷 Appareil photo"
+      }
+     ],
+     [
+      "menu",
+      "@0~0.72",
+      {
+       "adds": [
+        [
+         0,
+         "@1~0.55"
+        ],
+        [
+         1,
+         "@1~0.68"
+        ]
+       ]
+      }
+     ],
+     [
+      "cart",
+      "@1~0.86"
+     ]
+    ],
+    "taps": [
+     [
+      212,
+      450,
+      "@0~0.6"
+     ],
+     [
+      353,
+      229,
+      "@1~0.55"
+     ],
+     [
+      353,
+      361,
+      "@1~0.68"
+     ],
+     [
+      212,
+      824,
+      "@1~0.82"
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "Les plats, les prix en francs CFA : il choisit, il commande.",
+   "fx": [
+    [
+     "zoom",
+     0,
+     -1,
+     0.04
+    ]
+   ]
+  },
+  {
+   "vo": "Et ça marche aussi sur les petits téléphones Android.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "icon",
+      "c": "android",
+      "size": 220,
+      "x": 300,
+      "y": 640,
+      "in": "pop",
+      "at": 0.05
+     },
+     {
+      "t": "emoji",
+      "c": "📱",
+      "size": 300,
+      "x": 720,
+      "y": 760,
+      "s": 0.8,
+      "in": "pop",
+      "at": 0.2,
+      "loop": "float"
+     },
+     {
+      "t": "chip",
+      "c": "✓ Petits téléphones",
+      "cls": "grn",
+      "size": 54,
+      "y": 1060,
+      "in": "pop",
+      "at": "@0~0.6",
+      "sfx": [
+       [
+        "success",
+        "@0~0.6"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Simple pour lui, rentable pour toi. Essai gratuit d'un mois.",
+   "scene": "cta",
+   "p": {
+    "kind": "share",
+    "line": "Simple pour lui,|*rentable pour toi*",
+    "sub": "Envoie ça à ton resto du midi",
+    "trial": true,
+    "lineY": 1035,
+    "subY": 1150,
+    "trialY": 1235
+   }
+  }
+ ]
+}

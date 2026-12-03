@@ -55,6 +55,14 @@ Le moteur se choisit dans `config.json`, champ `tts_engine` :
 | `"kokoro"` | voix française « ff_siwis », vitesse 1.12 | hors ligne, gratuite ; c'est la voix de la vidéo de présentation |
 | `"piper"` | ancienne voix | plus robotique, à éviter |
 
+**Une voix différente pour une vidéo** : dans son script, ajouter par exemple
+`"elevenlabs": { "voice_id": "HED8WUouCB5s7fYahzQG", "voice_name": "BIM 2", "voice_settings": { "style": 0.0 } }`.
+Voix utilisées : « BIM » (par défaut), « BIM 2 » (V05, V06, avec `style` à 0), « Tony - Punchy Ad » de la bibliothèque
+ElevenLabs (V07). La colonne « Voix off » de `PUBLICATION.md` indique la voix de chaque vidéo.
+
+**Vérifier la voix** : `python3 tools/check_voice.py V05` affiche, phrase par phrase, ce que la transcription automatique entend.
+Des mots en plus = la voix a « inventé » : ajouter `"seed": 7` (ou un autre nombre) sur cette phrase dans le script et refaire la vidéo.
+
 Réglages ElevenLabs (`config.json` → `elevenlabs.voice_settings`) : `stability` plus bas = voix plus vivante mais
 moins nette (0.55 : bon équilibre pour ta voix), `style` plus haut = plus d'énergie. Avec ElevenLabs, les nombres sont
 écrits en lettres avant la synthèse (« 2 500 » → « deux mille cinq cents »), sinon la voix les prononce mal. Chaque phrase générée est gardée dans `.cache/tts/` : refaire une vidéo ne consomme

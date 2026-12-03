@@ -7,6 +7,7 @@
  "date": "mar. 15 déc.",
  "time": "15h30",
  "target": 20,
+  "elevenlabs": { "voice_id": "fsYODoWLWYJ5ai6CAN3M", "voice_name": "Tony - Punchy Ad (bibliothèque ElevenLabs)" },
  "cover": "BonApp en|*3 étapes*",
  "coverE": "✅",
  "kw": "Passer ton resto sur BonApp",

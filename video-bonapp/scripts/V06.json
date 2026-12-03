@@ -1,6 +1,7 @@
 {
   "id": "V06", "slug": "12h59-13h00", "title": "12h59 / 13h00",
   "pillar": 1, "ep": 2, "date": "lun. 14 déc.", "time": "15h30", "target": 15,
+  "elevenlabs": { "voice_id": "HED8WUouCB5s7fYahzQG", "voice_name": "BIM 2", "voice_settings": { "style": 0.0 } },
   "cover": "12h59|13h00", "coverE": "🕐",
   "kw": "Rush de midi · resto à Bamako",
   "signal": "Revisionnages (la fin boucle sur le début)",

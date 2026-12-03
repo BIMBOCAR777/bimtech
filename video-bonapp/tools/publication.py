@@ -15,21 +15,35 @@ out = ["# BonApp sur TikTok — les 30 vidéos prêtes à publier", "",
        "## Avant chaque publication", "",
        "- Légende : copier celle ci-dessous (mot-clé en premier, 3 à 5 hashtags).",
        "- Couverture : importer l'image de `covers/`, et ajouter la vidéo à la bonne playlist (= le pilier).",
-       "- Voix de synthèse : activer l'option « contenu généré par IA » à la publication.",
+       "- Voix de synthèse ou clonée (ElevenLabs) : activer l'option « contenu généré par IA » à la publication.",
        f"- Commentaire épinglé : « Écris TIKTOK sur WhatsApp : {num} ».",
        "- Le même jour : reprendre le fichier en Reel Facebook et en statut WhatsApp (fichier original, sans filigrane TikTok).",
        "- Dans l'heure : répondre aux commentaires. Le dimanche : répondre en vidéo au meilleur commentaire.", "",
        "## Calendrier", "",
-       "| N° | Date | Heure | Pilier | Vidéo | Durée | Fichier |",
-       "|---|---|---|---|---|---|---|"]
+       "| N° | Date | Heure | Pilier | Vidéo | Durée | Voix off | Fichier |",
+       "|---|---|---|---|---|---|---|---|"]
+
+
+def voice_of(t):
+    """Quelle voix a servi pour la vidéo fabriquée (lu dans build/Vxx/timing.json)."""
+    if not t:
+        return "—"
+    if t.get("engine") == "elevenlabs":
+        return t.get("voice") or "ElevenLabs"
+    if t.get("engine") == "kokoro":
+        return "Kokoro (synthèse)"
+    return "ancienne voix, à refaire"
+
+
 details = []
 for path in sorted(glob.glob(os.path.join(ROOT, "scripts", "V*.json"))):
     s = json.load(open(path, encoding="utf-8"))
     vid = sorted(glob.glob(os.path.join(ROOT, "videos", s["id"] + "_*.mp4")))
     fname = os.path.basename(vid[0]) if vid else "(pas encore fabriquée)"
     tpath = os.path.join(ROOT, "build", s["id"], "timing.json")
-    dur = f"{json.load(open(tpath))['total']:.0f} s" if os.path.exists(tpath) else f"~{s.get('target', '')} s"
-    out.append(f"| {s['id']} | {s['date']} | {s['time']} | {PILLARS[s['pillar']]} | {s['title']} | {dur} | `{fname}` |")
+    t = json.load(open(tpath, encoding="utf-8")) if os.path.exists(tpath) else None
+    dur = f"{t['total']:.0f} s" if t else f"~{s.get('target', '')} s"
+    out.append(f"| {s['id']} | {s['date']} | {s['time']} | {PILLARS[s['pillar']]} | {s['title']} | {dur} | {voice_of(t)} | `{fname}` |")
     d = [f"### {s['id']} · {s['title']}", "",
          f"*{PILLARS[s['pillar']]} — {s['date']}, {s['time']} — signal visé : {s.get('signal', '')}*", "",
          f"**Légende :** {s['caption']}", "",

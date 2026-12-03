@@ -7,6 +7,13 @@
  "date": "ven. 11 déc.",
  "time": "15h30",
  "target": 30,
+ "elevenlabs": {
+  "voice_id": "HED8WUouCB5s7fYahzQG",
+  "voice_name": "BIM 2",
+  "voice_settings": {
+   "style": 0.0
+  }
+ },
  "cover": "Pourquoi|BonApp ?",
  "coverE": "🇲🇱",
  "kw": "Appli de restaurant · Mali",
@@ -100,7 +107,8 @@
       ]
      }
     ]
-   }
+   },
+   "seed": 7
   },
   {
    "vo": "Nous, on voulait une appli pensée pour le Mali : les francs CFA, les petits téléphones, la 3G, et les coupures.",
@@ -136,7 +144,21 @@
       "ok": "@0~0.92"
      }
     ],
-    "titleSize": 76
+    "titleSize": 76,
+    "extra": [
+     {
+      "t": "emoji",
+      "c": "🇲🇱",
+      "size": 300,
+      "y": 830,
+      "in": "pop",
+      "at": 0.1,
+      "loop": "float",
+      "out": "@0~0.4",
+      "outAnim": "pop",
+      "sfx": "pop"
+     }
+    ]
    }
   },
   {

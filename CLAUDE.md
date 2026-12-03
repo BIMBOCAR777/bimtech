@@ -9,7 +9,7 @@ Ce fichier sert de mémoire pour les prochaines tâches : le relire avant toute 
 
 ## Voix off : TONY pour toutes les vidéos à venir
 
-**Décision de l'utilisateur : toutes les prochaines vidéos (V08 à V30, et toute nouvelle vidéo) se font avec la voix de Tony.**
+**Décision de l'utilisateur : toutes les vidéos à venir se font avec la voix de Tony (V07 à V30 sont déjà faites avec elle).**
 
 | Réglage | Valeur |
 |---|---|
@@ -31,7 +31,7 @@ Voix des vidéos déjà faites (figées dans leur script, pour qu'elles gardent 
 | V03, V04 | « BIM », voix clonée de l'utilisateur (`XarN0a69t2qNP98zCW6S`) |
 | V05, V06 | « BIM 2 », 2ᵉ voix clonée (`HED8WUouCB5s7fYahzQG`), **style 0** (à 0.35 elle invente des mots) |
 | V07 | Tony |
-| V08 → V30 | ancienne voix Piper (robotique) : **à refaire avec Tony** |
+| V08 → V30 | Tony (refaites le 3 décembre) |
 
 ## Règles de la voix
 
@@ -80,3 +80,6 @@ Format : 1080 × 1920, 30 i/s, sous-titres intégrés, musique et bruitages gén
 Rappels de publication : activer « contenu généré par IA » sur TikTok (voix de synthèse ou clonée) ; les écrans BonApp
 sont des maquettes (vraies captures demandées pour V13) ; les montants sont illustratifs. Calendrier dans `PUBLICATION.md`
 (première publication : lundi 7 décembre, V01).
+
+Quand le tarif (V10) ou le temps 3G (V25) seront connus : remplir `config.json`, puis refaire seulement ces vidéos
+(`./build.sh V10 V25`) ; la voix ne régénère que la phrase qui change.

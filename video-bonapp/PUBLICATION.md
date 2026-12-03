@@ -23,29 +23,29 @@ Les fichiers qui finissent par `_A-COMPLETER` attendent une info dans `config.js
 | V05 | ven. 11 déc. | 15h30 | Vos questions & coulisses | Pourquoi on a créé BonApp | 21 s | BIM 2 | `V05_pourquoi-on-a-cree-bonapp.mp4` |
 | V06 | lun. 14 déc. | 15h30 | Galères de resto | 12h59 / 13h00 | 13 s | BIM 2 | `V06_12h59-13h00.mp4` |
 | V07 | mar. 15 déc. | 15h30 | BonApp en 20 secondes | Passer sur BonApp en 3 étapes | 15 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V07_passer-sur-bonapp-en-3-etapes_A-COMPLETER.mp4` |
-| V08 | mer. 16 déc. | 20h00 | Côté clients | Envoie ça à ton resto préféré | 13 s | ancienne voix, à refaire | `V08_envoie-ca-a-ton-resto-prefere.mp4` |
-| V09 | jeu. 17 déc. | 15h30 | Conseils de pro | Les 4 chiffres à regarder chaque soir | 23 s | ancienne voix, à refaire | `V09_les-4-chiffres-chaque-soir.mp4` |
-| V10 | ven. 18 déc. | 15h30 | Vos questions & coulisses | « C'est combien, BonApp ? » | 20 s | ancienne voix, à refaire | `V10_c-est-combien-bonapp_A-COMPLETER.mp4` |
-| V11 | lun. 21 déc. | 15h30 | Galères de resto | Délestage en plein service | 22 s | ancienne voix, à refaire | `V11_delestage-en-plein-service.mp4` |
-| V12 | mar. 22 déc. | 15h30 | BonApp en 20 secondes | Ton client n'a rien à télécharger | 19 s | ancienne voix, à refaire | `V12_rien-a-telecharger.mp4` |
-| V13 | mer. 23 déc. | 15h30 | Vos questions & coulisses | « Mon équipe n'est pas forte avec les applis » | 18 s | ancienne voix, à refaire | `V13_mon-equipe-et-les-applis.mp4` |
-| V14 | jeu. 24 déc. | 15h30 | Conseils de pro | Vendre plus pendant les fêtes, sans nouveaux clients | 21 s | ancienne voix, à refaire | `V14_vendre-plus-pendant-les-fetes.mp4` |
-| V15 | ven. 25 déc. | 20h00 | Côté clients | Commander au resto : avant / maintenant | 14 s | ancienne voix, à refaire | `V15_commander-avant-maintenant.mp4` |
-| V16 | lun. 28 déc. | 15h30 | Galères de resto | Le client oublié | 22 s | ancienne voix, à refaire | `V16_le-client-oublie.mp4` |
-| V17 | mar. 29 déc. | 15h30 | BonApp en 20 secondes | La livraison sans 15 appels | 21 s | ancienne voix, à refaire | `V17_la-livraison-sans-15-appels.mp4` |
-| V18 | mer. 30 déc. | 15h30 | Vos questions & coulisses | « Et mes clients sans smartphone ? » | 18 s | ancienne voix, à refaire | `V18_clients-sans-smartphone.mp4` |
-| V19 | jeu. 31 déc. | 15h30 | Conseils de pro | La check-list avant le rush | 19 s | ancienne voix, à refaire | `V19_check-list-avant-le-rush.mp4` |
-| V20 | ven. 1er janv. | 20h00 | Côté clients | Le plat le plus commandé à Bamako ? | 12 s | ancienne voix, à refaire | `V20_le-plat-le-plus-commande-a-bamako.mp4` |
-| V21 | lun. 4 janv. | 15h30 | Galères de resto | J'avais dit SANS piment ! | 14 s | ancienne voix, à refaire | `V21_j-avais-dit-sans-piment.mp4` |
-| V22 | mar. 5 janv. | 15h30 | BonApp en 20 secondes | Ton menu modifié en 10 secondes | 16 s | ancienne voix, à refaire | `V22_menu-modifie-en-10-secondes.mp4` |
-| V23 | mer. 6 janv. | 20h00 | Côté clients | POV : tu commandes sans attendre personne | 14 s | ancienne voix, à refaire | `V23_pov-tu-commandes-sans-attendre.mp4` |
-| V24 | jeu. 7 janv. | 15h30 | Conseils de pro | Ton menu est trop long | 18 s | ancienne voix, à refaire | `V24_ton-menu-est-trop-long.mp4` |
-| V25 | ven. 8 janv. | 15h30 | Vos questions & coulisses | « Ça marche avec la 3G ? » Test en direct | 19 s | ancienne voix, à refaire | `V25_ca-marche-avec-la-3g_A-COMPLETER.mp4` |
-| V26 | lun. 11 janv. | 15h30 | Galères de resto | Les comptes de 23h | 19 s | ancienne voix, à refaire | `V26_les-comptes-de-23h.mp4` |
-| V27 | mar. 12 janv. | 15h30 | BonApp en 20 secondes | Ta journée en un écran | 16 s | ancienne voix, à refaire | `V27_ta-journee-en-un-ecran.mp4` |
-| V28 | mer. 13 janv. | 20h00 | Côté clients | Ton serveur mérite mieux que courir | 19 s | ancienne voix, à refaire | `V28_ton-serveur-merite-mieux.mp4` |
-| V29 | jeu. 14 janv. | 15h30 | Conseils de pro | Pourquoi tes clients ne reviennent pas | 24 s | ancienne voix, à refaire | `V29_pourquoi-tes-clients-ne-reviennent-pas.mp4` |
-| V30 | ven. 15 janv. | 15h30 | Vos questions & coulisses | Coulisses : le voyage d'une commande | 20 s | ancienne voix, à refaire | `V30_le-voyage-d-une-commande.mp4` |
+| V08 | mer. 16 déc. | 20h00 | Côté clients | Envoie ça à ton resto préféré | 10 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V08_envoie-ca-a-ton-resto-prefere.mp4` |
+| V09 | jeu. 17 déc. | 15h30 | Conseils de pro | Les 4 chiffres à regarder chaque soir | 18 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V09_les-4-chiffres-chaque-soir.mp4` |
+| V10 | ven. 18 déc. | 15h30 | Vos questions & coulisses | « C'est combien, BonApp ? » | 15 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V10_c-est-combien-bonapp_A-COMPLETER.mp4` |
+| V11 | lun. 21 déc. | 15h30 | Galères de resto | Délestage en plein service | 20 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V11_delestage-en-plein-service.mp4` |
+| V12 | mar. 22 déc. | 15h30 | BonApp en 20 secondes | Ton client n'a rien à télécharger | 18 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V12_rien-a-telecharger.mp4` |
+| V13 | mer. 23 déc. | 15h30 | Vos questions & coulisses | « Mon équipe n'est pas forte avec les applis » | 14 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V13_mon-equipe-et-les-applis.mp4` |
+| V14 | jeu. 24 déc. | 15h30 | Conseils de pro | Vendre plus pendant les fêtes, sans nouveaux clients | 19 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V14_vendre-plus-pendant-les-fetes.mp4` |
+| V15 | ven. 25 déc. | 20h00 | Côté clients | Commander au resto : avant / maintenant | 12 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V15_commander-avant-maintenant.mp4` |
+| V16 | lun. 28 déc. | 15h30 | Galères de resto | Le client oublié | 17 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V16_le-client-oublie.mp4` |
+| V17 | mar. 29 déc. | 15h30 | BonApp en 20 secondes | La livraison sans 15 appels | 18 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V17_la-livraison-sans-15-appels.mp4` |
+| V18 | mer. 30 déc. | 15h30 | Vos questions & coulisses | « Et mes clients sans smartphone ? » | 15 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V18_clients-sans-smartphone.mp4` |
+| V19 | jeu. 31 déc. | 15h30 | Conseils de pro | La check-list avant le rush | 16 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V19_check-list-avant-le-rush.mp4` |
+| V20 | ven. 1er janv. | 20h00 | Côté clients | Le plat le plus commandé à Bamako ? | 10 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V20_le-plat-le-plus-commande-a-bamako.mp4` |
+| V21 | lun. 4 janv. | 15h30 | Galères de resto | J'avais dit SANS piment ! | 12 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V21_j-avais-dit-sans-piment.mp4` |
+| V22 | mar. 5 janv. | 15h30 | BonApp en 20 secondes | Ton menu modifié en 10 secondes | 12 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V22_menu-modifie-en-10-secondes.mp4` |
+| V23 | mer. 6 janv. | 20h00 | Côté clients | POV : tu commandes sans attendre personne | 11 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V23_pov-tu-commandes-sans-attendre.mp4` |
+| V24 | jeu. 7 janv. | 15h30 | Conseils de pro | Ton menu est trop long | 16 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V24_ton-menu-est-trop-long.mp4` |
+| V25 | ven. 8 janv. | 15h30 | Vos questions & coulisses | « Ça marche avec la 3G ? » Test en direct | 15 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V25_ca-marche-avec-la-3g_A-COMPLETER.mp4` |
+| V26 | lun. 11 janv. | 15h30 | Galères de resto | Les comptes de 23h | 16 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V26_les-comptes-de-23h.mp4` |
+| V27 | mar. 12 janv. | 15h30 | BonApp en 20 secondes | Ta journée en un écran | 11 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V27_ta-journee-en-un-ecran.mp4` |
+| V28 | mer. 13 janv. | 20h00 | Côté clients | Ton serveur mérite mieux que courir | 15 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V28_ton-serveur-merite-mieux.mp4` |
+| V29 | jeu. 14 janv. | 15h30 | Conseils de pro | Pourquoi tes clients ne reviennent pas | 20 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V29_pourquoi-tes-clients-ne-reviennent-pas.mp4` |
+| V30 | ven. 15 janv. | 15h30 | Vos questions & coulisses | Coulisses : le voyage d'une commande | 17 s | Tony - Punchy Ad (bibliothèque ElevenLabs) | `V30_le-voyage-d-une-commande.mp4` |
 
 ## Détail vidéo par vidéo
 

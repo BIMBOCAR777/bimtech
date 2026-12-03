@@ -16,8 +16,8 @@ Les fichiers qui finissent par `_A-COMPLETER` attendent une info dans `config.js
 
 | N° | Date | Heure | Pilier | Vidéo | Durée | Fichier |
 |---|---|---|---|---|---|---|
-| V01 | lun. 7 déc. | 15h30 | Galères de resto | Le ticket perdu | 22 s | `V01_le-ticket-perdu.mp4` |
-| V02 | mar. 8 déc. | 15h30 | BonApp en 20 secondes | De la table à la cuisine | 16 s | `V02_de-la-table-a-la-cuisine.mp4` |
+| V01 | lun. 7 déc. | 15h30 | Galères de resto | Le ticket perdu | 20 s | `V01_le-ticket-perdu.mp4` |
+| V02 | mar. 8 déc. | 15h30 | BonApp en 20 secondes | De la table à la cuisine | 13 s | `V02_de-la-table-a-la-cuisine.mp4` |
 | V03 | mer. 9 déc. | 20h00 | Côté clients | Les 5 clients qu'on a tous dans un resto à Bamako | 20 s | `V03_les-5-clients-a-bamako.mp4` |
 | V04 | jeu. 10 déc. | 15h30 | Conseils de pro | Combien te rapporte vraiment ton plat ? | 26 s | `V04_combien-te-rapporte-ton-plat.mp4` |
 | V05 | ven. 11 déc. | 15h30 | Vos questions & coulisses | Pourquoi on a créé BonApp | 22 s | `V05_pourquoi-on-a-cree-bonapp.mp4` |

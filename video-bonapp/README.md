@@ -39,9 +39,26 @@ JOBS=3 ./build.sh     # 3 vidéos en parallèle
 ```
 
 Le premier lancement installe ce qu'il faut (`tools/setup.sh`) : Python 3, `ffmpeg`, Node.js avec Playwright (Chromium),
-`piper-tts` et la voix française `fr_FR-tom-medium` (téléchargée dans `.cache/`).
+`kokoro-onnx` et la voix française Kokoro (téléchargée dans `.cache/`).
 Il faut aussi les polices **Inter / Inter Display** et **Noto Color Emoji** installées sur la machine
 (sous Debian/Ubuntu : `apt install fonts-inter fonts-noto-color-emoji`).
+
+## La voix off
+
+**Chaque vidéo a une voix off**, dynamique, sans pause inutile entre les phrases (0,12 s, réglable avec `gap` dans `config.json`).
+Le moteur se choisit dans `config.json`, champ `tts_engine` :
+
+| `tts_engine` | Voix | Remarque |
+|---|---|---|
+| `"elevenlabs"` | **ta voix clonée** sur ElevenLabs | le plus naturel ; mettre l'ID de la voix dans `elevenlabs.voice_id` et la clé API dans la variable `ELEVENLABS_API_KEY` |
+| `"kokoro"` (par défaut) | voix française « ff_siwis », vitesse 1.12 | hors ligne, gratuite ; c'est la voix de la vidéo de présentation |
+| `"piper"` | ancienne voix | plus robotique, à éviter |
+
+Réglages ElevenLabs (`config.json` → `elevenlabs.voice_settings`) : `stability` plus bas = voix plus vivante (0.4 par défaut),
+`style` plus haut = plus d'énergie. Chaque phrase générée est gardée dans `.cache/tts/` : refaire une vidéo ne consomme
+des crédits ElevenLabs que pour les phrases modifiées. Les 30 vidéos font environ 8 200 caractères de voix off.
+
+Après un changement de voix : `./build.sh` (les 30) ou `./build.sh V01 V02` (seulement celles-là).
 
 ## Modifier une vidéo
 
@@ -56,11 +73,12 @@ Tout est dans `scripts/Vxx.json`. Chaque « beat » est une phrase de voix off :
   Un beat sans `scene` continue la scène précédente.
 - Dans les textes : `*mot*` = couleur du pilier, `!mot!` = rouge, `+mot+` = vert, `_mot_` = jaune, `|` = retour à la ligne.
 
-Les prononciations corrigées pour toutes les vidéos (WhatsApp, TIKTOK, BonApp, 3G…) sont dans `tools/audio.py` (liste `PRON`).
+Les prononciations corrigées pour toutes les vidéos (WhatsApp, TIKTOK, BonApp, 3G…) sont dans `tools/audio.py`
+(liste `PRON` pour Kokoro, `PRON_ELEVEN` pour ElevenLabs).
 
 ## À savoir avant de publier
 
-- **Voix de synthèse** : activer « contenu généré par IA » sur TikTok. Pour V05 (pourquoi BonApp) le PDF conseille la vraie voix du fondateur.
+- **Voix de synthèse ou clonée** : activer « contenu généré par IA » sur TikTok (une voix clonée reste générée par IA). Pour V05 (pourquoi BonApp) le PDF conseille la vraie voix du fondateur.
 - **Interfaces** : les écrans BonApp montrés sont des maquettes animées. Le PDF demande de vraies captures pour V13 ; à vérifier aussi pour
   V09, V17, V18, V21, V22, V26, V27 (voir « À vérifier » dans `PUBLICATION.md`).
 - **Chiffres** : montants et quantités illustratifs (180 000 F, 187 500 F, 12 500 F, formule 3 000 F…), comme indiqué dans le PDF.

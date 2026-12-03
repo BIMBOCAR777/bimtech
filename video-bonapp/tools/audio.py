@@ -5,7 +5,7 @@
   audio.py mix  <script.json> <dossier_build>   musique + bruitages + voix -> mix.wav
   audio.py ipa  <script.json>                   affiche la prononciation (phonèmes) de chaque ligne
 
-La voix est Piper (hors ligne). La musique et les bruitages sont générés ici
+La voix : Kokoro (hors ligne) ou ta voix clonée ElevenLabs (config.json -> tts_engine). La musique et les bruitages sont générés ici
 (aucun son sous droits) : on peut donc les utiliser avec un compte Entreprise.
 """
 import json
@@ -44,10 +44,26 @@ PRON = [
     (r"\b3G\b", "trois G"),
     (r"comme d'hab\b", "comme dab"),
     (r"\bFakoye\b", "Fako yé"),
+    (r"\bDing\b", "Dinng"),
     (r"(\d)\s?F\b", r"\1 francs"),
     (r"\bresto\b", "resto"),
     (r"[«»“”\"]", ""),
     (r"\s*…|\.\.\.", ","),
+    (r"\s+", " "),
+]
+
+
+# Avec ElevenLabs (vraie voix clonée), on touche le moins possible au texte.
+PRON_ELEVEN = [
+    (r"Écris TIKTOK sur WhatsApp", "Écris TikTok sur WhatsApp"),
+    (r"\bTIKTOK\b", "TikTok"),
+    (r"\bBonApp\b", "Bon App"),
+    (r"\bPOV\b", "P.O.V."),
+    (r"\bQR\b", "Q.R."),
+    (r"\b3G\b", "trois G"),
+    (r"(\d)\s?F\b", r"\1 francs"),
+    (r"[«»“”\"]", ""),
+    (r"\.\.\.", "…"),
     (r"\s+", " "),
 ]
 
@@ -66,7 +82,7 @@ def tts_text(beat, cfg):
     for key, val in template_vars(cfg).items():
         text = text.replace("{" + key + "}", str(val))
     if not beat.get("tts"):
-        for pat, rep in PRON:
+        for pat, rep in (PRON_ELEVEN if cfg.get("tts_engine") == "elevenlabs" else PRON):
             text = re.sub(pat, rep, text)
     return text.strip()
 
@@ -88,46 +104,158 @@ def write_wav(path, x):
         w.writeframes((x * 32767).astype("<i2").tobytes())
 
 
-def trim(x, thr=0.012, pad=0.02):
+def trim(x, thr=0.012, pad=0.02, tail=None):
     idx = np.where(np.abs(x) > thr)[0]
     if len(idx) == 0:
         return x[:1]
     a = max(0, idx[0] - int(pad * SR))
-    b = min(len(x), idx[-1] + int(pad * 2 * SR))
+    b = min(len(x), idx[-1] + int((tail if tail is not None else pad * 2) * SR))
     return x[a:b]
 
 
 # ---------------------------------------------------------------- voix off
+# Trois moteurs possibles (config.json -> "tts_engine") :
+#   "elevenlabs" : ta propre voix clonée sur ElevenLabs (le plus naturel) ;
+#   "kokoro"     : voix française ff_siwis, hors ligne, celle de la vidéo de présentation ;
+#   "piper"      : ancienne voix de secours (plus robotique).
+# Chaque phrase générée est gardée dans .cache/tts/ : refaire une vidéo ne coûte
+# rien tant que le texte ne change pas (utile avec ElevenLabs, payé au caractère).
+ENGINE_SPEED = {"kokoro": (1.12, 1.22), "piper": (1.11, 1.16), "elevenlabs": (1.0, 1.12)}
+EQ = {
+    # même traitement que la vidéo de présentation
+    "kokoro": "highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=3.5,"
+              "equalizer=f=9000:t=h:w=1:g=2,acompressor=threshold=-20dB:ratio=3.5:attack=4:release=80:makeup=4",
+    "piper": "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=1.5,equalizer=f=3200:t=q:w=1.4:g=3,"
+             "acompressor=threshold=-20dB:ratio=3.5:attack=4:release=70:makeup=4",
+    # une voix ElevenLabs est déjà propre : juste un peu de présence et une compression douce
+    "elevenlabs": "highpass=f=70,equalizer=f=3000:t=q:w=1.2:g=1.5,"
+                  "acompressor=threshold=-18dB:ratio=2.5:attack=5:release=90:makeup=2",
+}
+
+
+def engine_name(cfg):
+    return cfg.get("tts_engine", "kokoro")
+
+
 def voice_paths(cfg):
     name = cfg.get("voice", "fr_FR-tom-medium")
     d = os.path.join(ROOT, ".cache", "voices", "vits-piper-" + name)
     return os.path.join(d, name + ".onnx")
 
 
-def synth_lines(texts, cfg, length_scale, outdir):
-    from piper import PiperVoice, SynthesisConfig
-    voice = PiperVoice.load(voice_paths(cfg))
+class Kokoro:
+    def __init__(self, cfg):
+        import kokoro_onnx
+        d = os.path.join(ROOT, ".cache", "kokoro")
+        self.k = kokoro_onnx.Kokoro(os.path.join(d, "kokoro-v1.0.int8.onnx"), os.path.join(d, "voices-v1.0.bin"))
+        self.voice = cfg.get("kokoro_voice", "ff_siwis")
+
+    def key(self):
+        return f"kokoro|{self.voice}"
+
+    def say(self, text, speed, prev, nxt, out):
+        import soundfile as sf
+        a, sr = self.k.create(text, voice=self.voice, speed=speed, lang="fr-fr")
+        sf.write(out, a, sr)
+
+
+class Piper:
+    def __init__(self, cfg):
+        from piper import PiperVoice
+        self.v = PiperVoice.load(voice_paths(cfg))
+        self.cfg = cfg
+
+    def key(self):
+        return f"piper|{self.cfg.get('voice')}"
+
+    def say(self, text, speed, prev, nxt, out):
+        from piper import SynthesisConfig
+        with wave.open(out, "wb") as w:
+            self.v.synthesize_wav(text, w, syn_config=SynthesisConfig(
+                speaker_id=self.cfg.get("voice_speaker"), length_scale=1 / speed,
+                noise_scale=0.6, noise_w_scale=0.75))
+
+
+class ElevenLabs:
+    """API ElevenLabs. La clé est lue dans ELEVENLABS_API_KEY ; dans l'environnement
+    cloud de Claude, elle est ajoutée automatiquement par le proxy."""
+
+    def __init__(self, cfg):
+        e = cfg.get("elevenlabs", {})
+        self.voice_id = e.get("voice_id", "")
+        if not self.voice_id:
+            sys.exit("ElevenLabs : remplir elevenlabs.voice_id dans config.json")
+        self.model = e.get("model_id", "eleven_multilingual_v2")
+        self.settings = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35,
+                         "use_speaker_boost": True, **e.get("voice_settings", {})}
+
+    def key(self):
+        return f"eleven|{self.voice_id}|{self.model}|{json.dumps(self.settings, sort_keys=True)}"
+
+    def say(self, text, speed, prev, nxt, out):
+        import time
+        import urllib.request
+        body = {"text": text, "model_id": self.model,
+                "voice_settings": {**self.settings, "speed": round(speed, 3)}}
+        # les phrases voisines aident la voix à garder le même ton d'une phrase à l'autre
+        if prev:
+            body["previous_text"] = prev
+        if nxt:
+            body["next_text"] = nxt
+        url = f"https://api.elevenlabs.io/v1/text-to-speech/{self.voice_id}?output_format=mp3_44100_128"
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
+            "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"),
+            "Content-Type": "application/json", "Accept": "audio/mpeg"})
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = r.read()
+                break
+            except Exception as err:  # quota, réseau...
+                if attempt == 3:
+                    raise SystemExit(f"ElevenLabs : échec ({err})")
+                time.sleep(2 ** attempt * 2)
+        mp3 = out[:-4] + ".mp3"
+        with open(mp3, "wb") as f:
+            f.write(data)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, out], check=True)
+        os.unlink(mp3)
+
+
+ENGINES = {"kokoro": Kokoro, "piper": Piper, "elevenlabs": ElevenLabs}
+
+
+def synth_lines(texts, cfg, speed, outdir):
+    import hashlib
+    eng_name = engine_name(cfg)
+    eng = None
+    cache = os.path.join(ROOT, ".cache", "tts")
+    os.makedirs(cache, exist_ok=True)
     files, durs = [], []
+    spoken = [t for t in texts if t]
     for i, text in enumerate(texts):
         out = os.path.join(outdir, f"vo_{i:02d}.wav")
         if not text:
             files.append(None)
             durs.append(0.0)
             continue
-        with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
-            raw_path = tmp.name
-        with wave.open(raw_path, "wb") as w:
-            voice.synthesize_wav(text, w, syn_config=SynthesisConfig(
-                speaker_id=cfg.get("voice_speaker"), length_scale=length_scale,
-                noise_scale=0.6, noise_w_scale=0.75))
-        # voix « radio » : coupe le grave inutile, un peu de présence, compression douce
-        subprocess.run([
-            "ffmpeg", "-v", "error", "-y", "-i", raw_path, "-af",
-            "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=1.5,equalizer=f=3200:t=q:w=1.4:g=3,"
-            "acompressor=threshold=-20dB:ratio=3.5:attack=4:release=70:makeup=4,aresample=44100",
-            "-ac", "1", "-ar", str(SR), out], check=True)
-        os.unlink(raw_path)
-        x = trim(read_wav(out))
+        j = spoken.index(text)
+        prev = spoken[j - 1] if j > 0 else ""
+        nxt = spoken[j + 1] if j + 1 < len(spoken) else ""
+        if eng is None:
+            eng = ENGINES[eng_name](cfg)
+        h = hashlib.sha1(f"{eng.key()}|{speed:.3f}|{prev}|{text}|{nxt}".encode()).hexdigest()[:16]
+        cached = os.path.join(cache, f"{eng_name}_{h}.wav")
+        if not os.path.exists(cached):
+            raw = os.path.join(cache, f"raw_{h}_{os.getpid()}.wav")
+            eng.say(text, speed, prev, nxt, raw)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", EQ[eng_name] + ",aresample=44100",
+                            "-ac", "1", "-ar", str(SR), cached], check=True)
+            os.unlink(raw)
+        x = trim(read_wav(cached), pad=0.03, tail=0.08)
+        f = int(0.008 * SR)  # micro-fondus : pas de clic au début ni à la fin
+        x[:f] *= np.linspace(0, 1, f)
+        x[-f:] *= np.linspace(1, 0, f)
         x = x / (np.max(np.abs(x)) + 1e-9) * 0.89
         write_wav(out, x)
         files.append(os.path.basename(out))
@@ -135,15 +263,17 @@ def synth_lines(texts, cfg, length_scale, outdir):
     return files, durs
 
 
-def layout(script, durs):
+def layout(script, durs, cfg=None):
     """Place chaque ligne dans le temps. Retourne la liste des « beats »."""
     beats, t = [], 0.0
     lead = script.get("lead", 0.15)
+    # pause courte entre deux phrases : la voix enchaîne
+    gap0 = script.get("gap", (cfg or {}).get("gap", 0.12))
     for i, b in enumerate(script["beats"]):
         vo_off = lead if i == 0 else 0.0
         vo = durs[i]
         if vo > 0:
-            dur = vo_off + vo + b.get("gap", script.get("gap", 0.26)) + b.get("hold", 0)
+            dur = vo_off + vo + b.get("gap", gap0) + b.get("hold", 0)
         else:
             dur = b.get("dur", 1.0)
         dur = max(dur, b.get("min", 0))
@@ -160,23 +290,25 @@ def cmd_tts(script_path, build):
     script = load_json(script_path)
     os.makedirs(build, exist_ok=True)
     texts = [tts_text(b, cfg) for b in script["beats"]]
-    ls = script.get("speed", cfg.get("length_scale", 0.9))
-    files, durs = synth_lines(texts, cfg, ls, build)
-    beats, total = layout(script, durs)
+    eng = engine_name(cfg)
+    base, fastest = ENGINE_SPEED[eng]
+    sp = script.get("speed", cfg.get("speed", {}).get(eng, base))
+    files, durs = synth_lines(texts, cfg, sp, build)
+    beats, total = layout(script, durs, cfg)
     target = script.get("target")
     # Trop long par rapport à la durée visée ? On accélère un peu la voix (jamais trop).
-    if target and total > target + 2.5 and ls > 0.86:
-        ls2 = max(0.86, ls * (target + 1.5) / total)
-        files, durs = synth_lines(texts, cfg, ls2, build)
-        beats, total = layout(script, durs)
-        ls = ls2
+    if target and total > target + 2.5 and sp < fastest:
+        sp2 = min(fastest, sp * total / (target + 1.5))
+        files, durs = synth_lines(texts, cfg, sp2, build)
+        beats, total = layout(script, durs, cfg)
+        sp = sp2
     for b, f, txt in zip(beats, files, texts):
         b["file"] = f
         b["tts"] = txt
-    timing = {"beats": beats, "total": total, "length_scale": round(ls, 3)}
+    timing = {"beats": beats, "total": total, "engine": eng, "speed": round(sp, 3)}
     with open(os.path.join(build, "timing.json"), "w", encoding="utf-8") as f:
         json.dump(timing, f, ensure_ascii=False, indent=1)
-    print(f"{script['id']}: {total:.1f} s (cible {target} s, vitesse {ls:.2f})")
+    print(f"{script['id']}: {total:.1f} s (cible {target} s, voix {eng}, vitesse {sp:.2f})")
 
 
 def cmd_ipa(script_path):

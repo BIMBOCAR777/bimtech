@@ -1,6 +1,7 @@
 {
   "id": "V01", "slug": "le-ticket-perdu", "title": "Le ticket perdu",
   "pillar": 1, "ep": 1, "date": "lun. 7 déc.", "time": "15h30", "target": 20,
+  "tts_engine": "kokoro",
   "cover": "Le ticket|perdu", "coverE": "🧾",
   "kw": "Restaurant à Bamako",
   "signal": "Partages entre restaurateurs",

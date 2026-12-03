@@ -1,6 +1,7 @@
 {
   "id": "V04", "slug": "combien-te-rapporte-ton-plat", "title": "Combien te rapporte vraiment ton plat ?",
   "pillar": 3, "ep": 1, "date": "jeu. 10 déc.", "time": "15h30", "target": 25,
+  "elevenlabs": { "voice_id": "XarN0a69t2qNP98zCW6S", "voice_name": "BIM" },
   "cover": "Combien te|rapporte ton plat ?", "coverE": "🧮", "coverSize": 130,
   "kw": "Coût matière d'un plat",
   "signal": "Enregistrements",

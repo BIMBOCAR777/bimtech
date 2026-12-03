@@ -7,6 +7,7 @@
  "date": "mer. 9 déc.",
  "time": "20h00",
  "target": 25,
+  "elevenlabs": { "voice_id": "XarN0a69t2qNP98zCW6S", "voice_name": "BIM" },
  "cover": "Les 5 clients|de Bamako",
  "coverE": "😂",
  "kw": "Resto à Bamako",

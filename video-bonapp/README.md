@@ -51,14 +51,14 @@ Le moteur se choisit dans `config.json`, champ `tts_engine` :
 
 | `tts_engine` | Voix | Remarque |
 |---|---|---|
-| `"elevenlabs"` (actuel) | **ta voix clonée « BIM »** sur ElevenLabs | la plus naturelle ; ID de la voix dans `elevenlabs.voice_id`, clé API dans la variable `ELEVENLABS_API_KEY` (jamais dans un fichier du dépôt) |
+| `"elevenlabs"` (actuel) | **Tony - Punchy Ad**, voix française à accent africain de la bibliothèque ElevenLabs : **voix par défaut de toutes les prochaines vidéos** | ID de la voix dans `elevenlabs.voice_id`, clé API dans la variable `ELEVENLABS_API_KEY` (jamais dans un fichier du dépôt) |
 | `"kokoro"` | voix française « ff_siwis », vitesse 1.12 | hors ligne, gratuite ; c'est la voix de la vidéo de présentation |
 | `"piper"` | ancienne voix | plus robotique, à éviter |
 
 **Une voix différente pour une vidéo** : dans son script, ajouter par exemple
 `"elevenlabs": { "voice_id": "HED8WUouCB5s7fYahzQG", "voice_name": "BIM 2", "voice_settings": { "style": 0.0 } }`.
-Voix utilisées : « BIM » (par défaut), « BIM 2 » (V05, V06, avec `style` à 0), « Tony - Punchy Ad » de la bibliothèque
-ElevenLabs (V07). La colonne « Voix off » de `PUBLICATION.md` indique la voix de chaque vidéo.
+Voix utilisées : Kokoro (V01, V02), « BIM » (V03, V04), « BIM 2 » (V05, V06, avec `style` à 0),
+**« Tony - Punchy Ad » (V07 et toutes les suivantes : c'est la voix par défaut de `config.json`)**. La colonne « Voix off » de `PUBLICATION.md` indique la voix de chaque vidéo.
 
 **Vérifier la voix** : `python3 tools/check_voice.py V05` affiche, phrase par phrase, ce que la transcription automatique entend.
 Des mots en plus = la voix a « inventé » : ajouter `"seed": 7` (ou un autre nombre) sur cette phrase dans le script et refaire la vidéo.

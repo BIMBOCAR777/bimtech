@@ -1,26 +1,82 @@
-# Consignes du projet (BonApp / BIMDIGITAL)
+# Mémoire du projet (BonApp / BIMDIGITAL)
 
-- Répondre en français.
+Ce fichier sert de mémoire pour les prochaines tâches : le relire avant toute nouvelle vidéo.
 
-## Vidéos BonApp (`video-bonapp/`)
+- **Toujours répondre en français.**
+- Projet : BonApp, application pour restaurants à Bamako (Mali). Compte TikTok « BONAPP | App pour restaurants ».
+- Série de 30 vidéos TikTok décrite dans le PDF « BonApp TikTok 30 vidéos » ; les scripts (voix off mot pour mot du PDF
+  + animations) sont dans `video-bonapp/scripts/V01.json` … `V30.json`.
+
+## Voix off : TONY pour toutes les vidéos à venir
+
+**Décision de l'utilisateur : toutes les prochaines vidéos (V08 à V30, et toute nouvelle vidéo) se font avec la voix de Tony.**
+
+| Réglage | Valeur |
+|---|---|
+| Voix | **« Tony - Punchy Ad & Social »**, bibliothèque ElevenLabs (ajoutée au compte de l'utilisateur) |
+| voice_id | `fsYODoWLWYJ5ai6CAN3M` |
+| Style | voix d'homme française, accent africain léger, souriante, faite pour la pub et les réseaux |
+| Moteur | ElevenLabs, hôte `api.us.elevenlabs.io`, modèle `eleven_multilingual_v2` |
+| voice_settings | stabilité 0.55, similarity_boost 0.8, style 0.35 |
+| Vitesse | 1.08 (montée automatique jusqu'à 1.15 si la vidéo dépasse sa durée cible) |
+
+C'est la voix par défaut de `video-bonapp/config.json` : une vidéo **sans** clé `elevenlabs` dans son script prend Tony.
+Ne pas changer de voix sans que l'utilisateur le demande.
+
+Voix des vidéos déjà faites (figées dans leur script, pour qu'elles gardent leur voix si on les refait) :
+
+| Vidéos | Voix |
+|---|---|
+| V01, V02 | Kokoro `ff_siwis` (hors ligne) — à refaire avec Tony si l'utilisateur le demande |
+| V03, V04 | « BIM », voix clonée de l'utilisateur (`XarN0a69t2qNP98zCW6S`) |
+| V05, V06 | « BIM 2 », 2ᵉ voix clonée (`HED8WUouCB5s7fYahzQG`), **style 0** (à 0.35 elle invente des mots) |
+| V07 | Tony |
+| V08 → V30 | ancienne voix Piper (robotique) : **à refaire avec Tony** |
+
+## Règles de la voix
 
 - **Toujours une voix off sur chaque vidéo.** Jamais de vidéo avec seulement de la musique.
-- La voix doit être **dynamique, naturelle, pas robotique**, et **tout doit s'enchaîner, sans blancs** :
+- Voix **dynamique, naturelle, pas robotique**, et **tout s'enchaîne, sans blancs** :
   0,06 s entre deux phrases (`gap`), silences internes raccourcis à 0,18 s max (`max_pause`), pas de longues pauses `hold`.
-- Voix à utiliser, dans cet ordre :
-  1. **la voix clonée de l'utilisateur sur ElevenLabs, « BIM »** (`tts_engine: "elevenlabs"`, voice_id `XarN0a69t2qNP98zCW6S`,
-     hôte `api.us.elevenlabs.io`, modèle `eleven_multilingual_v2`, stabilité 0.55, style 0.35, vitesse 1.08).
-     La clé API n'est **jamais** écrite dans le dépôt : variable `ELEVENLABS_API_KEY` ou secret réseau de l'environnement.
-     Pour ElevenLabs, les nombres sont écrits en lettres avant la synthèse (« 2 500 » se prononçait mal) ;
-     Deuxième voix clonée : **« BIM 2 »** (voice_id `HED8WUouCB5s7fYahzQG`), utilisée pour V05 et V06,
-     **avec `style` à 0** (à 0.35 elle invente des mots). Voix de bibliothèque choisie pour V07 :
-     **« Tony - Punchy Ad »** (voice_id `fsYODoWLWYJ5ai6CAN3M`, française, accent africain léger, faite pour la pub).
-     Une vidéo peut avoir sa propre voix : clé `"elevenlabs": {"voice_id", "voice_name", "voice_settings"}` dans son script ;
-     une phrase ratée se refait avec `"seed": <nombre>` sur le beat (nouvelle prise, même texte) ;
-  2. sinon **Kokoro, voix française `ff_siwis`, vitesse 1.12** (celle de la vidéo de présentation).
-  Ne plus utiliser Piper (trop robotique).
-- Avant de livrer : `python3 tools/check_voice.py Vxx` (transcription Whisper de chaque phrase : des **mots en plus**
-  = raté de la voix à refaire ; un mot mal entendu à cause de l'accent est normal), et regarder quelques images de chaque vidéo
-  (pas d'écran vide pendant que la voix parle).
-- Fabrication : `video-bonapp/build.sh` (un script JSON par vidéo dans `video-bonapp/scripts/`).
-- Format : 1080 × 1920, 30 i/s, sous-titres intégrés, musique et bruitages générés (pas de son sous droits).
+- Prononciation pour ElevenLabs (`PRON_ELEVEN` dans `tools/audio.py`) : nombres écrits en lettres avant la synthèse
+  (« 2 500 » se prononçait mal), « Écris : TikTok, sur WhatsApp », « C.F.A. », « Bon App ».
+- Une vidéo peut avoir sa propre voix : clé `"elevenlabs": {"voice_id", "voice_name", "voice_settings"}` dans son script.
+- Une phrase ratée (mots inventés) se refait avec `"seed": <nombre>` sur le beat : nouvelle prise, même texte.
+- Ne plus utiliser Piper. Kokoro (`ff_siwis`, vitesse 1.12) seulement en secours si ElevenLabs est inaccessible.
+
+## Clé API ElevenLabs
+
+- **Jamais écrite dans le dépôt** ni dans un fichier commité. Elle se passe par la variable `ELEVENLABS_API_KEY`
+  ou par un secret réseau de l'environnement cloud (hôte `api.us.elevenlabs.io`, en-tête `xi-api-key`).
+- Ne jamais demander à l'utilisateur de la coller dans la discussion : ouvrir le formulaire sécurisé (request_credential).
+- Les phrases générées sont gardées dans `video-bonapp/.cache/tts/` : refaire une vidéo ne coûte des crédits que pour
+  les phrases modifiées. Abonnement Starter : environ 38 000 caractères par mois ; une vidéo ≈ 250 à 400 caractères.
+
+## Fabriquer et vérifier
+
+```bash
+cd video-bonapp
+ELEVENLABS_API_KEY=... JOBS=3 ./build.sh V08 V09 V10   # voix + animation + son -> videos/, covers/, PUBLICATION.md
+python3 tools/check_voice.py V08 V09 V10               # transcription Whisper de chaque phrase
+```
+
+Avant de livrer, pour chaque vidéo :
+1. `check_voice.py` : des **mots en plus** = raté de la voix, à refaire (seed ou reformulation) ;
+   un mot mal entendu à cause de l'accent est normal.
+2. Regarder quelques images (bande de 10 images avec ffmpeg) : **pas d'écran vide pendant que la voix parle**,
+   sous-titres lisibles, rien qui déborde.
+3. Commiter sur la branche de travail, pousser, envoyer les vidéos à l'utilisateur.
+
+Format : 1080 × 1920, 30 i/s, sous-titres intégrés, musique et bruitages générés par le code (pas de son sous droits).
+
+## À compléter par l'utilisateur (ne pas publier sans)
+
+| Vidéo | Info manquante (`video-bonapp/config.json`) |
+|---|---|
+| V07 et toutes les fins « Écris TIKTOK sur WhatsApp » | numéro WhatsApp : `whatsapp_display` |
+| V10 | tarif après le mois d'essai : `price_after_trial` |
+| V25 | temps mesuré en 3G : `test_3g_seconds` + vraie capture filmée : `capture_3g` |
+
+Rappels de publication : activer « contenu généré par IA » sur TikTok (voix de synthèse ou clonée) ; les écrans BonApp
+sont des maquettes (vraies captures demandées pour V13) ; les montants sont illustratifs. Calendrier dans `PUBLICATION.md`
+(première publication : lundi 7 décembre, V01).

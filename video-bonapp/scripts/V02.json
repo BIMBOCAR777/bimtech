@@ -7,6 +7,7 @@
  "date": "mar. 8 déc.",
  "time": "15h30",
  "target": 15,
+  "tts_engine": "kokoro",
  "cover": "De la table|à la cuisine",
  "coverE": "🔔",
  "kw": "Commande au QR code · Bamako",

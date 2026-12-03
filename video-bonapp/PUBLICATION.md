@@ -18,8 +18,8 @@ Les fichiers qui finissent par `_A-COMPLETER` attendent une info dans `config.js
 |---|---|---|---|---|---|---|
 | V01 | lun. 7 déc. | 15h30 | Galères de resto | Le ticket perdu | 20 s | `V01_le-ticket-perdu.mp4` |
 | V02 | mar. 8 déc. | 15h30 | BonApp en 20 secondes | De la table à la cuisine | 13 s | `V02_de-la-table-a-la-cuisine.mp4` |
-| V03 | mer. 9 déc. | 20h00 | Côté clients | Les 5 clients qu'on a tous dans un resto à Bamako | 20 s | `V03_les-5-clients-a-bamako.mp4` |
-| V04 | jeu. 10 déc. | 15h30 | Conseils de pro | Combien te rapporte vraiment ton plat ? | 26 s | `V04_combien-te-rapporte-ton-plat.mp4` |
+| V03 | mer. 9 déc. | 20h00 | Côté clients | Les 5 clients qu'on a tous dans un resto à Bamako | 22 s | `V03_les-5-clients-a-bamako.mp4` |
+| V04 | jeu. 10 déc. | 15h30 | Conseils de pro | Combien te rapporte vraiment ton plat ? | 28 s | `V04_combien-te-rapporte-ton-plat.mp4` |
 | V05 | ven. 11 déc. | 15h30 | Vos questions & coulisses | Pourquoi on a créé BonApp | 22 s | `V05_pourquoi-on-a-cree-bonapp.mp4` |
 | V06 | lun. 14 déc. | 15h30 | Galères de resto | 12h59 / 13h00 | 16 s | `V06_12h59-13h00.mp4` |
 | V07 | mar. 15 déc. | 15h30 | BonApp en 20 secondes | Passer sur BonApp en 3 étapes | 19 s | `V07_passer-sur-bonapp-en-3-etapes_A-COMPLETER.mp4` |

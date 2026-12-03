@@ -35,7 +35,7 @@
     {
       "vo": "Divise par le prix de vente : 900 sur 2 500, ça fait 36 %. C'est ton coût matière.",
       "scene": "counter",
-      "p": { "formula": ["900 F ÷ 2 500 F"], "fAt": ["@0~0.3"], "fY": 480, "fSize": 80, "to": 36, "unit": "%", "at": "@0~0.55", "d": 0.8, "color": "yel", "y": 800,
+      "p": { "formula": ["900 F ÷ 2 500 F"], "fAt": ["@0~0.04"], "fY": 480, "fSize": 80, "to": 36, "unit": "%", "at": "@0~0.55", "d": 0.8, "color": "yel", "y": 800,
              "after": "= ton *coût matière*", "afterGap": 200, "ticks": false, "endSfx": "pop" }
     },
     {

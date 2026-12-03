@@ -142,7 +142,8 @@
       if (src.subs === false || !src.vo || !b.vo) return;
       const text = fill(src.vo).replace(/\s+/g, " ").trim();
       // la ponctuation isolée (« » ? ! : …) reste collée au mot voisin (espace insécable)
-      const words = text.replace(/([«“]) /g, "$1\u00A0").replace(/ ([»”?!:;…])/g, "\u00A0$1").split(" ");
+      const words = text.replace(/([«“]) /g, "$1\u00A0").replace(/ ([»”?!:;…%])/g, "\u00A0$1")
+        .replace(/(\d) (?=\d{3}\b)/g, "$1\u00A0").replace(/(\d) (?=(F|francs)\b)/g, "$1\u00A0").split(" ");
       const weights = words.map((w) => {
         let k = w.replace(/[^\p{L}\p{N}]/gu, "").length + 1.2;
         if (/\d/.test(w)) k += w.replace(/\D/g, "").length * 1.6; // les nombres se disent longuement

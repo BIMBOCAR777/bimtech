@@ -45,20 +45,22 @@ Il faut aussi les polices **Inter / Inter Display** et **Noto Color Emoji** inst
 
 ## La voix off
 
-**Chaque vidéo a une voix off**, dynamique, sans pause inutile entre les phrases (0,12 s, réglable avec `gap` dans `config.json`).
+**Chaque vidéo a une voix off**, dynamique, sans blancs : 0,06 s entre deux phrases (`gap` dans `config.json`)
+et les silences à l'intérieur d'une phrase raccourcis à 0,18 s maximum (`max_pause`).
 Le moteur se choisit dans `config.json`, champ `tts_engine` :
 
 | `tts_engine` | Voix | Remarque |
 |---|---|---|
-| `"elevenlabs"` | **ta voix clonée** sur ElevenLabs | le plus naturel ; mettre l'ID de la voix dans `elevenlabs.voice_id` et la clé API dans la variable `ELEVENLABS_API_KEY` |
-| `"kokoro"` (par défaut) | voix française « ff_siwis », vitesse 1.12 | hors ligne, gratuite ; c'est la voix de la vidéo de présentation |
+| `"elevenlabs"` (actuel) | **ta voix clonée « BIM »** sur ElevenLabs | la plus naturelle ; ID de la voix dans `elevenlabs.voice_id`, clé API dans la variable `ELEVENLABS_API_KEY` (jamais dans un fichier du dépôt) |
+| `"kokoro"` | voix française « ff_siwis », vitesse 1.12 | hors ligne, gratuite ; c'est la voix de la vidéo de présentation |
 | `"piper"` | ancienne voix | plus robotique, à éviter |
 
-Réglages ElevenLabs (`config.json` → `elevenlabs.voice_settings`) : `stability` plus bas = voix plus vivante (0.4 par défaut),
-`style` plus haut = plus d'énergie. Chaque phrase générée est gardée dans `.cache/tts/` : refaire une vidéo ne consomme
+Réglages ElevenLabs (`config.json` → `elevenlabs.voice_settings`) : `stability` plus bas = voix plus vivante mais
+moins nette (0.55 : bon équilibre pour ta voix), `style` plus haut = plus d'énergie. Avec ElevenLabs, les nombres sont
+écrits en lettres avant la synthèse (« 2 500 » → « deux mille cinq cents »), sinon la voix les prononce mal. Chaque phrase générée est gardée dans `.cache/tts/` : refaire une vidéo ne consomme
 des crédits ElevenLabs que pour les phrases modifiées. Les 30 vidéos font environ 8 200 caractères de voix off.
 
-Après un changement de voix : `./build.sh` (les 30) ou `./build.sh V01 V02` (seulement celles-là).
+Après un changement de voix : `ELEVENLABS_API_KEY=... ./build.sh` (les 30) ou `./build.sh V05 V06` (seulement celles-là).
 
 ## Modifier une vidéo
 

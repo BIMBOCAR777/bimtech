@@ -77,6 +77,17 @@ def template_vars(cfg):
     }
 
 
+def numbers_in_words(text):
+    """« 2 500 francs » -> « deux mille cinq cents francs », « 36 % » -> « trente-six pour cent »."""
+    try:
+        from num2words import num2words
+    except ImportError:
+        return text
+    text = re.sub(r"(\d)\s?%", r"\1 pour cent", text)
+    return re.sub(r"\d{1,3}(?:[\s\u00A0\u202F]\d{3})+|\d+",
+                  lambda m: num2words(int(re.sub(r"\D", "", m.group())), lang="fr"), text)
+
+
 def tts_text(beat, cfg):
     text = beat.get("tts") or beat.get("vo", "")
     for key, val in template_vars(cfg).items():
@@ -84,6 +95,8 @@ def tts_text(beat, cfg):
     if not beat.get("tts"):
         for pat, rep in (PRON_ELEVEN if cfg.get("tts_engine") == "elevenlabs" else PRON):
             text = re.sub(pat, rep, text)
+    if cfg.get("tts_engine") == "elevenlabs":
+        text = numbers_in_words(text)
     return text.strip()
 
 
@@ -104,6 +117,30 @@ def write_wav(path, x):
         w.writeframes((x * 32767).astype("<i2").tobytes())
 
 
+def squeeze_pauses(x, max_pause=0.18, thr=0.012):
+    """Raccourcit les silences internes trop longs (après « : », « ? », virgules...)."""
+    w = int(0.01 * SR)
+    env = np.convolve(np.abs(x), np.ones(w) / w, "same") > thr
+    out, i, n = [], 0, len(x)
+    keep = int(max_pause * SR)
+    while i < n:
+        j = i
+        if not env[i]:
+            while j < n and not env[j]:
+                j += 1
+            if j - i > keep and i > 0 and j < n:
+                h = keep // 2  # on garde le début et la fin du silence (respiration naturelle)
+                out += [x[i:i + h], x[j - (keep - h):j]]
+            else:
+                out.append(x[i:j])
+        else:
+            while j < n and env[j]:
+                j += 1
+            out.append(x[i:j])
+        i = j
+    return np.concatenate(out) if out else x
+
+
 def trim(x, thr=0.012, pad=0.02, tail=None):
     idx = np.where(np.abs(x) > thr)[0]
     if len(idx) == 0:
@@ -120,7 +157,7 @@ def trim(x, thr=0.012, pad=0.02, tail=None):
 #   "piper"      : ancienne voix de secours (plus robotique).
 # Chaque phrase générée est gardée dans .cache/tts/ : refaire une vidéo ne coûte
 # rien tant que le texte ne change pas (utile avec ElevenLabs, payé au caractère).
-ENGINE_SPEED = {"kokoro": (1.12, 1.22), "piper": (1.11, 1.16), "elevenlabs": (1.0, 1.12)}
+ENGINE_SPEED = {"kokoro": (1.12, 1.22), "piper": (1.11, 1.16), "elevenlabs": (1.08, 1.15)}
 EQ = {
     # même traitement que la vidéo de présentation
     "kokoro": "highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=3.5,"
@@ -182,19 +219,36 @@ class ElevenLabs:
 
     def __init__(self, cfg):
         e = cfg.get("elevenlabs", {})
-        self.voice_id = e.get("voice_id", "")
-        if not self.voice_id:
-            sys.exit("ElevenLabs : remplir elevenlabs.voice_id dans config.json")
+        self.host = e.get("host", "api.us.elevenlabs.io")
+        self.voice_id = e.get("voice_id", "") or self.find_cloned_voice()
         self.model = e.get("model_id", "eleven_multilingual_v2")
-        self.settings = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35,
+        self.settings = {"stability": 0.55, "similarity_boost": 0.8, "style": 0.35,
                          "use_speaker_boost": True, **e.get("voice_settings", {})}
+
+    def api(self, path, body=None, accept="application/json"):
+        import urllib.request
+        req = urllib.request.Request(f"https://{self.host}{path}", method="POST" if body else "GET",
+                                     data=json.dumps(body).encode() if body else None, headers={
+            "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"),
+            "Content-Type": "application/json", "Accept": accept})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return r.read()
+
+    def find_cloned_voice(self):
+        """Pas de voice_id dans config.json : on prend la voix clonée du compte."""
+        voices = json.loads(self.api("/v1/voices"))["voices"]
+        mine = [v for v in voices if v.get("category") == "cloned"]
+        if len(mine) != 1:
+            names = ", ".join(f"{v['name']} ({v['voice_id']})" for v in mine) or "aucune"
+            sys.exit(f"ElevenLabs : choisir la voix dans config.json -> elevenlabs.voice_id. Voix trouvées : {names}")
+        print(f"ElevenLabs : voix « {mine[0]['name']} » ({mine[0]['voice_id']})", file=sys.stderr)
+        return mine[0]["voice_id"]
 
     def key(self):
         return f"eleven|{self.voice_id}|{self.model}|{json.dumps(self.settings, sort_keys=True)}"
 
     def say(self, text, speed, prev, nxt, out):
         import time
-        import urllib.request
         body = {"text": text, "model_id": self.model,
                 "voice_settings": {**self.settings, "speed": round(speed, 3)}}
         # les phrases voisines aident la voix à garder le même ton d'une phrase à l'autre
@@ -202,14 +256,10 @@ class ElevenLabs:
             body["previous_text"] = prev
         if nxt:
             body["next_text"] = nxt
-        url = f"https://api.elevenlabs.io/v1/text-to-speech/{self.voice_id}?output_format=mp3_44100_128"
-        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
-            "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy"),
-            "Content-Type": "application/json", "Accept": "audio/mpeg"})
+        path = f"/v1/text-to-speech/{self.voice_id}?output_format=mp3_44100_128"
         for attempt in range(4):
             try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    data = r.read()
+                data = self.api(path, body, accept="audio/mpeg")
                 break
             except Exception as err:  # quota, réseau...
                 if attempt == 3:
@@ -252,7 +302,8 @@ def synth_lines(texts, cfg, speed, outdir):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", EQ[eng_name] + ",aresample=44100",
                             "-ac", "1", "-ar", str(SR), cached], check=True)
             os.unlink(raw)
-        x = trim(read_wav(cached), pad=0.03, tail=0.08)
+        x = trim(read_wav(cached), pad=0.02, tail=0.05)
+        x = squeeze_pauses(x, cfg.get("max_pause", 0.18))
         f = int(0.008 * SR)  # micro-fondus : pas de clic au début ni à la fin
         x[:f] *= np.linspace(0, 1, f)
         x[-f:] *= np.linspace(1, 0, f)
@@ -266,9 +317,9 @@ def synth_lines(texts, cfg, speed, outdir):
 def layout(script, durs, cfg=None):
     """Place chaque ligne dans le temps. Retourne la liste des « beats »."""
     beats, t = [], 0.0
-    lead = script.get("lead", 0.15)
+    lead = script.get("lead", 0.08)
     # pause courte entre deux phrases : la voix enchaîne
-    gap0 = script.get("gap", (cfg or {}).get("gap", 0.12))
+    gap0 = script.get("gap", (cfg or {}).get("gap", 0.06))
     for i, b in enumerate(script["beats"]):
         vo_off = lead if i == 0 else 0.0
         vo = durs[i]

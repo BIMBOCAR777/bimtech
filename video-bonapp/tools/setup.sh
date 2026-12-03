@@ -4,6 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 ENGINE=$(python3 -c "import json; print(json.load(open('config.json')).get('tts_engine','kokoro'))")
 python3 -c "import numpy, soundfile" 2>/dev/null || pip install -q numpy soundfile
+python3 -c "import num2words" 2>/dev/null || pip install -q --no-deps num2words
 if [ "$ENGINE" = "kokoro" ]; then
   python3 -c "import kokoro_onnx" 2>/dev/null || pip install -q kokoro-onnx
   mkdir -p .cache/kokoro

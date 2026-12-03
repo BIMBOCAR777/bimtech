@@ -24,6 +24,13 @@
 5. **Répondre en moins de 15 minutes** pendant la journée.
 6. **Chaque soir, remplir `suivi.csv`** (5 minutes). Ce qui n'est pas noté est oublié.
 
+### Voix off des vidéos (ElevenLabs)
+- **Toujours utiliser ta voix clonée « BIM »**, jamais une voix standard d'ElevenLabs (elles sonnent robotiques).
+- **Identifiant de la voix :** `XarN0a69t2qNP98zCW6S`
+- **Modèle :** `eleven_v4` (le meilleur, testé le 3 décembre 2026).
+- **Attention, bambara :** aucun modèle ElevenLabs ne gère officiellement le bambara. Écouter chaque voix off avant de livrer. Si la prononciation est mauvaise, enregistrer le texte en bambara au téléphone, puis le passer dans le **changeur de voix** d'ElevenLabs vers la voix BIM : la prononciation est gardée.
+- **Forfait Starter :** environ 38 000 caractères par mois, soit à peu près 80 voix off de 30 s.
+
 ---
 
 ## 2. Objectifs par semaine (encaissé = argent reçu sur ton téléphone)

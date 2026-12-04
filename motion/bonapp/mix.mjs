@@ -92,7 +92,7 @@ console.log(`sonie mesurée ${lufs.toFixed(1)} LUFS → correction ${gain.toFixe
 execFileSync('ffmpeg', [
   '-v', 'error', '-y', '-i', video, '-i', wav,
   '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.89:attack=3:release=60:level=false`,
-  '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000',
+  '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000',
   '-t', String(DURATION), '-movflags', '+faststart', out,
 ], { stdio: 'inherit' });
 console.log('→', out);

@@ -66,8 +66,47 @@ le bleu de la référence devient l'**orange BonApp**. Identité relevée sur le
   notification « Nouvelle commande · Table 4 · 6 500 F · payé par Wave », menu client « Chez Yao » (Plats, Grillades,
   Boissons ; Attiéké poisson 3 000 F, Poulet braisé 4 500 F, Alloco 1 000 F, Jus de bissap 500 F).
 
-En attente de l'utilisateur : la **vidéo de référence en MP4** (le lien TikTok est bloqué par le réseau du conteneur) pour le
-rythme et les animations ; idéalement aussi de vraies photos de restos à Bamako.
+Vidéo de référence en MP4 reçue et analysée (le 4 décembre). Toujours utile : de vraies photos de restos à Bamako.
+
+## Série 2 : 30 épisodes au nouveau style (commencée le 4 décembre)
+
+L'utilisateur envoie un **brief par épisode** (scènes, textes à l'écran, voix off, sons, légende, hashtags) : le suivre à la lettre.
+Voix : Tony. Couleurs du brief : orange `#CF450C`, encre `#1A1410`, crème `#FBF7F1` ; menu client vert forêt `#1F4D3A` + crème ;
+écran du restaurateur noir + or `#D4A84A`. Polices : Bricolage Grotesque (gras), Instrument Serif italique (mots-clés), Caveat (manuscrit).
+
+**Formule virale tirée de la vidéo de référence** : accroche-paradoxe en question → boucle ouverte → ancrage local (Bamako,
+maquis, samedi soir) → petite histoire avec prénoms, heures, chiffres → retournement → mécanisme simple en 3 étapes →
+contraste (« Moins de cris. Plus de service. ») → à retenir → appel à l'action + épisode suivant.
+Grammaire visuelle : la carte se remplit pièce par pièce, pilules de contexte, puces (chips), mot-clé en bloc orange serif
+italique, compteurs, tampons, transitions en flou, 3 tuiles-icônes de résumé par scène, sous-titres par groupes de 4 mots
+avec le mot-clé surligné.
+
+| Épisode | Titre | État |
+|---|---|---|
+| EP01 | Le cahier du samedi soir | fait le 4 décembre (47,9 s) — à publier, textes dans `serie2/PUBLICATION.md` |
+| EP02 | Le menu taché (annoncé à la fin d'EP01) | attend le brief |
+
+**Fabriquer** :
+
+```bash
+cd video-bonapp
+./build2.sh EP01            # -> serie2/videos/<file>, serie2/covers/, travail dans serie2/build/EP01/
+```
+
+- Script : `serie2/scripts/EPxx.json`, `"engine": "style2"` (lecteur `style2/player.html` + `style2/engine2.js`,
+  icônes dessinées dans `style2/icons.js`, plats découpés dans `style2/img/`).
+- Chaque élément apparaît **sur un mot de la voix** : `"at": "cahier"`, `"cahier+0.2"`, `"table#2"` (2ᵉ « table »),
+  `"start"`, `"end-0.5"` ou un nombre (secondes après le début de la scène). Un mot introuvable arrête le rendu (liste d'erreurs).
+- Horodatage des mots : `"words": true` dans le script.
+- **Voix par le connecteur ElevenLabs** (quand la clé API ne marche pas) : générer toute la voix off en **une seule prise**
+  avec Tony (`creative_generate_speech`, horodatage des mots), la télécharger dans
+  `.cache/tts/imports/EPxx_tony.mp3` + `EPxx_tony.words.json` ; `build2.sh` la découpe alors par phrase
+  (`audio.py import`) au lieu d'appeler l'API. EP01 a été fait ainsi (≈ 780 crédits).
+- Vérifier la voix : transcription Whisper (sherpa-onnx, `.cache/sherpa-onnx-whisper-small`) des `vo_*.wav` de `serie2/build/EPxx/`.
+
+**Clé API (4 décembre)** : le secret réseau « Clé API ElevenLabs » de l'environnement contient l'**identifiant** de la clé,
+pas la clé `sk_…` ; le proxy écrase l'en-tête `xi-api-key`, donc l'API répond « API key ID used as API key ».
+L'utilisateur doit remplacer la valeur du secret (réglages de l'environnement → secrets réseau).
 
 ## Règles de la voix
 

@@ -118,12 +118,21 @@ def write_wav(path, x):
         w.writeframes((x * 32767).astype("<i2").tobytes())
 
 
-def squeeze_pauses(x, max_pause=0.18, thr=0.012):
-    """Raccourcit les silences internes trop longs (après « : », « ? », virgules...)."""
+def squeeze_pauses(x, max_pause=0.18, thr=0.012, with_map=False):
+    """Raccourcit les silences internes trop longs (après « : », « ? », virgules...).
+    with_map=True : rend aussi les morceaux gardés [(début d'origine, fin d'origine, nouveau début)] en échantillons."""
     w = int(0.01 * SR)
     env = np.convolve(np.abs(x), np.ones(w) / w, "same") > thr
     out, i, n = [], 0, len(x)
     keep = int(max_pause * SR)
+    segs, pos = [], 0
+
+    def add(a, b):
+        nonlocal pos
+        out.append(x[a:b])
+        segs.append((a, b, pos))
+        pos += b - a
+
     while i < n:
         j = i
         if not env[i]:
@@ -131,15 +140,47 @@ def squeeze_pauses(x, max_pause=0.18, thr=0.012):
                 j += 1
             if j - i > keep and i > 0 and j < n:
                 h = keep // 2  # on garde le début et la fin du silence (respiration naturelle)
-                out += [x[i:i + h], x[j - (keep - h):j]]
+                add(i, i + h)
+                add(j - (keep - h), j)
             else:
-                out.append(x[i:j])
+                add(i, j)
         else:
             while j < n and env[j]:
                 j += 1
-            out.append(x[i:j])
+            add(i, j)
         i = j
-    return np.concatenate(out) if out else x
+    y = np.concatenate(out) if out else x
+    return (y, segs) if with_map else y
+
+
+def remap_time(t, segs):
+    """Temps (en s) de l'audio d'origine -> temps après squeeze_pauses."""
+    s = t * SR
+    best = 0.0
+    for a, b, p in segs:
+        if s < a:
+            break
+        best = p + min(s, b) - a
+    return best / SR
+
+
+def words_from_alignment(al, offset, segs):
+    """Caractères horodatés par ElevenLabs -> mots [{w, t, e}] dans le temps de la phrase finale."""
+    words, cur, t0, t1 = [], "", None, None
+    for ch, a, b in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if ch.isspace():
+            if cur:
+                words.append((cur, t0, t1))
+            cur, t0 = "", None
+            continue
+        if t0 is None:
+            t0 = a
+        cur += ch
+        t1 = b
+    if cur:
+        words.append((cur, t0, t1))
+    return [{"w": w, "t": round(max(0.0, remap_time(a - offset, segs)), 3), "e": round(max(0.0, remap_time(b - offset, segs)), 3)}
+            for w, a, b in words]
 
 
 def trim(x, thr=0.012, pad=0.02, tail=None):
@@ -248,8 +289,9 @@ class ElevenLabs:
     def key(self):
         return f"eleven|{self.voice_id}|{self.model}|{json.dumps(self.settings, sort_keys=True)}"
 
-    def say(self, text, speed, prev, nxt, out, seed=None):
+    def say(self, text, speed, prev, nxt, out, seed=None, align_out=None):
         import time
+        import base64
         body = {"text": text, "model_id": self.model,
                 "voice_settings": {**self.settings, "speed": round(speed, 3)}}
         if seed:
@@ -259,10 +301,17 @@ class ElevenLabs:
             body["previous_text"] = prev
         if nxt:
             body["next_text"] = nxt
-        path = f"/v1/text-to-speech/{self.voice_id}?output_format=mp3_44100_128"
+        # avec align_out : on demande aussi l'horodatage de chaque caractère (sous-titres mot par mot)
+        stamped = "/with-timestamps" if align_out else ""
+        path = f"/v1/text-to-speech/{self.voice_id}{stamped}?output_format=mp3_44100_128"
         for attempt in range(4):
             try:
-                data = self.api(path, body, accept="audio/mpeg")
+                data = self.api(path, body, accept="application/json" if align_out else "audio/mpeg")
+                if align_out:
+                    js = json.loads(data)
+                    data = base64.b64decode(js["audio_base64"])
+                    with open(align_out, "w", encoding="utf-8") as f:
+                        json.dump(js.get("alignment") or js.get("normalized_alignment"), f, ensure_ascii=False)
                 break
             except Exception as err:  # quota, réseau...
                 if attempt == 3:
@@ -278,19 +327,20 @@ class ElevenLabs:
 ENGINES = {"kokoro": Kokoro, "piper": Piper, "elevenlabs": ElevenLabs}
 
 
-def synth_lines(texts, cfg, speed, outdir, seeds=None):
+def synth_lines(texts, cfg, speed, outdir, seeds=None, want_words=False):
     import hashlib
     eng_name = engine_name(cfg)
     eng = None
     cache = os.path.join(ROOT, ".cache", "tts")
     os.makedirs(cache, exist_ok=True)
-    files, durs = [], []
+    files, durs, wordlists = [], [], []
     spoken = [t for t in texts if t]
     for i, text in enumerate(texts):
         out = os.path.join(outdir, f"vo_{i:02d}.wav")
         if not text:
             files.append(None)
             durs.append(0.0)
+            wordlists.append([])
             continue
         j = spoken.index(text)
         prev = spoken[j - 1] if j > 0 else ""
@@ -300,14 +350,35 @@ def synth_lines(texts, cfg, speed, outdir, seeds=None):
         seed = (seeds or [None] * len(texts))[i]
         h = hashlib.sha1(f"{eng.key()}|{speed:.3f}|{prev}|{text}|{nxt}{'|' + str(seed) if seed else ''}".encode()).hexdigest()[:16]
         cached = os.path.join(cache, f"{eng_name}_{h}.wav")
-        if not os.path.exists(cached):
+        align = cached[:-4] + ".align.json"
+        stamped = want_words and eng_name == "elevenlabs"
+        if not os.path.exists(cached) or (stamped and not os.path.exists(align)):
             raw = os.path.join(cache, f"raw_{h}_{os.getpid()}.wav")
-            eng.say(text, speed, prev, nxt, raw, seed) if seed else eng.say(text, speed, prev, nxt, raw)
+            if stamped:
+                eng.say(text, speed, prev, nxt, raw, seed, align_out=align)
+            else:
+                eng.say(text, speed, prev, nxt, raw, seed) if seed else eng.say(text, speed, prev, nxt, raw)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", EQ[eng_name] + ",aresample=44100",
                             "-ac", "1", "-ar", str(SR), cached], check=True)
             os.unlink(raw)
-        x = trim(read_wav(cached), pad=0.02, tail=0.05)
-        x = squeeze_pauses(x, cfg.get("max_pause", 0.18))
+        x0 = read_wav(cached)
+        x = trim(x0, pad=0.02, tail=0.05)
+        loud = np.where(np.abs(x0) > 0.012)[0]
+        offset = max(0, loud[0] - int(0.02 * SR)) / SR if len(loud) else 0.0  # ce que trim() a coupé au début
+        x, segs = squeeze_pauses(x, cfg.get("max_pause", 0.18), with_map=True)
+        if want_words:
+            if os.path.exists(align):
+                wl = words_from_alignment(load_json(align), offset, segs)
+            else:  # pas d'horodatage (autre moteur) : répartition au prorata des lettres
+                toks, tot = text.split(), max(1, len(text.replace(" ", "")))
+                d, acc, wl = len(x) / SR, 0, []
+                for tk in toks:
+                    a = acc / tot * d
+                    acc += len(tk)
+                    wl.append({"w": tk, "t": round(a, 3), "e": round(acc / tot * d, 3)})
+            wordlists.append(wl)
+        else:
+            wordlists.append([])
         f = int(0.008 * SR)  # micro-fondus : pas de clic au début ni à la fin
         x[:f] *= np.linspace(0, 1, f)
         x[-f:] *= np.linspace(1, 0, f)
@@ -315,7 +386,7 @@ def synth_lines(texts, cfg, speed, outdir, seeds=None):
         write_wav(out, x)
         files.append(os.path.basename(out))
         durs.append(len(x) / SR)
-    return files, durs
+    return (files, durs, wordlists) if want_words else (files, durs)
 
 
 def layout(script, durs, cfg=None):
@@ -340,6 +411,35 @@ def layout(script, durs, cfg=None):
     return beats, round(total, 3)
 
 
+def display_words(shown, spoken):
+    """Mots affichés (« BonApp », « QR ») <- mots prononcés horodatés (« Bon App », « Q.R. »)."""
+    import difflib
+    import unicodedata
+    toks = shown.split()
+
+    def norm(w):
+        w = unicodedata.normalize("NFD", w.lower())
+        return "".join(c for c in w if c.isalnum())
+    a, b = [norm(w) for w in toks], [norm(w["w"]) for w in spoken]
+    out = [None] * len(toks)
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                out[i1 + k] = (spoken[j1 + k]["t"], spoken[j1 + k]["e"])
+        elif op == "replace":
+            t0, t1 = spoken[j1]["t"], spoken[j2 - 1]["e"]
+            n = i2 - i1
+            for k in range(n):
+                out[i1 + k] = (t0 + (t1 - t0) * k / n, t0 + (t1 - t0) * (k + 1) / n)
+    last = 0.0
+    for k in range(len(out)):  # mot sans équivalent : collé au précédent
+        if out[k] is None:
+            out[k] = (last, last + 0.05)
+        last = out[k][1]
+    return [{"w": w, "t": round(t, 3), "e": round(e, 3)} for w, (t, e) in zip(toks, out)]
+
+
 def script_config(cfg, script):
     """Une vidéo peut avoir sa propre voix : clés "tts_engine" et "elevenlabs" dans son script."""
     cfg = json.loads(json.dumps(cfg))
@@ -360,18 +460,23 @@ def cmd_tts(script_path, build):
     base, fastest = ENGINE_SPEED[eng]
     sp = script.get("speed", cfg.get("speed", {}).get(eng, base))
     seeds = [b.get("seed") for b in script["beats"]]
-    files, durs = synth_lines(texts, cfg, sp, build, seeds)
+    ww = bool(script.get("words"))  # sous-titres mot par mot (style 2)
+    res = synth_lines(texts, cfg, sp, build, seeds, want_words=ww)
+    files, durs = res[0], res[1]
     beats, total = layout(script, durs, cfg)
     target = script.get("target")
     # Trop long par rapport à la durée visée ? On accélère un peu la voix (jamais trop).
     if target and total > target + 2.5 and sp < fastest:
         sp2 = min(fastest, sp * total / (target + 1.5))
-        files, durs = synth_lines(texts, cfg, sp2, build, seeds)
+        res = synth_lines(texts, cfg, sp2, build, seeds, want_words=ww)
+        files, durs = res[0], res[1]
         beats, total = layout(script, durs, cfg)
         sp = sp2
-    for b, f, txt in zip(beats, files, texts):
+    for i, (b, f, txt) in enumerate(zip(beats, files, texts)):
         b["file"] = f
         b["tts"] = txt
+        if ww:
+            b["words"] = display_words(script["beats"][i].get("vo", ""), res[2][i])
     timing = {"beats": beats, "total": total, "engine": eng, "speed": round(sp, 3)}
     with open(os.path.join(build, "timing.json"), "w", encoding="utf-8") as f:
         json.dump(timing, f, ensure_ascii=False, indent=1)
@@ -380,6 +485,66 @@ def cmd_tts(script_path, build):
     with open(os.path.join(build, "timing.json"), "w", encoding="utf-8") as f:
         json.dump(timing, f, ensure_ascii=False, indent=1)
     print(f"{script['id']}: {total:.1f} s (cible {target} s, voix {eng} {who}, vitesse {sp:.2f})")
+
+
+def cmd_import(script_path, build, audio_path, words_path):
+    """Voix off faite d'une seule prise (ex. générée par la connexion ElevenLabs du compte) :
+    on la découpe phrase par phrase grâce au temps de chaque mot, puis même traitement que synth_lines
+    (silences raccourcis, 0,06 s entre deux phrases) et timing.json avec les mots."""
+    script = load_json(script_path)
+    cfg = script_config(config(), script)
+    os.makedirs(build, exist_ok=True)
+    texts = [tts_text(b, cfg) for b in script["beats"]]
+    eng = engine_name(cfg)
+    tmp = os.path.join(build, "import_eq.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", audio_path, "-af", EQ[eng] + ",aresample=44100", "-ac", "1", "-ar", str(SR), tmp], check=True)
+    x = read_wav(tmp)
+    os.unlink(tmp)
+    toks = []  # « ? » et « : » sont des mots à part chez ElevenLabs : on les recolle au mot d'avant
+    for w in load_json(words_path):
+        if not any(c.isalnum() for c in w["text"]) and toks:
+            toks[-1]["text"] += w["text"]
+            toks[-1]["end"] = w["end"]
+        else:
+            toks.append(dict(w))
+    k, files, durs, wls = 0, [], [], []
+    for i, text in enumerate(texts):
+        n = len([t for t in text.split() if any(c.isalnum() for c in t)])
+        ws = toks[k:k + n]
+        k += n
+        first = re.sub(r"\W", "", text.split()[0].lower())
+        if not ws or not re.sub(r"\W", "", ws[0]["text"].lower()).startswith(first[:3]):
+            sys.exit(f"import : la phrase {i} ne correspond pas aux mots horodatés ({text[:40]}...)")
+        a0 = max(0.0, ws[0]["start"] - 0.03)
+        nxt = toks[k]["start"] if k < len(toks) else len(x) / SR
+        b0 = min(ws[-1]["end"] + 0.08, (ws[-1]["end"] + nxt) / 2)
+        seg = x[int(a0 * SR):int(b0 * SR)].copy()
+        loud = np.where(np.abs(seg) > 0.012)[0]
+        offset = max(0, loud[0] - int(0.02 * SR)) / SR if len(loud) else 0.0
+        seg = trim(seg, pad=0.02, tail=0.05)
+        seg, segs = squeeze_pauses(seg, cfg.get("max_pause", 0.18), with_map=True)
+        f = int(0.008 * SR)
+        seg[:f] *= np.linspace(0, 1, f)
+        seg[-f:] *= np.linspace(1, 0, f)
+        seg = seg / (np.max(np.abs(seg)) + 1e-9) * 0.89
+        out = os.path.join(build, f"vo_{i:02d}.wav")
+        write_wav(out, seg)
+        files.append(os.path.basename(out))
+        durs.append(len(seg) / SR)
+        rel = {"characters": [], "character_start_times_seconds": [], "character_end_times_seconds": []}
+        wl = [{"w": w["text"], "t": round(max(0.0, remap_time(w["start"] - a0 - offset, segs)), 3),
+               "e": round(max(0.0, remap_time(w["end"] - a0 - offset, segs)), 3)} for w in ws]
+        wls.append(wl)
+    beats, total = layout(script, durs, cfg)
+    for i, (b, fl, txt) in enumerate(zip(beats, files, texts)):
+        b["file"] = fl
+        b["tts"] = txt
+        b["words"] = display_words(script["beats"][i].get("vo", ""), wls[i])
+    who = cfg["elevenlabs"].get("voice_name", "")
+    timing = {"beats": beats, "total": total, "engine": eng, "speed": 1.0, "voice": who, "source": os.path.basename(audio_path)}
+    with open(os.path.join(build, "timing.json"), "w", encoding="utf-8") as fh:
+        json.dump(timing, fh, ensure_ascii=False, indent=1)
+    print(f"{script['id']}: {total:.1f} s (prise unique {os.path.basename(audio_path)}, voix {who})")
 
 
 def cmd_ipa(script_path):
@@ -781,14 +946,69 @@ def sfx_drop():
     return norm(out, 0.95)
 
 
+def _slow_env(n, rate, rng, smooth=0.06):
+    """Enveloppe aléatoire lissée (syllabes, scintillement)."""
+    k = max(1, int(SR / rate))
+    pts = rng.random(n // k + 2)
+    e = np.repeat(pts, k)[:n]
+    w = int(smooth * SR)
+    return np.convolve(e, np.ones(w) / w, "same")
+
+
+def sfx_crowd(d=6.0):
+    """Brouhaha de salle : plusieurs voix « floues » + fond."""
+    rng = np.random.default_rng(7)
+    n = int(d * SR)
+    out = filt(noise(d), lo=250, hi=1800) * 0.25
+    for v in range(9):
+        f0 = rng.uniform(350, 1100)
+        voice = filt(noise(d), lo=f0 * 0.7, hi=f0 * 1.6)
+        env = np.clip(_slow_env(n, rng.uniform(3.5, 6.5), rng) * 1.6 - 0.45, 0, 1)
+        out += voice * env * rng.uniform(0.5, 1.0)
+    f = int(0.5 * SR)
+    out[:f] *= np.linspace(0, 1, f)
+    out[-f:] *= np.linspace(1, 0, f)
+    return norm(out, 0.5)
+
+
+def sfx_sizzle(d=6.0):
+    """Grésillement du grill : souffle aigu + petits crépitements."""
+    rng = np.random.default_rng(11)
+    n = int(d * SR)
+    out = filt(noise(d), lo=2500, hi=9000) * (0.35 + 0.25 * _slow_env(n, 9, rng))
+    for _ in range(int(d * 22)):
+        at = int(rng.uniform(0, d - 0.01) * SR)
+        ln = int(rng.uniform(0.002, 0.008) * SR)
+        out[at:at + ln] += rng.uniform(-1, 1, ln) * rng.uniform(0.4, 1.0)
+    f = int(0.4 * SR)
+    out[:f] *= np.linspace(0, 1, f)
+    out[-f:] *= np.linspace(1, 0, f)
+    return norm(filt(out, lo=1200), 0.5)
+
+
+def sfx_scribble(d=0.75):
+    """Stylo qui rature : frottements rapides."""
+    rng = np.random.default_rng(3)
+    n = int(d * SR)
+    t = np.arange(n) / SR
+    strokes = np.abs(np.sin(2 * np.pi * 7.5 * t)) ** 0.6
+    out = filt(noise(d), lo=1800, hi=6500) * strokes * (0.6 + 0.4 * _slow_env(n, 20, rng))
+    f = int(0.03 * SR)
+    out[:f] *= np.linspace(0, 1, f)
+    out[-f * 3:] *= np.linspace(1, 0, f * 3)
+    return norm(out, 0.6)
+
+
 SFX = {
     "ding": sfx_ding, "whoosh": sfx_whoosh, "swoosh": sfx_swoosh, "pop": sfx_pop, "click": sfx_click,
     "tick": sfx_tick, "buzz": sfx_buzz, "impact": sfx_impact, "stamp": sfx_stamp, "riser": sfx_riser,
     "cash": sfx_cash, "notif": sfx_notif, "success": sfx_success, "fail": sfx_fail, "rewind": sfx_rewind,
     "powerdown": sfx_powerdown, "ring": sfx_ring, "type": sfx_type, "glass": sfx_glass, "drop": sfx_drop,
+    "crowd": sfx_crowd, "sizzle": sfx_sizzle, "scribble": sfx_scribble,
 }
 SFX_GAIN = {"whoosh": 0.35, "swoosh": 0.3, "tick": 0.5, "click": 0.55, "type": 0.5, "pop": 0.5,
-            "ding": 0.8, "impact": 0.8, "drop": 0.95, "riser": 0.45, "ring": 0.5}
+            "ding": 0.8, "impact": 0.8, "drop": 0.95, "riser": 0.45, "ring": 0.5,
+            "crowd": 0.32, "sizzle": 0.16, "scribble": 0.45}
 
 
 # ---------------------------------------------------------------- mixage
@@ -831,6 +1051,9 @@ def cmd_mix(script_path, build):
         if name not in cache:
             cache[name] = SFX[name]()
         place(fx, cache[name], e["t"], e.get("vol", 1.0) * SFX_GAIN.get(name, 0.7))
+    ev = load_json(events_path) if os.path.exists(events_path) else {}
+    if ev.get("music"):
+        script = {**script, "music": ev["music"]}
     music = build_music(script, timing)
     music = music / (np.sqrt(np.mean(music ** 2)) + 1e-9) * 0.09  # niveau de base
     duck = smooth_env(vo)
@@ -876,6 +1099,8 @@ if __name__ == "__main__":
         cmd_mix(sys.argv[2], sys.argv[3])
     elif cmd == "final":
         cmd_final(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif cmd == "import":
+        cmd_import(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
     elif cmd == "ipa":
         cmd_ipa(sys.argv[2])
     elif cmd == "demo":  # écoute rapide : tous les bruitages + 8 s de chaque ambiance

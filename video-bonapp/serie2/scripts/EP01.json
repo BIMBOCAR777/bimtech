@@ -1,0 +1,154 @@
+{
+  "id": "EP01",
+  "engine": "style2",
+  "episode": "01/30",
+  "title": "Le cahier du samedi soir",
+  "slug": "le-cahier-du-samedi-soir",
+  "file": "bonapp_ep01_le-cahier-du-samedi-soir.mp4",
+  "bloc": "Le problème et la promesse",
+  "objectif": "Faire reconnaître la galère des commandes perdues au rush, puis montrer la commande qui arrive directement en cuisine.",
+  "hook": "Ton cahier t'a encore fait perdre un client ?",
+  "caption": "Le cahier de commandes, c'est fini 📒❌ Épisode 1/30 de la série BonApp. Lien dans la bio.",
+  "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #maquis",
+  "words": true,
+  "target": 54,
+  "tail": 1.1,
+  "beats": [
+    { "vo": "Samedi soir, ton maquis est plein." },
+    { "vo": "Et ta serveuse note tout dans un cahier." },
+    { "vo": "Table cinq, poulet braisé… avec ou sans piment ?" },
+    { "vo": "Plus personne ne sait." },
+    { "vo": "Et la commande de la table huit, elle, a tout simplement disparu." },
+    { "vo": "Résultat : un client attend quarante minutes, il se lève, et il ne revient jamais." },
+    { "vo": "Avec BonApp, c'est ton client qui commande." },
+    { "vo": "Il scanne le QR code de sa table, il choisit ses plats sur son téléphone, et il valide." },
+    { "vo": "La commande arrive directement sur l'écran de la cuisine, avec le numéro de table et les détails." },
+    { "vo": "Rien ne se perd, rien ne s'efface." },
+    { "vo": "Même au plus fort du rush." },
+    { "vo": "Ton équipe arrête de crier, et toi, tu arrêtes de courir." },
+    { "vo": "BonApp, c'est gratuit pour commencer." },
+    { "vo": "Prochain épisode : le menu taché qu'il faut toujours réimprimer." },
+    { "vo": "Abonne-toi pour la suite." }
+  ],
+  "music": [
+    { "scene": 0, "at": 0, "mood": "groove" },
+    { "scene": 1, "at": 0, "mood": "tension" },
+    { "scene": 2, "at": "revient-0.3", "mood": "none" },
+    { "scene": 5, "at": 0, "mood": "light" }
+  ],
+  "scenes": [
+    {
+      "name": "1 · Samedi soir au maquis (réel -> dessin)",
+      "beat": 0,
+      "kw": ["plein", "cahier"],
+      "els": [
+        { "type": "title", "text": "Ton cahier t'a encore fait", "kw": "perdre un client ?", "y": 34, "size": 52, "kwSize": 96, "at": -1, "wiggle": 0.35 },
+        { "type": "photo", "draw": "maquis", "x": 40, "y": 290, "w": 560, "h": 420, "at": 0.05, "fullAt": "plein", "waitressAt": "serveuse" },
+        { "type": "chip", "icon": "moon", "text": "samedi soir, 21 h", "x": 630, "y": 300, "w": 370, "size": 31, "at": "Samedi" },
+        { "type": "chip", "icon": "people", "text": "maquis plein", "tone": "orange", "x": 630, "y": 412, "w": 370, "size": 31, "at": "plein" },
+        { "type": "chip", "icon": "notebook", "sub": "ta serveuse note", "text": "tout au cahier", "x": 630, "y": 524, "w": 370, "size": 31, "at": "note" },
+        { "type": "photo", "draw": "notebook", "x": 40, "y": 740, "w": 956, "h": 190, "at": "note", "size": 52,
+          "lines": [ { "text": "T4 : 2 attiéké poisson, 1 bissap", "y": 14, "at": "note" },
+                     { "text": "T7 : poulet braisé, alloco…", "y": 90, "at": "cahier" } ],
+          "stains": [ { "x": 760, "y": 40, "w": 160, "h": 150 } ] }
+      ],
+      "tiles": [ { "icon": "moon", "label": "samedi soir", "at": "Samedi" }, { "icon": "people", "label": "maquis plein", "at": "plein" }, { "icon": "notebook", "label": "le cahier", "at": "cahier" } ],
+      "sfx": [ { "name": "crowd", "at": 0, "vol": 1 }, { "name": "sizzle", "at": 0, "vol": 1 } ]
+    },
+    {
+      "name": "2 · Gros plan sur le cahier",
+      "beat": 2,
+      "pill": "en plein rush",
+      "kw": ["piment", "disparu"],
+      "els": [
+        { "type": "photo", "draw": "notebook", "x": 40, "y": 110, "w": 956, "h": 470, "at": 0,
+          "lines": [ { "text": "T2 : 3 bissap, 1 alloco", "y": 22, "at": "pre", "strike": "pre" },
+                     { "text": "T8 : 2 attiéké poisson, 1 bissap", "y": 112, "at": "pre", "goneAt": "disparu" },
+                     { "text": "T5 : poulet braisé… piment ??", "y": 202, "at": "Table", "circle": "piment ??", "circleAt": "piment" },
+                     { "text": "Livraison Kader… payé ??", "y": 292, "at": "Plus" } ],
+          "stains": [ { "x": 650, "y": 250, "w": 250, "h": 230 }, { "k": "stain2", "x": 720, "y": 330, "w": 90, "h": 70 }, { "k": "stain2", "x": 130, "y": 390, "w": 30, "h": 26 } ] },
+        { "type": "chip", "icon": "chili", "text": "avec piment ?", "tone": "red", "x": 40, "y": 612, "w": 460, "at": "avec" },
+        { "type": "chip", "icon": "chili", "text": "sans piment ?", "x": 526, "y": 612, "w": 470, "at": "sans" },
+        { "type": "chip", "icon": "chef", "sub": "Moussa, en cuisine", "text": "« Plus personne ne sait ! »", "x": 40, "y": 726, "w": 956, "at": "personne" },
+        { "type": "chip", "icon": "ghost", "sub": "la commande de la table 8", "text": "a tout simplement disparu", "tone": "red", "x": 40, "y": 840, "w": 956, "at": "huit" },
+        { "type": "stamp", "text": "PERDUE", "x": 600, "y": 150, "rot": -9, "at": "disparu" }
+      ],
+      "tiles": [ { "icon": "chili", "label": "piment ?", "at": "piment" }, { "icon": "question", "label": "personne ne sait", "at": "personne" }, { "icon": "ghost", "label": "disparue", "at": "disparu" } ],
+      "sfx": [ { "name": "crowd", "at": 0, "vol": 0.6 } ]
+    },
+    {
+      "name": "3 · Le client s'en va",
+      "beat": 5,
+      "pill": "résultat",
+      "kw": ["quarante", "jamais"],
+      "els": [
+        { "type": "photo", "draw": "waiting", "x": 40, "y": 110, "w": 470, "h": 430, "at": 0.05, "clockFrom": "attend", "clockTo": "minutes", "leaveAt": "lève" },
+        { "type": "stat", "label": "le client attend", "from": 0, "to": 40, "unit": "min", "x": 550, "y": 130, "w": 450, "at": "attend-0.25", "countFrom": "attend", "countTo": "minutes" },
+        { "type": "chip", "icon": "chair", "sub": "il se lève", "text": "et il s'en va", "x": 550, "y": 420, "w": 446, "at": "lève" },
+        { "type": "chip", "icon": "notebook", "sub": "1 commande", "text": "oubliée", "x": 40, "y": 640, "w": 410, "size": 40, "at": "revient" },
+        { "type": "eq", "x": 478, "y": 628, "at": "revient+0.25" },
+        { "type": "chip", "icon": "userLost", "sub": "1 client", "text": "perdu", "tone": "red", "x": 556, "y": 640, "w": 440, "size": 40, "at": "jamais" }
+      ],
+      "tiles": [ { "icon": "clock", "label": "40 min", "at": "quarante" }, { "icon": "chair", "label": "chaise vide", "at": "lève" }, { "icon": "userLost", "label": "client perdu", "at": "jamais" } ],
+      "sfx": [ { "name": "whoosh", "at": "lève", "vol": 0.6 } ]
+    },
+    {
+      "name": "4 · Le client commande lui-même (appli)",
+      "beat": 6,
+      "kw": ["client", "valide"],
+      "pill": { "text": "avec BonApp", "at": 0.6 },
+      "els": [
+        { "type": "phone", "x": 50, "y": 110, "w": 380, "h": 800, "at": 0.7, "resto": "Maquis Awa", "scanAt": "scanne", "menuAt": "choisit", "tapAt": "plats+0.1", "validAt": "valide" },
+        { "type": "side", "s1": "c'est ton client", "s2": "qui commande", "kw": "lui-même", "x": 470, "y": 150, "w": 530, "at": "client", "kwAt": "commande" },
+        { "type": "chip", "icon": "qr", "sub": "1", "text": "il scanne le QR code", "x": 470, "y": 490, "w": 526, "at": "scanne" },
+        { "type": "chip", "icon": "phone", "sub": "2", "text": "il choisit ses plats", "x": 470, "y": 604, "w": 526, "at": "choisit" },
+        { "type": "chip", "icon": "check", "sub": "3", "text": "il valide", "tone": "green", "x": 470, "y": 718, "w": 526, "at": "valide", "badge": "valide+0.35" },
+        { "type": "flash", "at": 0.02, "hold": 0.75 }
+      ],
+      "tiles": [ { "icon": "qr", "label": "QR code", "at": "scanne" }, { "icon": "phone", "label": "son téléphone", "at": "téléphone" }, { "icon": "check", "label": "il valide", "at": "valide" } ]
+    },
+    {
+      "name": "5 · Direct en cuisine (appli)",
+      "beat": 8,
+      "pill": "direct en cuisine",
+      "kw": ["directement", "rush"],
+      "els": [
+        { "type": "tablet", "x": 40, "y": 110, "w": 956, "h": 560, "at": 0.02,
+          "orders": [ { "id": "CMD-0040", "where": "Table 3", "items": "Attiéké poisson ×2", "at": "pre" },
+                      { "id": "CMD-0041", "where": "À emporter", "items": "Alloco ×1", "at": "pre" },
+                      { "id": "CMD-0042", "where": "Table 5", "items": "Poulet braisé ×1", "note": "note : sans piment", "at": "arrive", "gold": true, "sound": "notif", "hl": [["numéro", ".wh"], ["détails", ".nt"]] },
+                      { "id": "CMD-0043", "where": "Table 2", "items": "Attiéké poisson ×2", "at": "rush-0.4" },
+                      { "id": "CMD-0044", "where": "À emporter", "items": "Alloco ×3", "at": "rush-0.05" },
+                      { "id": "CMD-0045", "where": "Table 8", "items": "Jus de bissap ×2", "at": "rush+0.3" } ] },
+        { "type": "chip", "icon": "shield", "sub": "rien ne", "text": "se perd", "tone": "green", "x": 40, "y": 704, "w": 470, "size": 40, "at": "perd", "badge": "perd+0.25" },
+        { "type": "chip", "icon": "eraser", "sub": "rien ne", "text": "s'efface", "tone": "green", "x": 526, "y": 704, "w": 470, "size": 40, "at": "efface", "badge": "efface+0.25" },
+        { "type": "chip", "icon": "bolt", "text": "même au plus fort du rush", "tone": "orange", "x": 40, "y": 830, "w": 956, "at": "Même" }
+      ],
+      "tiles": [ { "icon": "bell", "label": "cuisine", "at": "cuisine" }, { "icon": "table", "label": "n° de table", "at": "numéro" }, { "icon": "shield", "label": "rien ne se perd", "at": "perd" } ]
+    },
+    {
+      "name": "6 · Moins de cris, plus de service",
+      "beat": 11,
+      "pill": "au service",
+      "kw": ["crier", "courir"],
+      "els": [
+        { "type": "photo", "draw": "service", "x": 40, "y": 110, "w": 956, "h": 400, "at": 0.02 },
+        { "type": "chip", "icon": "megaphoneOff", "sub": "ton équipe", "text": "arrête de crier", "x": 40, "y": 540, "w": 470, "at": "équipe" },
+        { "type": "chip", "icon": "runnerOff", "sub": "et toi", "text": "tu arrêtes de courir", "tone": "orange", "x": 526, "y": 540, "w": 470, "at": "toi" },
+        { "type": "text", "text": "Moins de cris.", "center": true, "y": 690, "size": 60, "at": "crier" },
+        { "type": "kw", "text": "Plus de service.", "center": true, "y": 776, "size": 104, "at": "courir" }
+      ],
+      "tiles": [ { "icon": "megaphoneOff", "label": "moins de cris", "at": "crier" }, { "icon": "runnerOff", "label": "plus de course", "at": "courir" }, { "icon": "calm", "label": "service calme", "at": "courir+0.3" } ],
+      "sfx": [ { "name": "sizzle", "at": 0, "vol": 0.7 } ]
+    },
+    {
+      "name": "7 · Fin (motion)",
+      "beat": 12,
+      "kw": ["gratuit", "taché"],
+      "els": [
+        { "type": "endcard", "at": 0, "next": "Le menu taché", "freeAt": "gratuit", "nextAt": "Prochain", "bioAt": "Abonne" }
+      ],
+      "tiles": [ { "icon": "gift", "label": "gratuit", "at": "gratuit" }, { "icon": "menuStain", "label": "épisode 2", "at": "Prochain" }, { "icon": "plus", "label": "abonne-toi", "at": "Abonne" } ]
+    }
+  ]
+}

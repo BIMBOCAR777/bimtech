@@ -1,0 +1,16 @@
+{
+  "name": "bonapp-motion",
+  "private": true,
+  "type": "module",
+  "description": "Vidéo motion design BonApp : iPhone 3D + écrans réels, rendu image par image",
+  "scripts": {
+    "frames": "node extract.mjs",
+    "render": "node render.mjs",
+    "preview": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "@fontsource/dm-sans": "^5.2.0",
+    "@fontsource/caveat": "^5.2.0"
+  }
+}

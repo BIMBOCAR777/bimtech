@@ -33,6 +33,30 @@ Voix des vidéos déjà faites (figées dans leur script, pour qu'elles gardent 
 | V07 | Tony |
 | V08 → V30 | Tony (refaites le 3 décembre) |
 
+## Style visuel des prochaines vidéos (décidé le 4 décembre)
+
+**Décision de l'utilisateur : les prochaines vidéos s'inspirent du style de `video-bonapp/references/style_01_carte-mots-cles.png`**
+(capture d'une vidéo du compte « Saran » sur Teliman). On reprend le **style**, pas la marque : logo BonApp, vrais écrans BonApp.
+La voix reste Tony.
+
+- Fond gris très clair, un peu bleuté ; en bas, un sol en perspective avec une grille fine (effet studio 3D).
+- Logo de la marque en haut, au centre.
+- Une grande **carte crème** qui flotte : coins arrondis, texture de petits points, ombre douce.
+- Une **pilule bleu électrique**, texte blanc gras, qui donne le contexte (ex. « aujourd'hui, dans la rue »).
+- Une **vraie photo**, coins arrondis et ombre (pas d'illustration).
+- Phrases courtes en sans-serif (gris foncé, puis mot gras). Le **mot-clé** en **serif italique blanc dans un grand bloc bleu** ;
+  un 2ᵉ mot surligné en serif italique sur fond gris-bleu.
+- Logo d'entreprise dans une tuile blanche arrondie avec ombre.
+- **Sous-titre un mot à la fois**, gros, noir, centré sous la carte.
+- En bas, **3 tuiles-icônes blanches façon appli** (épingle rouge, moto, flèche rouge), un mot-clé sous chacune : le résumé
+  de ce qui vient d'être dit.
+- Couleurs relevées : bleu électrique ≈ `#1F24F0`, rouge ≈ `#E8264B`, orange ≈ `#F5A21E`, crème ≈ `#F7F3EC`, fond ≈ `#E8E9EF`.
+- Polices : Inter (installée) + une serif italique élégante (Instrument Serif ou Playfair Display italique, **à installer** :
+  le conteneur n'a que DejaVu/Liberation/FreeSerif).
+
+En attente de l'utilisateur : la **vidéo de référence** (rythme, animations) et des **captures de BonApp** (logo, menu client,
+panier, écran cuisine, tableau de bord) pour remplacer les maquettes ; idéalement aussi de vraies photos de restos à Bamako.
+
 ## Règles de la voix
 
 - **Toujours une voix off sur chaque vidéo.** Jamais de vidéo avec seulement de la musique.

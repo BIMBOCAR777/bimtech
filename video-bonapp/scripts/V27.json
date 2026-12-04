@@ -1,0 +1,57 @@
+{
+ "id": "V27",
+ "slug": "ta-journee-en-un-ecran",
+ "title": "Ta journée en un écran",
+ "pillar": 2,
+ "ep": 6,
+ "date": "mar. 12 janv.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Ta journée en|*un écran*",
+ "coverE": "📊",
+ "kw": "Tableau de bord de restaurant",
+ "signal": "Compréhension produit, visites du profil",
+ "action": "Commente « DÉMO » pour voir le vrai tableau de bord.",
+ "caption": "Le tableau de bord de ton restaurant, dans ta poche 📊 #restaurateur #bamako #entrepreneurmali #gestion",
+ "note": "Chiffres illustratifs. Ne montrer que les indicateurs qui existent vraiment dans BonApp.",
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "Voilà ce que tu vois chaque soir avec BonApp.",
+   "scene": "dashboard",
+   "p": {
+    "zoomOut": true,
+    "focus": [
+     null,
+     "sales",
+     "top",
+     "tables"
+    ],
+    "y": 790
+   }
+  },
+  {
+   "vo": "Tes ventes du jour.",
+   "hold": 0.5
+  },
+  {
+   "vo": "Tes plats les plus vendus.",
+   "hold": 0.5
+  },
+  {
+   "vo": "Tes tables et tes commandes en cours.",
+   "hold": 0.5
+  },
+  {
+   "vo": "Tout ton resto, dans ta poche. Essai gratuit d'un mois.",
+   "scene": "cta",
+   "p": {
+    "kind": "comment",
+    "line": "Tout ton resto, *dans ta poche*",
+    "lineSize": 58,
+    "sub": "Commente « DÉMO » 👇",
+    "trial": true
+   }
+  }
+ ]
+}

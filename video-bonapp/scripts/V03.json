@@ -1,0 +1,222 @@
+{
+ "id": "V03",
+ "slug": "les-5-clients-a-bamako",
+ "title": "Les 5 clients qu'on a tous dans un resto à Bamako",
+ "pillar": 4,
+ "ep": 1,
+ "date": "mer. 9 déc.",
+ "time": "20h00",
+ "target": 25,
+  "elevenlabs": { "voice_id": "XarN0a69t2qNP98zCW6S", "voice_name": "BIM" },
+ "cover": "Les 5 clients|de Bamako",
+ "coverE": "😂",
+ "kw": "Resto à Bamako",
+ "signal": "Partages, tags, commentaires",
+ "action": "Tague l'ami qui est le n° 3.",
+ "caption": "Les 5 clients qu'on a TOUS dans un resto à Bamako 😂 Tu es lequel ? #bamako #malitiktok #humour #restaurantbamako",
+ "note": "Aucune vente dans cette vidéo : c'est une vidéo de portée. BonApp n'apparaît qu'en signature. Version bambara à prévoir en priorité.",
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "Les cinq clients qu'on a tous dans un resto à Bamako.",
+   "scene": "title",
+   "p": {
+    "lines": "Les *5 clients*|qu'on a tous",
+    "size": 116,
+    "y": 800,
+    "e": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ],
+    "eSize": 140,
+    "eY": 560,
+    "sub": "📍 dans un resto à Bamako",
+    "subY": 1060,
+    "anim": "words"
+   }
+  },
+  {
+   "vo": "Le pressé : « Grand frère, ça arrive ? »",
+   "scene": "character",
+   "p": {
+    "n": 1,
+    "name": "Le pressé",
+    "e": "😤",
+    "loop": "shake",
+    "prop": "⏱️",
+    "propLoop": "shake",
+    "bubble": "« Grand frère, ça arrive ? »",
+    "bubbleAt": "@0~0.35",
+    "row": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ]
+   }
+  },
+  {
+   "vo": "L'indécis, qui change trois fois de plat.",
+   "scene": "character",
+   "p": {
+    "n": 2,
+    "name": "L'indécis",
+    "e": "🤔",
+    "loop": "swing",
+    "prop": "🍗",
+    "propLoop": "cycle",
+    "propCycle": [
+     "🍗",
+     "🐟",
+     "🍚",
+     "🥘"
+    ],
+    "bubble": "« Euh… non, plutôt… »",
+    "bubbleAt": "@0~0.5",
+    "row": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ]
+   }
+  },
+  {
+   "vo": "Le « comme d'habitude »... sans jamais dire ce que c'est.",
+   "tts": "Le comme d'habitude, sans jamais dire ce que c'est.",
+   "scene": "character",
+   "p": {
+    "n": 3,
+    "name": "Le « comme d'hab »",
+    "nameSize": 80,
+    "e": "😎",
+    "prop": "🤷🏾‍♂️",
+    "propX": 850,
+    "propY": 640,
+    "bubble": "« Comme d'hab ! »",
+    "bubbleAt": 0.4,
+    "row": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ],
+    "extra": [
+     {
+      "t": "title",
+      "c": "?",
+      "size": 160,
+      "x": 250,
+      "y": 640,
+      "color": "var(--yellow)",
+      "in": "pop",
+      "at": "@0~0.6",
+      "loop": "swing",
+      "amp": 10
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Le groupe qui partage l'addition en neuf.",
+   "scene": "character",
+   "p": {
+    "n": 4,
+    "name": "Le groupe",
+    "e": "🧑🏾‍🤝‍🧑🏾",
+    "loop": "bob",
+    "prop": "🧾",
+    "propX": 830,
+    "bubble": "« Addition ÷ 9 »",
+    "bubbleAt": "@0~0.6",
+    "row": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ]
+   }
+  },
+  {
+   "vo": "Et celui qui crie « Patron ! » toutes les deux minutes.",
+   "scene": "character",
+   "p": {
+    "n": 5,
+    "name": "Le « Patron ! »",
+    "e": "🗣️",
+    "loop": "shake",
+    "row": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ],
+    "bubbles": [
+     {
+      "c": "PATRON !",
+      "x": 250,
+      "y": 980,
+      "at": "@0~0.25"
+     },
+     {
+      "c": "PATRON !",
+      "x": 800,
+      "y": 900,
+      "at": "@0~0.5"
+     },
+     {
+      "c": "PATRON !!",
+      "x": 560,
+      "y": 1040,
+      "at": "@0~0.75"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Toi, t'es lequel ? Tague ton pote.",
+   "scene": "title",
+   "p": {
+    "lines": "Toi, t'es|*lequel ?*",
+    "size": 140,
+    "y": 760,
+    "e": [
+     "😤",
+     "🤔",
+     "😎",
+     "🧑🏾‍🤝‍🧑🏾",
+     "🗣️"
+    ],
+    "eSize": 120,
+    "eY": 520,
+    "extra": [
+     {
+      "t": "chip",
+      "c": "@ Tague ton pote 👇",
+      "cls": "acc",
+      "size": 52,
+      "y": 1000,
+      "in": "pop",
+      "at": "@0~0.55",
+      "sfx": "pop"
+     },
+     {
+      "t": "logo",
+      "size": 0.42,
+      "y": 1170,
+      "in": "fade",
+      "at": 0.6
+     }
+    ]
+   }
+  }
+ ]
+}

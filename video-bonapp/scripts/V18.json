@@ -1,0 +1,268 @@
+{
+ "id": "V18",
+ "slug": "clients-sans-smartphone",
+ "title": "« Et mes clients sans smartphone ? »",
+ "pillar": 5,
+ "ep": 4,
+ "date": "mer. 30 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Clients sans|*smartphone ?*",
+ "coverE": "📟",
+ "kw": "Clients sans smartphone",
+ "signal": "Lever une objection",
+ "action": "Une autre question ? En commentaire.",
+ "caption": "Pas de smartphone ? Pas de problème pour commander 👌 #restaurantbamako #bamako #restaurateur #mali",
+ "note": "À vérifier : la prise de commande par le serveur dans BonApp fonctionne en production.",
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   1,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "« Et mes clients qui n'ont pas de smartphone ? »",
+   "scene": "comment",
+   "p": {
+    "text": "Et mes clients qui n'ont pas de smartphone ? 🤔",
+    "user": "@maquis_kalaban",
+    "e": "👨🏾‍🦳",
+    "y": 640,
+    "extra": [
+     {
+      "t": "icon",
+      "c": "keypad",
+      "size": 280,
+      "x": 540,
+      "y": 1050,
+      "r": 8,
+      "in": "pop",
+      "at": 0.5,
+      "loop": "swing",
+      "amp": 6,
+      "hz": 2
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Pas de problème : ton serveur prend la commande dans BonApp, sur son téléphone.",
+   "scene": "phone",
+   "p": {
+    "x": 700,
+    "y": 810,
+    "s": 0.84,
+    "table": "Table 5",
+    "views": [
+     [
+      "menu",
+      0.1,
+      {
+       "adds": [
+        [
+         0,
+         "@0~0.45"
+        ],
+        [
+         3,
+         "@0~0.58"
+        ]
+       ]
+      }
+     ],
+     [
+      "cart",
+      "@0~0.75",
+      {
+       "items": [
+        [
+         0,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "total": "4 500 F",
+       "btn": "Envoyer en cuisine"
+      }
+     ]
+    ],
+    "taps": [
+     [
+      353,
+      229,
+      "@0~0.45"
+     ],
+     [
+      353,
+      625,
+      "@0~0.58"
+     ]
+    ],
+    "extra": [
+     {
+      "t": "emoji",
+      "c": "🧑🏾‍💼",
+      "size": 250,
+      "x": 240,
+      "y": 820,
+      "in": "pop",
+      "at": 0.15,
+      "loop": "bob",
+      "amp": 10,
+      "hz": 3
+     },
+     {
+      "t": "chip",
+      "c": "Le serveur",
+      "cls": "acc",
+      "size": 44,
+      "x": 240,
+      "y": 1040,
+      "in": "pop",
+      "at": 0.3
+     },
+     {
+      "t": "chip",
+      "c": "Pas de problème ✓",
+      "cls": "grn",
+      "size": 46,
+      "y": 420,
+      "in": "pop",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Elle arrive en cuisine exactement comme les autres.",
+   "scene": "kitchen",
+   "p": {
+    "y": 800,
+    "label": "🍳 En cuisine",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "Table 2",
+      "tag": "📱 QR code",
+      "items": [
+       "2 × Riz gras",
+       "1 × Bissap"
+      ],
+      "at": 0.1,
+      "ding": false
+     },
+     {
+      "t": "Table 5",
+      "tag": "🧑🏾‍💼 serveur",
+      "items": [
+       "1 × Poulet braisé",
+       "2 × Tô sauce gombo"
+      ],
+      "at": "@0~0.35"
+     }
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "Exactement pareil ✓",
+      "cls": "grn",
+      "size": 50,
+      "y": 1160,
+      "in": "pop",
+      "at": "@0~0.75"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "QR code ou serveur : toutes tes commandes au même endroit.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "qr",
+      "size": 190,
+      "x": 250,
+      "y": 480,
+      "in": "pop",
+      "at": 0.05
+     },
+     {
+      "t": "emoji",
+      "c": "🧑🏾‍💼",
+      "size": 200,
+      "x": 830,
+      "y": 480,
+      "in": "pop",
+      "at": "@0~0.3"
+     },
+     {
+      "t": "emoji",
+      "c": "↘️",
+      "size": 130,
+      "x": 380,
+      "y": 700,
+      "in": "pop",
+      "at": "@0~0.5",
+      "sfx": [
+       [
+        "swoosh",
+        "@0~0.5"
+       ]
+      ]
+     },
+     {
+      "t": "emoji",
+      "c": "↙️",
+      "size": 130,
+      "x": 700,
+      "y": 700,
+      "in": "pop",
+      "at": "@0~0.55"
+     },
+     {
+      "t": "emoji",
+      "c": "🖥️",
+      "size": 260,
+      "y": 930,
+      "in": "zoom",
+      "at": "@0~0.65",
+      "sfx": [
+       [
+        "ding",
+        "@0~0.7"
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "*1 seul* écran",
+      "size": 52,
+      "y": 1150,
+      "in": "pop",
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "BonApp s'adapte à tes clients. Essai gratuit.",
+   "scene": "cta",
+   "p": {
+    "kind": "comment",
+    "line": "BonApp *s'adapte à tes clients*",
+    "lineSize": 58,
+    "sub": "Une autre question ? En commentaire 👇",
+    "trial": true
+   }
+  }
+ ]
+}

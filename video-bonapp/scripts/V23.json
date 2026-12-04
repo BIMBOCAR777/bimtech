@@ -1,0 +1,165 @@
+{
+ "id": "V23",
+ "slug": "pov-tu-commandes-sans-attendre",
+ "title": "POV : tu commandes sans attendre personne",
+ "pillar": 4,
+ "ep": 5,
+ "date": "mer. 6 janv.",
+ "time": "20h00",
+ "target": 15,
+ "cover": "POV :|*sans attendre*",
+ "coverE": "😌",
+ "kw": "POV au resto",
+ "signal": "Vidéos vues en entier, revisionnages",
+ "action": "Envoie la vidéo à ton resto.",
+ "caption": "POV : tu commandes au resto sans attendre le serveur 😌 #pov #bamako #malitiktok #restaurantbamako",
+ "note": "Très peu de voix, beaucoup de son : clics, « ding ». Le rythme doit être parfait.",
+ "music": "groove",
+ "music_gain": 0.8,
+ "subY": 1340,
+ "beats": [
+  {
+   "vo": "POV : t'as faim, et tu commandes sans attendre personne.",
+   "scene": "phone",
+   "p": {
+    "y": 830,
+    "s": 0.9,
+    "enter": "pop",
+    "views": [
+     [
+      "scan",
+      0
+     ]
+    ],
+    "extra": [
+     {
+      "t": "title",
+      "c": "POV",
+      "size": 120,
+      "x": 165,
+      "y": 560,
+      "r": -8,
+      "in": "stamp",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Scan. Riz gras. Jus de gingembre. Valider.",
+   "scene": "phone",
+   "tr": "none",
+   "p": {
+    "y": 830,
+    "s": 0.9,
+    "enter": "none",
+    "views": [
+     [
+      "scan",
+      0
+     ],
+     [
+      "menu",
+      "@0~0.12",
+      {
+       "adds": [
+        [
+         1,
+         "@0~0.38"
+        ],
+        [
+         4,
+         "@0~0.66"
+        ]
+       ]
+      }
+     ],
+     [
+      "cart",
+      "@0~0.8",
+      {
+       "items": [
+        [
+         1,
+         1
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "total": "2 000 F",
+       "btn": "Valider"
+      }
+     ],
+     [
+      "sent",
+      "@0~1.0"
+     ]
+    ],
+    "taps": [
+     [
+      212,
+      450,
+      "@0~0.02"
+     ],
+     [
+      353,
+      361,
+      "@0~0.38"
+     ],
+     [
+      353,
+      757,
+      "@0~0.66"
+     ],
+     [
+      212,
+      824,
+      "@0~0.96"
+     ]
+    ],
+    "extra": [
+     {
+      "t": "title",
+      "c": "POV",
+      "size": 120,
+      "x": 165,
+      "y": 560,
+      "r": -8
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Et en cuisine : ding !",
+   "scene": "kitchen",
+   "p": {
+    "y": 800,
+    "big": true,
+    "label": "🍳 En cuisine",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "TABLE 2",
+      "tag": "nouvelle commande",
+      "items": [
+       "1 × Riz gras",
+       "1 × Jus de gingembre"
+      ],
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Ton resto ne l'a pas encore ? Envoie-lui BonApp.",
+   "scene": "cta",
+   "p": {
+    "kind": "share",
+    "line": "Envoie-lui *BonApp*",
+    "sub": "Ton resto ne l'a pas encore ? 📲"
+   }
+  }
+ ]
+}

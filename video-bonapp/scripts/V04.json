@@ -1,0 +1,53 @@
+{
+  "id": "V04", "slug": "combien-te-rapporte-ton-plat", "title": "Combien te rapporte vraiment ton plat ?",
+  "pillar": 3, "ep": 1, "date": "jeu. 10 déc.", "time": "15h30", "target": 25,
+  "elevenlabs": { "voice_id": "XarN0a69t2qNP98zCW6S", "voice_name": "BIM" },
+  "cover": "Combien te|rapporte ton plat ?", "coverE": "🧮", "coverSize": 130,
+  "kw": "Coût matière d'un plat",
+  "signal": "Enregistrements",
+  "action": "Enregistre et calcule tes 3 plats stars ce soir.",
+  "caption": "Calculer le coût matière de ses plats (restaurant) : la méthode simple 🧮 #astuceresto #restaurateur #bamako #entrepreneurmali",
+  "note": "Série « 1 conseil resto ». Le repère de 30 % est une règle courante, à présenter comme un repère et non une norme. Montants = exemple.",
+  "music": [[0, "light"], [4, "groove"]],
+  "beats": [
+    {
+      "vo": "Tu vends ton plat 2 500 francs. Mais combien il te rapporte vraiment ?",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "title", "c": "Combien il te|rapporte *vraiment ?*", "size": 84, "y": 420, "in": "pop" },
+        { "t": "emoji", "c": "🍛", "size": 330, "x": 430, "y": 800, "in": "pop", "loop": "float" },
+        { "t": "chip", "c": "2 500 F", "cls": "acc", "size": 76, "x": 790, "y": 640, "r": 8, "in": "pop", "at": 0.15, "sfx": "pop" },
+        { "t": "title", "c": "?", "size": 380, "x": 800, "y": 930, "color": "var(--yellow)", "in": "zoom", "at": "@0~0.5", "loop": "swing", "amp": 8, "hz": 3, "sfx": [["pop", "@0~0.5"]] }
+      ] }
+    },
+    {
+      "vo": "Additionne le prix de tous les ingrédients d'une portion. Disons 900 francs.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "text", "c": "Les ingrédients d'*1 portion*", "size": 66, "y": 420, "in": "pop" },
+        { "t": "emoji", "c": "⚖️", "size": 330, "y": 880, "in": "pop", "at": 0.05 },
+        { "t": "emoji", "c": "🍚", "size": 140, "x": 420, "y": -150, "k": [[0.4, { "y": 760 }, 0.45, "in"], [0.9, { "o": 0, "s": 0.4 }, 0.25]], "sfx": [["pop", 0.85]] },
+        { "t": "emoji", "c": "🍗", "size": 140, "x": 560, "y": -150, "k": [[0.9, { "y": 760 }, 0.45, "in"], [1.4, { "o": 0, "s": 0.4 }, 0.25]], "sfx": [["pop", 1.35]] },
+        { "t": "emoji", "c": "🫙", "size": 130, "x": 660, "y": -150, "k": [[1.4, { "y": 760 }, 0.45, "in"], [1.9, { "o": 0, "s": 0.4 }, 0.25]], "sfx": [["pop", 1.85]] },
+        { "t": "emoji", "c": "🧅", "size": 130, "x": 480, "y": -150, "k": [[1.9, { "y": 760 }, 0.45, "in"], [2.4, { "o": 0, "s": 0.4 }, 0.25]], "sfx": [["pop", 2.35]] },
+        { "t": "chip", "c": "= 900 F", "cls": "acc", "size": 90, "y": 1140, "in": "pop", "at": "@0~0.78", "sfx": [["cash", "@0~0.8"]] }
+      ] }
+    },
+    {
+      "vo": "Divise par le prix de vente : 900 sur 2 500, ça fait 36 %. C'est ton coût matière.",
+      "scene": "counter",
+      "p": { "formula": ["900 F ÷ 2 500 F"], "fAt": ["@0~0.04"], "fY": 480, "fSize": 80, "to": 36, "unit": "%", "at": "@0~0.55", "d": 0.8, "color": "yel", "y": 800,
+             "after": "= ton *coût matière*", "afterGap": 200, "ticks": false, "endSfx": "pop" }
+    },
+    {
+      "vo": "Beaucoup de restaurateurs visent autour de 30 %. Au-dessus, revois la portion ou le prix.",
+      "scene": "gauge",
+      "p": { "value": 36, "mark": 30, "max": 60, "label": "Repère courant : *autour de 30 %*", "markAt": "@0~0.35", "at": "@0~0.6" }
+    },
+    {
+      "vo": "Enregistre cette vidéo, et calcule tes trois plats stars ce soir.",
+      "scene": "cta",
+      "p": { "kind": "save", "line": "Calcule tes *3 plats stars*", "sub": "ce soir 🧮" }
+    }
+  ]
+}

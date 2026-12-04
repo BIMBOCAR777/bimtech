@@ -1,0 +1,56 @@
+{
+  "id": "V30", "slug": "le-voyage-d-une-commande", "title": "Coulisses : le voyage d'une commande",
+  "pillar": 5, "ep": 6, "date": "ven. 15 janv.", "time": "15h30", "target": 25,
+  "cover": "Le voyage|*d'une commande*", "coverE": "⚡",
+  "kw": "Coulisses BonApp",
+  "signal": "Abonnements (curieux, développeurs)",
+  "action": "Abonne-toi pour la suite.",
+  "caption": "Les coulisses de BonApp : le voyage d'une commande, de la table à la cuisine 👨🏾‍💻 #codeenpublic #developpeur #bamako #entrepreneurmali",
+  "note": "Reprend l'esprit de la série « Je code en public ». Peut se décliner en série : sécurité, mode hors ligne, sons d'alerte…",
+  "music": "light",
+  "beats": [
+    {
+      "vo": "Ce qui se passe en un instant quand ton client commande.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "📱", "size": 220, "x": 200, "y": 700, "in": "pop", "at": 0 },
+        { "t": "icon", "c": "bolt", "size": 200, "y": 700, "in": "zoom", "at": "@0~0.3", "loop": "pulse", "amp": 0.1, "hz": 8, "sfx": [["swoosh", "@0~0.3"]] },
+        { "t": "emoji", "c": "👨🏾‍🍳", "size": 220, "x": 880, "y": 700, "in": "pop", "at": "@0~0.5", "sfx": [["ding", "@0~0.55", 0.6]] },
+        { "t": "title", "c": "En *1 instant*", "size": 110, "y": 1000, "in": "pop", "at": "@0~0.65" }
+      ] }
+    },
+    {
+      "vo": "Le téléphone envoie la commande à notre serveur sécurisé.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "emoji", "c": "📱", "size": 200, "x": 200, "y": 1020, "in": "pop" },
+        { "t": "icon", "c": "cloud", "size": 380, "x": 680, "y": 600, "color": "#FFF3E3", "in": "pop", "at": 0.1 },
+        { "t": "text", "c": "Serveur sécurisé", "size": 52, "x": 680, "y": 820, "in": "rise", "at": 0.3 },
+        { "t": "emoji", "c": "🧾", "size": 110, "x": 230, "y": 900, "in": "fade", "at": "@0~0.35", "k": [["@0~0.35", { "x": 680, "y": 600, "s": 0.5 }, 0.9, "inout"]], "out": "@0~0.35+0.9", "od": 0.1, "sfx": [["swoosh", "@0~0.35"]] },
+        { "t": "icon", "c": "lock", "size": 140, "x": 680, "y": 590, "in": "zoom", "at": "@0~0.35+0.95", "sfx": [["pop", "@0~0.35+0.95"]] }
+      ] }
+    },
+    {
+      "vo": "Chaque restaurant a son propre espace : personne d'autre ne voit tes commandes.",
+      "scene": "stage",
+      "p": { "items": [
+        { "t": "box", "c": "🔒|Resto A", "w": 290, "h": 340, "size": 44, "x": 195, "y": 680, "in": "pop", "at": 0.05 },
+        { "t": "box", "c": "🔒|Resto B", "w": 290, "h": 340, "size": 44, "x": 540, "y": 680, "in": "pop", "at": 0.2 },
+        { "t": "box", "c": "🔒|*Ton resto*", "w": 290, "h": 340, "size": 44, "x": 885, "y": 680, "border": "5px solid var(--accent)", "in": "pop", "at": 0.35, "loop": "pulse", "amp": 0.03, "hz": 3 },
+        { "t": "title", "c": "Personne d'autre|ne voit *tes commandes*", "size": 64, "y": 1040, "in": "rise", "at": "@0~0.55" }
+      ] }
+    },
+    {
+      "vo": "Et l'écran cuisine écoute en direct : dès qu'une commande arrive, ding !",
+      "scene": "kitchen",
+      "p": { "y": 820, "big": true, "label": "📡 En direct", "labelY": 360,
+             "orders": [{ "t": "TABLE 5", "tag": "nouvelle commande", "items": ["2 × Riz gras", "1 × Jus de gingembre"], "at": "@0~0.86" }] }
+    },
+    {
+      "vo": "Tout ça, codé à Bamako. Abonne-toi pour la suite des coulisses.",
+      "scene": "code",
+      "p": { "y": 600, "typeDur": 1.4, "badge": "Fait à *Bamako* 🇲🇱", "badgeAt": 0.9, "badgeY": 930,
+             "extra": [{ "t": "html", "c": "<div style='padding:26px 80px;border-radius:20px;background:#FE2C55;color:#fff;font:900 60px/1 var(--display)'>+ S'abonner</div>", "y": 1120, "in": "pop", "at": "@0~0.5", "loop": "pulse", "amp": 0.05, "hz": 4, "sfx": [["pop", "@0~0.5"]] }] }
+    }
+  ]
+}

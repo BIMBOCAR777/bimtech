@@ -1,0 +1,113 @@
+{
+ "id": "V09",
+ "slug": "les-4-chiffres-chaque-soir",
+ "title": "Les 4 chiffres à regarder chaque soir",
+ "pillar": 3,
+ "ep": 2,
+ "date": "jeu. 17 déc.",
+ "time": "15h30",
+ "target": 25,
+ "cover": "Les 4 chiffres|*chaque soir*",
+ "coverE": "📈",
+ "kw": "Chiffres d'un restaurant",
+ "signal": "Enregistrements, abonnements",
+ "action": "Enregistre et regarde tes 4 chiffres ce soir.",
+ "caption": "Les 4 chiffres qu'un patron de restaurant doit suivre chaque soir 📈 #astuceresto #restaurateur #gestion #bamako",
+ "note": "Vérifier quels chiffres le tableau de bord donne réellement (panier moyen ?). Adapter la dernière phrase. Montants = exemple.",
+ "music": [
+  [
+   0,
+   "light"
+  ],
+  [
+   5,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "Quatre chiffres. Chaque soir. Sinon, tu pilotes ton resto à l'aveugle.",
+   "scene": "list",
+   "p": {
+    "title": "*4 CHIFFRES* · CHAQUE SOIR",
+    "titleSize": 74,
+    "titleY": 420,
+    "layout": "grid",
+    "y0": 700,
+    "items": [
+     {
+      "t": "Ventes du jour",
+      "v": "150000",
+      "unit": " F"
+     },
+     {
+      "t": "Commandes",
+      "v": "60"
+     },
+     {
+      "t": "Panier moyen",
+      "v": "2500",
+      "unit": " F",
+      "formula": "150 000 ÷ 60",
+      "fAt": "@3~0.5",
+      "fDur": 2.2
+     },
+     {
+      "t": "Plat le plus vendu",
+      "e": "🏆🍗"
+     }
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "🙈 À L'AVEUGLE",
+      "cls": "red",
+      "size": 70,
+      "y": 885,
+      "r": -7,
+      "z": 8,
+      "in": "stamp",
+      "at": "@0~0.72",
+      "out": "@1",
+      "outAnim": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Un : tes ventes du jour.",
+   "sfx": [
+    [
+     "cash",
+     "vo+0.9"
+    ]
+   ]
+  },
+  {
+   "vo": "Deux : ton nombre de commandes."
+  },
+  {
+   "vo": "Trois : ton panier moyen. Les ventes divisées par les commandes : 150 000 sur 60, 2 500 francs."
+  },
+  {
+   "vo": "Quatre : ton plat le plus vendu.",
+   "sfx": [
+    [
+     "success",
+     "vo+0.9"
+    ]
+   ]
+  },
+  {
+   "vo": "Avec BonApp, ces chiffres sont dans ton tableau de bord. Enregistre !",
+   "scene": "cta",
+   "p": {
+    "kind": "save",
+    "line": "Tes chiffres,|*dans ton tableau de bord*",
+    "sub": "Regarde-les ce soir 📈",
+    "subY": 1150,
+    "lineY": 1035
+   }
+  }
+ ]
+}

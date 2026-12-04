@@ -1,0 +1,281 @@
+{
+ "id": "V16",
+ "slug": "le-client-oublie",
+ "title": "Le client oublié",
+ "pillar": 1,
+ "ep": 4,
+ "date": "lun. 28 déc.",
+ "time": "15h30",
+ "target": 20,
+ "cover": "Le client|*oublié*",
+ "coverE": "😑",
+ "kw": "Clients qui partent · resto",
+ "signal": "Identification, rétention",
+ "action": "Envoie ça à ton gérant.",
+ "caption": "Pourquoi tes clients partent avant d'être servis 😬 #restaurantbamako #bamako #restaurateur #mali",
+ "note": "Le son « ding » de l'écran cuisine est le même dans toutes les vidéos : c'est la signature sonore de BonApp.",
+ "music": [
+  [
+   0,
+   "tension"
+  ],
+  [
+   3,
+   "groove"
+  ]
+ ],
+ "beats": [
+  {
+   "vo": "Ce client a commandé il y a 40 minutes.",
+   "scene": "clock",
+   "p": {
+    "v": "40:00",
+    "run": true,
+    "blink": true,
+    "color": "red",
+    "y": 650,
+    "label": "TABLE 7",
+    "labelCls": "red",
+    "extra": [
+     {
+      "t": "emoji",
+      "c": "😑",
+      "size": 230,
+      "x": 420,
+      "y": 1010,
+      "in": "pop",
+      "at": 0.15,
+      "loop": "swing",
+      "amp": 3,
+      "hz": 1.5
+     },
+     {
+      "t": "emoji",
+      "c": "🍽️",
+      "size": 140,
+      "x": 700,
+      "y": 1100,
+      "in": "pop",
+      "at": 0.3
+     },
+     {
+      "t": "box",
+      "w": 600,
+      "h": 26,
+      "radius": 13,
+      "bg": "#7A4A2A",
+      "border": "none",
+      "x": 560,
+      "y": 1180,
+      "in": "fade",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "vo": "La cuisine ? Elle n'a jamais reçu la commande.",
+   "scene": "kitchen",
+   "p": {
+    "y": 780,
+    "empty": "0 commande",
+    "orders": [],
+    "silent": true,
+    "label": "🍳 En cuisine…",
+    "labelY": 360,
+    "extra": [
+     {
+      "t": "stamp",
+      "c": "JAMAIS REÇUE",
+      "size": 70,
+      "y": 1060,
+      "r": -6,
+      "in": "stamp",
+      "at": "@0~0.6"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Résultat : il part. Et il ne reviendra pas.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "emoji",
+      "c": "🚶🏾‍♂️",
+      "size": 280,
+      "x": 480,
+      "y": 780,
+      "flip": true,
+      "in": "fade",
+      "at": 0,
+      "k": [
+       [
+        0.35,
+        {
+         "x": 1350
+        },
+        1.6,
+        "in"
+       ]
+      ],
+      "loop": "bob",
+      "amp": 14,
+      "hz": 9
+     },
+     {
+      "t": "emoji",
+      "c": "⭐",
+      "size": 200,
+      "x": 540,
+      "y": 420,
+      "in": "pop",
+      "at": 0.1,
+      "k": [
+       [
+        "@0~0.5",
+        {
+         "y": 1000,
+         "r": 40
+        },
+        0.45,
+        "in"
+       ]
+      ],
+      "out": "@0~0.5+0.5",
+      "outAnim": "pop",
+      "od": 0.15,
+      "sfx": [
+       [
+        "glass",
+        "@0~0.5+0.45"
+       ]
+      ]
+     },
+     {
+      "t": "emoji",
+      "c": "💔",
+      "size": 200,
+      "y": 1000,
+      "in": "zoom",
+      "at": "@0~0.5+0.5"
+     },
+     {
+      "t": "chip",
+      "c": "Il ne reviendra pas.",
+      "cls": "red",
+      "size": 54,
+      "y": 1160,
+      "in": "pop",
+      "at": "@0~0.72"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Avec BonApp, chaque commande arrive en cuisine en temps réel, avec une alerte sonore. Impossible de la rater.",
+   "scene": "kitchen",
+   "p": {
+    "y": 800,
+    "big": true,
+    "label": "Avec *BonApp*",
+    "labelY": 360,
+    "orders": [
+     {
+      "t": "TABLE 7",
+      "tag": "nouvelle commande",
+      "items": [
+       "2 × Poulet braisé"
+      ],
+      "at": "@0~0.3"
+     }
+    ],
+    "extra": [
+     {
+      "t": "chip",
+      "c": "🔔 Impossible de la rater",
+      "cls": "grn",
+      "size": 50,
+      "y": 1160,
+      "in": "pop",
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Tes clients sont servis à l'heure, et ils reviennent.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "emoji",
+      "c": "🚶🏾‍♂️",
+      "size": 260,
+      "x": -200,
+      "y": 760,
+      "in": "fade",
+      "at": 0,
+      "k": [
+       [
+        0,
+        {
+         "x": 380
+        },
+        1.0,
+        "out"
+       ]
+      ],
+      "loop": "bob",
+      "amp": 12,
+      "hz": 9,
+      "out": 1.05,
+      "od": 0.1
+     },
+     {
+      "t": "emoji",
+      "c": "😋",
+      "size": 260,
+      "x": 380,
+      "y": 760,
+      "in": "pop",
+      "at": 1.05
+     },
+     {
+      "t": "emoji",
+      "c": "🍗",
+      "size": 160,
+      "x": 720,
+      "y": 820,
+      "in": "drop",
+      "at": 0.5
+     },
+     {
+      "t": "text",
+      "c": "⭐⭐⭐⭐⭐",
+      "size": 80,
+      "y": 1060,
+      "in": "pop",
+      "at": "@0~0.75",
+      "sfx": [
+       [
+        "success",
+        "@0~0.75"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Essai gratuit d'un mois.",
+   "scene": "cta",
+   "p": {
+    "kind": "share",
+    "line": "Envoie ça à *ton gérant*",
+    "trial": true
+   }
+  }
+ ]
+}

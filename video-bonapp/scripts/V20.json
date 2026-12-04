@@ -1,0 +1,167 @@
+{
+ "id": "V20",
+ "slug": "le-plat-le-plus-commande-a-bamako",
+ "title": "Le plat le plus commandé à Bamako ?",
+ "pillar": 4,
+ "ep": 4,
+ "date": "ven. 1er janv.",
+ "time": "20h00",
+ "target": 15,
+ "cover": "Le plat n°1|*à Bamako ?*",
+ "coverE": "🍗",
+ "kw": "Plat préféré à Bamako",
+ "signal": "Commentaires",
+ "action": "Commente ton plat. On répond en vidéo.",
+ "caption": "Le plat le plus commandé à Bamako, c'est lequel ? 🍗🍚 #bamako #cuisinemalienne #malitiktok #mali",
+ "note": "Prévoir une vidéo de réponse au meilleur commentaire (hors des 30). Ne pas annoncer un « vrai classement » sans données réelles des restos BonApp.",
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "C'est quoi le plat le plus commandé dans les restos de Bamako ?",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "title",
+      "c": "?",
+      "size": 520,
+      "y": 780,
+      "color": "var(--yellow)",
+      "in": "zoom",
+      "at": 0,
+      "loop": "pulse",
+      "amp": 0.04,
+      "hz": 3,
+      "sfx": [
+       [
+        "impact",
+        0.05
+       ]
+      ]
+     },
+     {
+      "t": "emoji",
+      "c": "🍚",
+      "size": 150,
+      "y": 780,
+      "in": "pop",
+      "at": 0.1,
+      "loop": "orbit",
+      "amp": 360,
+      "squash": 0.6,
+      "hz": 1.3,
+      "phase": 0
+     },
+     {
+      "t": "emoji",
+      "c": "🥣",
+      "size": 150,
+      "y": 780,
+      "in": "pop",
+      "at": 0.15,
+      "loop": "orbit",
+      "amp": 360,
+      "squash": 0.6,
+      "hz": 1.3,
+      "phase": 1.257
+     },
+     {
+      "t": "emoji",
+      "c": "🍗",
+      "size": 150,
+      "y": 780,
+      "in": "pop",
+      "at": 0.2,
+      "loop": "orbit",
+      "amp": 360,
+      "squash": 0.6,
+      "hz": 1.3,
+      "phase": 2.513
+     },
+     {
+      "t": "emoji",
+      "c": "🐟",
+      "size": 150,
+      "y": 780,
+      "in": "pop",
+      "at": 0.25,
+      "loop": "orbit",
+      "amp": 360,
+      "squash": 0.6,
+      "hz": 1.3,
+      "phase": 3.77
+     },
+     {
+      "t": "emoji",
+      "c": "🍲",
+      "size": 150,
+      "y": 780,
+      "in": "pop",
+      "at": 0.3,
+      "loop": "orbit",
+      "amp": 360,
+      "squash": 0.6,
+      "hz": 1.3,
+      "phase": 5.027
+     },
+     {
+      "t": "text",
+      "c": "📍 dans les restos de *Bamako*",
+      "size": 56,
+      "y": 1170,
+      "in": "rise",
+      "at": "@0~0.6"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Riz gras ? Tô ? Poulet braisé ? Capitaine braisé ? Fakoye ?",
+   "scene": "icons",
+   "p": {
+    "title": "Ton choix ? 🤔",
+    "cols": 3,
+    "gapX": 330,
+    "y0": 650,
+    "rowGap": 370,
+    "items": [
+     {
+      "e": "🍚",
+      "t": "Riz gras",
+      "at": "@0~0.0"
+     },
+     {
+      "e": "🥣",
+      "t": "Tô",
+      "at": "@0~0.2"
+     },
+     {
+      "e": "🍗",
+      "t": "Poulet braisé",
+      "at": "@0~0.36"
+     },
+     {
+      "e": "🐟",
+      "t": "Capitaine braisé",
+      "at": "@0~0.6"
+     },
+     {
+      "e": "🍲",
+      "t": "Fakoye",
+      "at": "@0~0.84"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Dis-le en commentaire. On te répond en vidéo !",
+   "scene": "cta",
+   "p": {
+    "kind": "comment",
+    "btn": "COMMENTE",
+    "line": "Dis-le *en commentaire* 👇",
+    "sub": "On te répond en vidéo ! 🎥"
+   }
+  }
+ ]
+}

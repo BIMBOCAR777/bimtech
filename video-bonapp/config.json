@@ -1,0 +1,31 @@
+{
+  "whatsapp": "",
+  "whatsapp_display": "",
+  "price_after_trial": "",
+  "test_3g_seconds": "",
+  "capture_3g": "",
+  "tts_engine": "elevenlabs",
+  "kokoro_voice": "ff_siwis",
+  "elevenlabs": {
+    "host": "api.us.elevenlabs.io",
+    "voice_id": "fsYODoWLWYJ5ai6CAN3M",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.55,
+      "similarity_boost": 0.8,
+      "style": 0.35
+    },
+    "voice_name": "Tony - Punchy Ad (bibliothèque ElevenLabs)"
+  },
+  "speed": {
+    "kokoro": 1.12,
+    "elevenlabs": 1.08,
+    "piper": 1.11
+  },
+  "gap": 0.06,
+  "voice": "fr_FR-tom-medium",
+  "voice_speaker": null,
+  "fps": 30,
+  "tts_vars": {},
+  "max_pause": 0.18
+}

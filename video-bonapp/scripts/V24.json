@@ -1,0 +1,38 @@
+{
+  "id": "V24", "slug": "ton-menu-est-trop-long", "title": "Ton menu est trop long",
+  "pillar": 3, "ep": 5, "date": "jeu. 7 janv.", "time": "15h30", "target": 20,
+  "cover": "Ton menu est|*trop long*", "coverE": "📜",
+  "kw": "Menu de restaurant trop long",
+  "signal": "Commentaires (débat), enregistrements",
+  "action": "D'accord ou pas d'accord ? Dis-le en commentaire.",
+  "caption": "Un menu de restaurant trop long te coûte de l'argent. D'accord ? 🤔 #astuceresto #restaurateur #restaurantbamako #bamako",
+  "note": "Format débat : répondre en vidéo aux meilleurs commentaires (fonction « répondre avec une vidéo »).",
+  "music": [[0, "tension"], [2, "light"], [3, "groove"]],
+  "beats": [
+    {
+      "vo": "Ton menu a 40 plats ? C'est peut-être ton problème.",
+      "scene": "longmenu",
+      "p": { "n": 40, "scroll": true, "badge": "40 PLATS" }
+    },
+    {
+      "vo": "Plus de plats, c'est plus de stock, plus de pertes, et une cuisine plus lente.",
+      "scene": "icons",
+      "p": { "title": "*+ de plats* =", "cols": 3, "y0": 760, "items": [
+        { "e": "📦", "t": "+ de stock", "at": "@0~0.3", "x": "@0~0.36" },
+        { "e": "🗑️", "t": "+ de pertes", "at": "@0~0.5", "x": "@0~0.56" },
+        { "e": "🐢", "t": "Cuisine + lente", "at": "@0~0.75", "x": "@0~0.82" }
+      ] }
+    },
+    {
+      "vo": "Garde les plats qui se vendent vraiment. Retire ceux que personne ne commande.",
+      "scene": "longmenu",
+      "p": { "n": 40, "keep": 12, "shrinkAt": "@0~0.45", "badge": "40 PLATS", "after": "12 PLATS ✓" }
+    },
+    {
+      "vo": "Avec BonApp, tu vois quels plats se vendent, et tu modifies ton menu en un clic.",
+      "scene": "dashboard",
+      "p": { "focus": ["top"], "y": 760, "s": 0.92,
+             "extra": [{ "t": "chip", "c": "D'accord ? Pas d'accord ? 👇", "cls": "acc", "size": 50, "y": 1230, "in": "pop", "at": "@0~0.7", "sfx": [["pop", "@0~0.7"]] }] }
+    }
+  ]
+}

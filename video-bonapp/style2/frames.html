@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Serif It"; src: url("../assets/fonts/InstrumentSerif-Italic.ttf"); }
+@font-face { font-family: "Main"; src: url("../assets/fonts/Caveat[wght].ttf"); }
+:root {
+  --orange: #CE4710; --orange-d: #A8380B; --ink: #1D1613; --ink2: #4A3F38; --cream: #F7F2EA;
+  --bg1: #F3EEE8; --bg2: #E6E1DB; --green: #3F7855; --red: #E51E50;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #222; font-family: "Inter Display", "Inter", sans-serif; }
+.frame { width: 1080px; height: 1920px; position: relative; overflow: hidden;
+  background: radial-gradient(120% 70% at 50% 18%, #FBF8F4 0%, var(--bg1) 45%, var(--bg2) 100%); }
+/* sol en perspective */
+.floor { position: absolute; left: -40%; right: -40%; bottom: -120px; height: 760px;
+  transform: perspective(700px) rotateX(62deg); transform-origin: 50% 0;
+  background-image: linear-gradient(rgba(120,105,95,.16) 2px, transparent 2px),
+                    linear-gradient(90deg, rgba(120,105,95,.16) 2px, transparent 2px);
+  background-size: 210px 210px; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 30%); }
+.logo { position: absolute; top: 92px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 18px; }
+.logo .mark { width: 78px; height: 78px; border-radius: 22px; background: var(--orange); display: grid; place-items: center;
+  box-shadow: 0 10px 24px rgba(206,71,16,.28); }
+.logo .word { font-weight: 800; font-size: 54px; letter-spacing: -1.5px; color: var(--ink); }
+.logo small { position: absolute; top: 74px; left: 96px; font-size: 17px; color: #8A7D72; letter-spacing: .3px; white-space: nowrap; }
+.card { position: absolute; left: 22px; right: 22px; top: 330px; height: 930px; border-radius: 40px;
+  background-color: var(--cream);
+  background-image: radial-gradient(rgba(90,70,55,.16) 2.2px, transparent 2.6px); background-size: 34px 34px;
+  box-shadow: 0 40px 80px rgba(60,40,25,.16), 0 6px 18px rgba(60,40,25,.08); }
+.pill { position: absolute; top: 48px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  background: var(--orange); color: #fff; font-weight: 700; font-size: 38px; letter-spacing: -.3px;
+  padding: 14px 34px 16px; border-radius: 22px; box-shadow: 0 10px 22px rgba(206,71,16,.25); }
+.photo { position: absolute; left: 70px; top: 170px; width: 470px; height: 350px; border-radius: 26px; overflow: hidden;
+  box-shadow: 0 22px 40px rgba(60,40,25,.22); background: #fff; }
+.photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
+.side { position: absolute; left: 580px; top: 205px; width: 440px; }
+.side .s1 { font-weight: 600; font-size: 31px; color: var(--ink2); letter-spacing: -.2px; }
+.side .s2 { font-weight: 800; font-size: 40px; color: var(--ink); letter-spacing: -.6px; margin-top: 6px; }
+.kw { display: inline-block; margin-top: 34px; background: var(--orange); color: #fff; border-radius: 22px;
+  font-family: "Serif It"; font-size: 104px; line-height: 1; padding: 22px 34px 30px; letter-spacing: -1px;
+  box-shadow: 0 16px 30px rgba(206,71,16,.28); }
+.row2 { position: absolute; left: 150px; top: 600px; display: flex; align-items: center; gap: 30px; }
+.tile { width: 200px; height: 200px; border-radius: 40px; background: #fff; display: grid; place-items: center;
+  box-shadow: 0 18px 34px rgba(60,40,25,.16), inset 0 -6px 0 rgba(0,0,0,.04); }
+.row2 .t1 { font-weight: 600; font-size: 31px; color: var(--ink2); }
+.row2 .t2 { font-weight: 800; font-size: 50px; color: var(--ink); letter-spacing: -.8px; margin-top: 8px; display: flex; align-items: center; gap: 16px; }
+.hl { font-family: "Serif It"; font-weight: 400; font-size: 64px; color: #fff; background: var(--ink); padding: 0 16px 6px; border-radius: 10px; letter-spacing: 0; }
+.caption { position: absolute; top: 1390px; width: 100%; text-align: center; font-weight: 700; font-size: 74px; color: var(--ink); letter-spacing: -1.5px; }
+.caption b { color: var(--orange); }
+.tiles { position: absolute; top: 1540px; width: 100%; display: flex; justify-content: center; gap: 92px; }
+.tiles .it { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.tiles .tile { width: 216px; height: 216px; transform: perspective(600px) rotateX(10deg); }
+.tiles .lab { font-weight: 700; font-size: 36px; color: var(--ink); letter-spacing: -.4px; }
+/* cahier dessiné */
+.cahier { width: 100%; height: 100%; position: relative; background: #FFFDF6;
+  background-image: linear-gradient(#cfe0f0 2px, transparent 2px); background-size: 100% 46px; background-position: 0 28px; }
+.cahier:before { content: ""; position: absolute; left: 64px; top: 0; bottom: 0; width: 3px; background: #F0A3A3; }
+.cahier p { position: absolute; left: 82px; font-family: "Main"; font-weight: 600; font-size: 40px; color: #2B3A67; transform: rotate(-2deg); white-space: nowrap; }
+.cahier .x { text-decoration: line-through; text-decoration-thickness: 4px; color: #6C7593; }
+.stain { position: absolute; border-radius: 50%; background: radial-gradient(circle at 45% 45%, rgba(150,90,40,.0) 52%, rgba(150,90,40,.38) 60%, rgba(150,90,40,.16) 70%, transparent 74%); }
+.stain2 { position: absolute; border-radius: 46% 54% 60% 40%; background: rgba(196,120,40,.32); filter: blur(1px); }
+/* fin : titre du site */
+.big { position: absolute; left: 60px; right: 60px; top: 150px; text-align: center; font-weight: 900; font-size: 92px; line-height: 1.02; letter-spacing: -3.5px; color: var(--ink); }
+.strike { position: relative; display: inline-block; }
+.strike:after { content: ""; position: absolute; left: -6px; right: -6px; top: 54%; height: 10px; background: var(--orange); border-radius: 6px; transform: rotate(-3deg); }
+.hand { position: absolute; font-family: "Main"; font-weight: 700; color: var(--orange); font-size: 120px; transform: rotate(-6deg); }
+.checks { position: absolute; top: 700px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.chk { display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 999px; padding: 16px 34px; font-weight: 600; font-size: 38px; color: var(--ink);
+  box-shadow: 0 10px 24px rgba(60,40,25,.10); }
+.notif { position: absolute; left: 300px; right: -10px; top: 760px; height: 150px; background: #fff; border-radius: 30px; display: flex; align-items: center; gap: 24px; padding: 0 30px;
+  box-shadow: 0 24px 44px rgba(60,40,25,.20); }
+.notif .bell { width: 92px; height: 92px; border-radius: 24px; background: var(--orange); display: grid; place-items: center; flex: none; }
+.notif .a { font-weight: 700; font-size: 34px; color: var(--ink); letter-spacing: -.3px; }
+.notif .b { font-weight: 500; font-size: 29px; color: #7A6E66; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ============ IMAGE 1 : le problème ============ -->
+<div class="frame" id="f1">
+  <div class="floor"></div>
+  <div class="logo"><div class="mark">CLOCHE</div><div class="word">BonApp</div></div>
+  <div class="card">
+    <div class="pill">aujourd'hui, au maquis</div>
+    <div class="photo">
+      <div class="cahier">
+        <p style="top:40px">T4 : 2 attiéké poisson</p>
+        <p style="top:92px" class="x">T7 : 1 poulet braisé</p>
+        <p style="top:144px">T2 : 3 bissap, 1 alloco ?</p>
+        <p style="top:200px">T4 : ... encore ??</p>
+        <p style="top:262px; color:#B23A2A">35 min !!</p>
+        <div class="stain" style="left:300px; top:150px; width:200px; height:190px"></div>
+        <div class="stain2" style="left:350px; top:205px; width:70px; height:55px"></div>
+        <div class="stain2" style="left:250px; top:40px; width:26px; height:22px"></div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="s1">les commandes sont</div>
+      <div class="s2">encore notées</div>
+      <div class="kw">au cahier</div>
+    </div>
+    <div class="row2">
+      <div class="tile">CLOCK</div>
+      <div>
+        <div class="t1">et elles finissent</div>
+        <div class="t2"><span class="hl">perdues</span> en cuisine</div>
+      </div>
+    </div>
+  </div>
+  <div class="caption">en <b>cuisine</b></div>
+  <div class="tiles">
+    <div class="it"><div class="tile">ICON_BOOK</div><div class="lab">le cahier</div></div>
+    <div class="it"><div class="tile">ICON_STAIN</div><div class="lab">menu taché</div></div>
+    <div class="it"><div class="tile">ICON_DOWN</div><div class="lab">perdues</div></div>
+  </div>
+</div>
+
+<!-- ============ IMAGE 2 : la solution ============ -->
+<div class="frame" id="f2">
+  <div class="floor"></div>
+  <div class="logo"><div class="mark">CLOCHE</div><div class="word">BonApp</div></div>
+  <div class="card">
+    <div class="pill">avec BonApp</div>
+    <div class="photo" style="height:520px; top:160px"><img src="crop_phone.png"></div>
+    <div class="side">
+      <div class="s1">le client commande</div>
+      <div class="s2">en scannant le</div>
+      <div class="kw">QR code</div>
+    </div>
+    <div class="notif">
+      <div class="bell">BELL</div>
+      <div><div class="a">Nouvelle commande · Table 4</div><div class="b">6 500 F · payé par Wave</div></div>
+    </div>
+  </div>
+  <div class="caption">en <b>temps réel</b></div>
+  <div class="tiles">
+    <div class="it"><div class="tile">ICON_QR</div><div class="lab">QR code</div></div>
+    <div class="it"><div class="tile">ICON_BELL</div><div class="lab">cuisine</div></div>
+    <div class="it"><div class="tile">ICON_MONEY</div><div class="lab">Wave</div></div>
+  </div>
+</div>
+
+<!-- ============ IMAGE 3 : la fin ============ -->
+<div class="frame" id="f3">
+  <div class="floor"></div>
+  <div class="logo"><div class="mark">CLOCHE</div><div class="word">BonApp</div></div>
+  <div class="card" style="top:330px; height:1000px">
+    <div class="pill">pour maquis, fast-foods et restos</div>
+    <div class="big" style="top:170px">Fini le menu taché<br>et les commandes<br>sur <span class="strike">un cahier</span></div>
+    <div class="hand" style="left:560px; top:470px">BonApp !</div>
+    <div class="checks">
+      <div class="chk">CHECK Gratuit pour démarrer</div>
+      <div class="chk">CHECK Prêt en 10 minutes</div>
+      <div class="chk">CHECK Mobile Money ou espèces</div>
+    </div>
+  </div>
+  <div class="caption" style="top:1420px">écris-nous sur <b>WhatsApp</b></div>
+  <div class="tiles" style="top:1560px">
+    <div class="it"><div class="tile">ICON_GIFT</div><div class="lab">gratuit</div></div>
+    <div class="it"><div class="tile">ICON_PHONE</div><div class="lab">ton téléphone</div></div>
+    <div class="it"><div class="tile">ICON_WA</div><div class="lab">WhatsApp</div></div>
+  </div>
+</div>
+
+<script>
+const O = "#CE4710", I = "#1D1613", R = "#E51E50", G = "#3F7855", Y = "#F5980D";
+const svg = (w, body) => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+const ICONS = {
+  CLOCHE: svg(52, `<path d="M18 66 a32 32 0 0 1 64 0 Z" stroke="#fff" stroke-width="9"/><path d="M12 74 h76" stroke="#fff" stroke-width="9"/><circle cx="50" cy="28" r="5" fill="#fff"/>`),
+  CLOCK: svg(130, `<circle cx="50" cy="52" r="34" stroke="${R}" stroke-width="9"/><path d="M50 32 v21 l13 9" stroke="${I}" stroke-width="9"/><path d="M38 12 h24" stroke="${I}" stroke-width="9"/>`),
+  ICON_BOOK: svg(130, `<rect x="24" y="14" width="56" height="74" rx="8" fill="#2B3A67"/><rect x="34" y="14" width="46" height="74" rx="6" fill="#4A5C9A"/><path d="M44 34 h26 M44 48 h26 M44 62 h16" stroke="#fff" stroke-width="6"/><path d="M24 26 h-6 M24 44 h-6 M24 62 h-6 M24 78 h-6" stroke="${I}" stroke-width="5"/>`),
+  ICON_STAIN: svg(130, `<rect x="20" y="10" width="60" height="80" rx="8" fill="#FFF7EA" stroke="${I}" stroke-width="5"/><path d="M32 26 h36 M32 38 h28" stroke="${I}" stroke-width="5"/><path d="M50 46 C64 44 74 54 70 66 C68 78 54 84 44 78 C34 74 30 60 38 52 C41 48 45 47 50 46 Z" fill="#B8742E" opacity=".85"/><circle cx="76" cy="50" r="5" fill="#B8742E" opacity=".85"/><circle cx="30" cy="80" r="4" fill="#B8742E" opacity=".85"/>`),
+  ICON_DOWN: svg(130, `<path d="M50 14 v66 M24 56 l26 26 l26 -26" stroke="${R}" stroke-width="12"/>`),
+  ICON_QR: svg(130, `<rect x="14" y="14" width="30" height="30" rx="5" stroke="${I}" stroke-width="8"/><rect x="56" y="14" width="30" height="30" rx="5" stroke="${I}" stroke-width="8"/><rect x="14" y="56" width="30" height="30" rx="5" stroke="${I}" stroke-width="8"/><rect x="25" y="25" width="8" height="8" fill="${I}"/><rect x="67" y="25" width="8" height="8" fill="${I}"/><rect x="25" y="67" width="8" height="8" fill="${I}"/><path d="M58 58 h10 v10 M80 58 v6 M58 80 h6 M76 76 h10 v10" stroke="${O}" stroke-width="8"/>`),
+  ICON_BELL: svg(130, `<path d="M26 66 V46 a24 24 0 0 1 48 0 V66 l8 8 H18 Z" fill="${O}"/><circle cx="50" cy="84" r="7" fill="${O}"/><path d="M80 24 a30 30 0 0 1 8 18 M20 24 a30 30 0 0 0 -8 18" stroke="${I}" stroke-width="6"/>`),
+  ICON_MONEY: svg(130, `<rect x="10" y="26" width="80" height="50" rx="10" fill="${G}"/><circle cx="50" cy="51" r="13" stroke="#fff" stroke-width="7"/><path d="M22 38 v26 M78 38 v26" stroke="#fff" stroke-width="5" opacity=".7"/>`),
+  ICON_GIFT: svg(130, `<rect x="16" y="40" width="68" height="46" rx="8" fill="${O}"/><rect x="10" y="28" width="80" height="18" rx="6" fill="${O}"/><path d="M50 28 v58" stroke="#fff" stroke-width="8"/><path d="M50 28 c-6 -16 -26 -16 -22 -2 M50 28 c6 -16 26 -16 22 -2" stroke="${I}" stroke-width="6"/>`),
+  ICON_PHONE: svg(130, `<rect x="28" y="8" width="44" height="84" rx="10" fill="${I}"/><rect x="33" y="18" width="34" height="58" rx="4" fill="#FBF5EF"/><rect x="38" y="26" width="24" height="10" rx="3" fill="${O}"/><path d="M38 46 h24 M38 56 h18" stroke="${I}" stroke-width="5"/>`),
+  ICON_WA: svg(130, `<path d="M50 12 a37 37 0 1 1 -21 68 L13 86 l6 -16 A37 37 0 0 1 50 12 Z" fill="#25D366"/><path d="M37 34 c-2 6 2 16 9 23 c7 7 16 11 22 9 l2 -7 l-9 -5 l-5 4 c-5 -2 -10 -7 -12 -12 l4 -5 l-5 -9 Z" fill="#fff"/>`),
+  BELL: svg(54, `<path d="M28 66 V48 a22 22 0 0 1 44 0 V66 l7 7 H21 Z" stroke="#fff" stroke-width="8"/><path d="M42 84 h16" stroke="#fff" stroke-width="8"/>`),
+  CHECK: svg(40, `<path d="M18 52 l20 20 l44 -46" stroke="${G}" stroke-width="13"/>`),
+};
+document.querySelectorAll(".mark, .tile, .bell, .chk").forEach(el => {
+  for (const [k, v] of Object.entries(ICONS)) if (el.innerHTML.includes(k)) el.innerHTML = el.innerHTML.replace(k, v);
+});
+</script>
+</body>
+</html>

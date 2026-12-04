@@ -1,0 +1,243 @@
+{
+ "id": "V07",
+ "slug": "passer-sur-bonapp-en-3-etapes",
+ "title": "Passer sur BonApp en 3 étapes",
+ "pillar": 2,
+ "ep": 2,
+ "date": "mar. 15 déc.",
+ "time": "15h30",
+ "target": 20,
+  "elevenlabs": { "voice_id": "fsYODoWLWYJ5ai6CAN3M", "voice_name": "Tony - Punchy Ad (bibliothèque ElevenLabs)" },
+ "cover": "BonApp en|*3 étapes*",
+ "coverE": "✅",
+ "kw": "Passer ton resto sur BonApp",
+ "signal": "Conversion (vidéo à épingler)",
+ "action": "Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+ "caption": "Comment passer ton restaurant sur BonApp (installation et formation offertes) ✅ #restaurantbamako #bamako #entrepreneurmali #mali",
+ "note": "À épingler. Le numéro WhatsApp s'affiche en clair à l'écran dès qu'il est renseigné dans config.json (whatsapp_display).",
+ "needs": [
+  "whatsapp"
+ ],
+ "music": "groove",
+ "beats": [
+  {
+   "vo": "Passer ton resto sur BonApp, c'est trois étapes.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "big",
+      "c": "3",
+      "size": 620,
+      "y": 720,
+      "color": "var(--orange)",
+      "in": "drop",
+      "at": 0,
+      "sfx": [
+       [
+        "impact",
+        0.35
+       ]
+      ]
+     },
+     {
+      "t": "chip",
+      "c": "3 ÉTAPES · *0 F*",
+      "size": 64,
+      "y": 1110,
+      "in": "pop",
+      "at": "@0~0.55",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.55"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Un : tu nous écris sur WhatsApp.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "chip",
+      "c": "ÉTAPE *1*",
+      "cls": "",
+      "size": 54,
+      "y": 400,
+      "in": "pop"
+     },
+     {
+      "t": "icon",
+      "c": "waround",
+      "size": 230,
+      "y": 650,
+      "in": "zoom",
+      "at": 0.1
+     },
+     {
+      "t": "bubble",
+      "c": "TIKTOK",
+      "cls": "tail-r",
+      "size": 96,
+      "x": 600,
+      "y": 930,
+      "in": "pop",
+      "at": "@0~0.6",
+      "sfx": [
+       [
+        "notif",
+        "@0~0.6"
+       ]
+      ]
+     },
+     {
+      "t": "text",
+      "c": "{wa}",
+      "size": 56,
+      "y": 1130,
+      "in": "rise",
+      "at": "@0~0.8"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Deux : on installe ton menu et tes QR codes.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "chip",
+      "c": "ÉTAPE *2*",
+      "size": 54,
+      "y": 400,
+      "in": "pop"
+     },
+     {
+      "t": "html",
+      "c": "<div class='paper' style='width:auto;white-space:nowrap;font-size:38px;line-height:1.6;text-align:left;padding:34px 40px'><b>MENU</b><div>🍗 Poulet braisé · 2 500</div><div>🍚 Riz gras · 1 500</div><div>🐟 Capitaine · 4 000</div><div>🧃 Gingembre · 500</div></div>",
+      "x": 340,
+      "y": 800,
+      "r": -4,
+      "in": "rise",
+      "at": 0.1
+     },
+     {
+      "t": "qr",
+      "size": 190,
+      "x": 820,
+      "y": 560,
+      "in": "drop",
+      "at": "@0~0.6",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.65"
+       ]
+      ]
+     },
+     {
+      "t": "qr",
+      "size": 190,
+      "x": 820,
+      "y": 800,
+      "seed": 7,
+      "in": "drop",
+      "at": "@0~0.72",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.77"
+       ]
+      ]
+     },
+     {
+      "t": "qr",
+      "size": 190,
+      "x": 820,
+      "y": 1040,
+      "seed": 11,
+      "in": "drop",
+      "at": "@0~0.84",
+      "sfx": [
+       [
+        "pop",
+        "@0~0.89"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Trois : on forme ton équipe. Gratuitement.",
+   "scene": "stage",
+   "p": {
+    "items": [
+     {
+      "t": "chip",
+      "c": "ÉTAPE *3*",
+      "size": 54,
+      "y": 400,
+      "in": "pop"
+     },
+     {
+      "t": "emoji",
+      "c": "👩🏾‍🍳",
+      "size": 210,
+      "x": 300,
+      "y": 720,
+      "in": "pop",
+      "at": 0.1,
+      "loop": "bob",
+      "hz": 3
+     },
+     {
+      "t": "emoji",
+      "c": "🧑🏾‍💼",
+      "size": 210,
+      "x": 540,
+      "y": 680,
+      "in": "pop",
+      "at": 0.2,
+      "loop": "bob",
+      "hz": 3.4
+     },
+     {
+      "t": "emoji",
+      "c": "👨🏾‍🍳",
+      "size": 210,
+      "x": 780,
+      "y": 720,
+      "in": "pop",
+      "at": 0.3,
+      "loop": "bob",
+      "hz": 2.8
+     },
+     {
+      "t": "stamp",
+      "c": "FORMATION|OFFERTE",
+      "size": 78,
+      "y": 1010,
+      "r": -8,
+      "in": "stamp",
+      "at": "@0~0.72"
+     }
+    ]
+   }
+  },
+  {
+   "vo": "Et tu testes un mois, gratuitement. Écris TIKTOK sur WhatsApp, le numéro est dans la bio.",
+   "scene": "cta",
+   "p": {
+    "kind": "wa",
+    "line": "Écris *TIKTOK* sur WhatsApp",
+    "trial": "🎁 1 MOIS GRATUIT"
+   }
+  }
+ ]
+}

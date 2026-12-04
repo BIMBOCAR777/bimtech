@@ -54,8 +54,20 @@ La voix reste Tony.
 - Polices : Inter (installée) + une serif italique élégante (Instrument Serif ou Playfair Display italique, **à installer** :
   le conteneur n'a que DejaVu/Liberation/FreeSerif).
 
-En attente de l'utilisateur : la **vidéo de référence** (rythme, animations) et des **captures de BonApp** (logo, menu client,
-panier, écran cuisine, tableau de bord) pour remplacer les maquettes ; idéalement aussi de vraies photos de restos à Bamako.
+**Adaptation à BonApp** (images-test : `video-bonapp/style2/frames.html`, polices dans `video-bonapp/assets/fonts/`) :
+le bleu de la référence devient l'**orange BonApp**. Identité relevée sur le site (`references/bonapp_site_*.png`) :
+
+- Couleurs : orange `#CE4710`, crème `#FAF5EF`, texte `#1D1613`, vert « En direct » `#3F7855`.
+- Logo : carré orange arrondi avec une cloche blanche, puis « BonApp » en gras.
+- Signature du site : « Fini le menu taché et les commandes sur ~~un cahier~~ *BonApp !* » (rayure orange + écriture manuscrite).
+- Messages du site : « Pour maquis, fast-foods, restos et traiteurs », « Gratuit pour démarrer », « Sans carte bancaire »,
+  « Prêt en 10 minutes », paiement Mobile Money (Wave) ou espèces.
+- Écrans réels : tableau de bord « Commandes du jour » (ventes, nombre de commandes, colonnes Nouvelles / En cuisine),
+  notification « Nouvelle commande · Table 4 · 6 500 F · payé par Wave », menu client « Chez Yao » (Plats, Grillades,
+  Boissons ; Attiéké poisson 3 000 F, Poulet braisé 4 500 F, Alloco 1 000 F, Jus de bissap 500 F).
+
+En attente de l'utilisateur : la **vidéo de référence en MP4** (le lien TikTok est bloqué par le réseau du conteneur) pour le
+rythme et les animations ; idéalement aussi de vraies photos de restos à Bamako.
 
 ## Règles de la voix
 

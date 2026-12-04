@@ -1,0 +1,15 @@
+{
+  "_doc": "Enregistrements d'écran utilisés comme contenu du téléphone. 'crop' enlève les bandes noires. Les images sont extraites en 60 i/s entre 'from' et 'to' (secondes).",
+  "landing": {
+    "file": "/root/.claude/uploads/85386a85-515a-5be8-a8ce-f34c4af9dfd9/450cfc1e-3a903f58d49a423c953cf2ca6dc650b0.mov",
+    "crop": "888:1920:96:0",
+    "from": 4.8,
+    "to": 16.2
+  },
+  "signup": {
+    "file": "/root/.claude/uploads/85386a85-515a-5be8-a8ce-f34c4af9dfd9/bb77a225-ScreenRecording_11-26-2026_22-00-15_1.mp4",
+    "crop": null,
+    "from": 1.0,
+    "to": 10.6
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "nom": "bonapp-interieur",
+  "description": "Motion design « à l'intérieur de BonApp » (téléphone 3D, cartes agrandies, sans voix off) à partir de l'enregistrement d'écran de l'app du 06/12/2026, habillé BIMDIGITAL.",
+  "source": "../sources/bonapp-interieur-motion.mov",
+  "sortie": "../sorties/bonapp-interieur-bimdigital-9x16.mp4",
+
+  "motion": {
+    "note": "Fabriqué par motion.js : les écrans de l'app (source) sont posés dans un téléphone 3D. Les coupes tombent sur la mesure de la musique (2,035 s). Coordonnées des zones en pixels de l'enregistrement (888 × 1920).",
+    "source": "../sources/bonapp-interieur.mov",
+    "duree": 27.695,
+    "fps": 30,
+
+    "scenes": [
+      {
+        "id": "s0-tiroir",
+        "debut": 0, "fin": 2.035,
+        "source": { "type": "image", "t": 1.0 },
+        "ecranZone": { "haut": 104, "bas": 1790 },
+        "telephone": {
+          "entree": { "de": { "x": 0, "y": 1500, "rx": 40, "ry": -30, "rz": 8, "s": 0.9 }, "duree": 0.9 },
+          "de": { "x": 0, "y": 300, "rx": 8, "ry": -14, "rz": 2 },
+          "a": { "x": 0, "y": 270, "rx": 5, "ry": -6, "rz": 1 }
+        }
+      },
+      {
+        "id": "s1-commandes",
+        "debut": 2.035, "fin": 6.105,
+        "source": { "type": "image", "t": 6.6 },
+        "ecranZone": { "haut": 285, "bas": 1720 },
+        "flous": [[100, 1010, 420, 60], [96, 1294, 364, 54], [96, 1574, 296, 54]],
+        "titre": { "l1": "Tes commandes", "l2": "en temps réel" },
+        "telephone": {
+          "de": { "x": -40, "y": 380, "rx": 6, "ry": 16, "rz": -2 },
+          "a": { "x": -20, "y": 350, "rx": 4, "ry": 9, "rz": -1 }
+        },
+        "carte": {
+          "a": 1.0175,
+          "zone": [32, 913, 826, 288],
+          "largeur": 880,
+          "pose": { "x": 0, "y": 130, "z": 240, "rx": 4, "ry": -10, "rz": 1 },
+          "derive": { "x": 10, "y": 110, "z": 260, "rx": 2, "ry": -5, "rz": 0.5 }
+        }
+      },
+      {
+        "id": "s2-tables",
+        "debut": 6.105, "fin": 10.145,
+        "source": { "type": "image", "t": 8.5 },
+        "ecranZone": { "haut": 104, "bas": 1810 },
+        "titre": { "l1": "Ton plan de salle", "l2": "table par table" },
+        "telephone": {
+          "de": { "x": 40, "y": 380, "rx": 6, "ry": -16, "rz": 2 },
+          "a": { "x": 20, "y": 350, "rx": 4, "ry": -9, "rz": 1 }
+        },
+        "carte": {
+          "a": 1.0175,
+          "zone": [68, 556, 744, 628],
+          "largeur": 740,
+          "pose": { "x": 0, "y": 150, "z": 230, "rx": 4, "ry": 12, "rz": -1.5 },
+          "derive": { "x": -10, "y": 130, "z": 250, "rx": 2, "ry": 6, "rz": -0.5 }
+        }
+      },
+      {
+        "id": "s3-menu",
+        "debut": 10.145, "fin": 14.215,
+        "source": { "type": "image", "t": 15.6 },
+        "ecranZone": { "haut": 104, "bas": 1790 },
+        "titre": { "l1": "Ton menu", "l2": "à jour en 1 clic" },
+        "telephone": {
+          "de": { "x": -40, "y": 380, "rx": 6, "ry": 16, "rz": -2 },
+          "a": { "x": -20, "y": 350, "rx": 4, "ry": 9, "rz": -1 }
+        },
+        "carte": {
+          "a": 1.0175,
+          "zone": [30, 322, 828, 702],
+          "largeur": 760,
+          "pose": { "x": 0, "y": 170, "z": 230, "rx": 4, "ry": -11, "rz": 1.5 },
+          "derive": { "x": 10, "y": 150, "z": 250, "rx": 2, "ry": -5, "rz": 0.5 }
+        }
+      },
+      {
+        "id": "s4-clients",
+        "debut": 14.215, "fin": 18.285,
+        "source": { "type": "image", "t": 33.5 },
+        "ecranZone": { "haut": 285, "bas": 1720 },
+        "flous": [[186, 1498, 196, 86]],
+        "titre": { "l1": "Tes clients", "l2": "fidélisés" },
+        "telephone": {
+          "de": { "x": 40, "y": 380, "rx": 6, "ry": -16, "rz": 2 },
+          "a": { "x": 20, "y": 350, "rx": 4, "ry": -9, "rz": 1 }
+        },
+        "carte": {
+          "a": 1.0175,
+          "zone": [28, 916, 832, 184],
+          "largeur": 880,
+          "pose": { "x": 0, "y": 130, "z": 240, "rx": 4, "ry": 11, "rz": -1.5 },
+          "derive": { "x": -10, "y": 110, "z": 260, "rx": 2, "ry": 5, "rz": -0.5 }
+        }
+      },
+      {
+        "id": "s5-qr",
+        "debut": 18.285, "fin": 22.325,
+        "source": { "type": "image", "t": 42.5 },
+        "ecranZone": { "haut": 165, "bas": 1790 },
+        "titre": { "l1": "Ton menu en QR code", "l2": "sur chaque table" },
+        "telephone": {
+          "de": { "x": -40, "y": 380, "rx": 6, "ry": 16, "rz": -2 },
+          "a": { "x": -20, "y": 350, "rx": 4, "ry": 9, "rz": -1 }
+        },
+        "carte": {
+          "a": 1.0175,
+          "zone": [176, 1092, 536, 642],
+          "largeur": 540,
+          "pose": { "x": 0, "y": 170, "z": 240, "rx": 4, "ry": -12, "rz": 2 },
+          "derive": { "x": 10, "y": 150, "z": 260, "rx": 2, "ry": -6, "rz": 1 }
+        }
+      },
+      {
+        "id": "s6-bonapp",
+        "type": "bonapp",
+        "debut": 22.325, "fin": 27.695,
+        "l1": "Tout ton restaurant,",
+        "l2": "dans une seule app\u00a0!",
+        "bouton": "Commencer gratuitement →",
+        "coches": ["Gratuit pour démarrer", "Sans carte bancaire"]
+      }
+    ],
+
+    "son": {
+      "musique": {
+        "note": "Musique de la promo BonApp (1re vidéo), en attendant la musique ElevenLabs. Morceaux en secondes de cette source ; chacun commence sur un temps fort. Le coup fort (13,265 s) tombe à 22,325 s (carte BonApp) puis à 24,375 s (carte de fin BIMDIGITAL).",
+        "fichier": "../sources/ScreenRecording_12-06-2026_16-03-35_1.mp4",
+        "morceaux": [[1.055, 11.23], [1.055, 11.23], [11.23, 15.3], [13.22, 16.585]],
+        "fondu": 0.03,
+        "gain_db": 0
+      },
+      "effets": [
+        { "type": "envol", "t": 0.3, "gain_db": -18 },
+        { "type": "whoosh", "t": 2.035, "gain_db": -16 },
+        { "type": "pop", "t": 3.0525, "gain_db": -14 },
+        { "type": "ding", "t": 3.07, "gain_db": -21 },
+        { "type": "whoosh", "t": 6.105, "gain_db": -16 },
+        { "type": "pop", "t": 7.1225, "gain_db": -14 },
+        { "type": "whoosh", "t": 10.145, "gain_db": -16 },
+        { "type": "pop", "t": 11.1625, "gain_db": -14 },
+        { "type": "whoosh", "t": 14.215, "gain_db": -16 },
+        { "type": "pop", "t": 15.2325, "gain_db": -14 },
+        { "type": "whoosh", "t": 18.285, "gain_db": -16 },
+        { "type": "pop", "t": 19.3025, "gain_db": -14 },
+        { "type": "montee", "t": 22.3, "gain_db": -22 },
+        { "type": "whoosh", "t": 22.325, "gain_db": -19 }
+      ]
+    }
+  },
+
+  "cadrage": { "note": "La vidéo motion est déjà en 1080 × 1920.", "x": 0, "y": 0, "largeur": 1080, "hauteur": 1920 },
+  "video": { "debut": 0 },
+
+  "audio": {
+    "note": "La bande-son de la vidéo motion (musique + effets), mise au volume TikTok.",
+    "morceaux": [[0, 27.695]],
+    "fondu_raccord": 0,
+    "loudness_lufs": -14
+  },
+
+  "habillage": {
+    "accroche": {
+      "debut": 0,
+      "fin": 1.95,
+      "surtitre": "À l'intérieur de BonApp",
+      "texte": "Tout ton resto<br>dans <em>ton téléphone</em>"
+    },
+    "signature": { "debut": 2.35 },
+    "fin": {
+      "debut": 24.37,
+      "slogan": "On digitalise les commerces du Mali",
+      "question": "Tu veux BonApp pour ton resto ?",
+      "appel": "Commente « RESTO »",
+      "compte": "@bimtech1"
+    }
+  }
+}

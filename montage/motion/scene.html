@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Motion design BIMDIGITAL — scène 1080×1920</title>
+<!--
+  Moteur de motion design « téléphone 3D » rendu image par image par montage/motion.js.
+  - window.init(cfg) construit les scènes à partir du projet (motion.scenes).
+  - await window.seek(t, i) place tout à l'instant t (image i) et dessine les écrans.
+  Les captures d'écran de l'app viennent de la vidéo source (dossier d'images par scène).
+-->
+<style>
+  @font-face { font-family: "DM Sans"; src: url("../identite/polices/DMSans-Variable.ttf") format("truetype"); font-weight: 100 1000; }
+  @font-face { font-family: "Caveat Brush"; src: url("../identite/polices/CaveatBrush-Regular.ttf") format("truetype"); }
+
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #140604; }
+  body { position: relative; font-family: "DM Sans", sans-serif; -webkit-font-smoothing: antialiased; color: #fff; }
+
+  /* Fond chaud BonApp + halo qui respire + vignette + grain */
+  #fond { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 32%, #5b1d0e 0%, #2a0c06 52%, #120503 100%); }
+  #halo { position: absolute; width: 1500px; height: 1500px; margin: -750px 0 0 -750px; border-radius: 50%;
+          background: radial-gradient(closest-side, rgba(255, 104, 52, 0.26), rgba(255, 104, 52, 0)); }
+  #eclair { position: absolute; inset: 0; background: radial-gradient(60% 45% at 50% 45%, rgba(255, 140, 80, 0.55), rgba(255, 140, 80, 0)); opacity: 0; }
+  #vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%); pointer-events: none; }
+  #grain { position: absolute; inset: -40px; opacity: 0.07; mix-blend-mode: overlay; pointer-events: none; }
+
+  .scene { position: absolute; inset: 0; display: none; }
+  .scene3d { position: absolute; inset: 0; perspective: 2400px; perspective-origin: 50% 42%; }
+
+  /* Téléphone */
+  .tel { position: absolute; left: 50%; top: 50%; width: 592px; height: 1192px; margin: -596px 0 0 -296px;
+         border-radius: 92px; padding: 16px; box-sizing: border-box;
+         background: linear-gradient(145deg, #e2dcd3 0%, #77716a 16%, #2b2826 38%, #4f4b47 60%, #d6cfc6 82%, #807a72 100%);
+         box-shadow: inset 0 0 0 2px #1a1817, inset 0 0 0 6px rgba(255,255,255,0.10), 0 70px 130px rgba(0,0,0,0.55), 0 24px 44px rgba(0,0,0,0.45); }
+  .tel .bouton { position: absolute; width: 6px; border-radius: 3px; background: linear-gradient(90deg, #5d5852, #c9c2b8 50%, #5d5852); }
+  .tel .ecran { position: relative; width: 560px; height: 1160px; border-radius: 76px; overflow: hidden; background: #0c0c0e; }
+  .tel canvas { width: 560px; height: 1160px; display: block; }
+  .tel .ile { position: absolute; top: 18px; left: 50%; width: 152px; height: 44px; margin-left: -76px; border-radius: 22px; background: #000; }
+  .tel .reflet { position: absolute; inset: 0; pointer-events: none;
+                 background: linear-gradient(115deg, rgba(255,255,255,0.13) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 72%, rgba(255,255,255,0.05) 100%); }
+
+  /* Carte agrandie qui sort de l'écran */
+  .carte { position: absolute; left: 50%; top: 50%; border-radius: 30px; overflow: hidden; background: #0c0c0e;
+           box-shadow: 0 0 0 1.5px rgba(255, 214, 150, 0.28), 0 50px 100px rgba(0,0,0,0.62), 0 16px 32px rgba(0,0,0,0.4); }
+  .carte canvas { display: block; width: 100%; height: 100%; }
+
+  /* Titres : DM Sans (texte BonApp) + écriture manuscrite pour l'accent */
+  .titre { position: absolute; top: 318px; left: 40px; right: 40px; text-align: center; }
+  .titre .l1 { font: 700 80px/1.04 "DM Sans", sans-serif; color: #FFF3E0; letter-spacing: -0.02em; }
+  .titre .l2 { font: 400 116px/1.0 "Caveat Brush", cursive; color: #FF7A45; margin-top: 4px;
+               text-shadow: 0 8px 34px rgba(255, 90, 40, 0.35); transform: rotate(-3deg); }
+  .m { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.06em 0.18em; margin-bottom: -0.18em; }
+  .m > span { display: inline-block; }
+
+  /* Carte de fin BonApp */
+  .bonapp { position: absolute; left: 0; right: 0; top: 520px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .logo { display: flex; align-items: center; gap: 30px; }
+  .logo svg { width: 132px; height: 132px; filter: drop-shadow(0 18px 40px rgba(232, 80, 36, 0.45)); }
+  .logo .nom { font: 700 124px/1 "DM Sans", sans-serif; letter-spacing: -0.03em; color: #fff; }
+  .bonapp .l1 { margin-top: 56px; font: 700 66px/1.1 "DM Sans", sans-serif; color: #FFF3E0; letter-spacing: -0.02em; }
+  .bonapp .l2 { font: 400 100px/1.05 "Caveat Brush", cursive; color: #FF7A45; transform: rotate(-3deg); text-shadow: 0 8px 34px rgba(255,90,40,0.35); }
+  .cta { margin-top: 54px; padding: 32px 60px; border-radius: 999px; font: 700 44px/1 "DM Sans", sans-serif; color: #fff;
+         background: linear-gradient(180deg, #F36A35 0%, #D9401D 100%);
+         box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset, 0 22px 60px rgba(230, 76, 32, 0.5); }
+  .coches { margin-top: 30px; display: flex; gap: 36px; font: 500 30px/1 "DM Sans", sans-serif; color: rgba(255,243,224,0.72); }
+  .coches b { color: #4ADE80; font-weight: 700; margin-right: 10px; }
+</style>
+</head>
+<body>
+  <div id="fond"></div>
+  <div id="halo"></div>
+  <div id="eclair"></div>
+  <div id="scenes"></div>
+  <div id="vignette"></div>
+  <canvas id="grain" width="300" height="300"></canvas>
+
+<script>
+// ---------- courbes et outils ----------
+const E = {
+  out: (x) => 1 - Math.pow(1 - x, 5),          // ease-out franc (≈ cubic-bezier(0.23, 1, 0.32, 1))
+  outCubic: (x) => 1 - Math.pow(1 - x, 3),
+  in: (x) => x * x * x,
+  inOut: (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+  sine: (x) => -(Math.cos(Math.PI * x) - 1) / 2,
+  back: (x) => { const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); },
+};
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, d, duree) => clamp((t - d) / duree);
+const mix = (a, b, p) => a + (b - a) * p;
+const POSE0 = { x: 0, y: 0, z: 0, rx: 0, ry: 0, rz: 0, s: 1 };
+const pose = (p) => ({ ...POSE0, ...p });
+const lerpPose = (a, b, p) => { const o = {}; for (const k in POSE0) o[k] = mix(a[k], b[k], p); return o; };
+const tf = (p) => `translate3d(${p.x}px, ${p.y}px, ${p.z}px) rotateX(${p.rx}deg) rotateY(${p.ry}deg) rotateZ(${p.rz}deg) scale(${p.s})`;
+
+const W_SRC = 888, H_ECRAN = 1840, H_BARRE = 104;
+let CFG, SCENES = [];
+
+// ---------- logo BonApp (cloche) ----------
+const LOGO = `<svg viewBox="0 0 132 132" aria-hidden="true">
+  <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EE5E2F"/><stop offset="1" stop-color="#CF3A1B"/></linearGradient></defs>
+  <rect width="132" height="132" rx="32" fill="url(#lg)"/>
+  <circle cx="66" cy="44" r="6.5" fill="#fff"/>
+  <path d="M34 82 A32 32 0 0 1 98 82" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <line x1="27" y1="92" x2="105" y2="92" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+</svg>`;
+
+function mots(texte) {
+  return texte.split(" ").map((m) => `<span class="m"><span>${m}</span></span>`).join(" ");
+}
+
+// ---------- barre d'état propre (remplace celle de l'enregistrement) ----------
+function barreEtat(ctx) {
+  ctx.fillStyle = "#0c0c0e"; ctx.fillRect(0, 0, W_SRC, H_BARRE);
+  ctx.fillStyle = "#fff"; ctx.font = "600 34px 'DM Sans'"; ctx.textBaseline = "alphabetic";
+  ctx.fillText("9:41", 96, 68);
+  // réseau
+  [10, 15, 20, 25].forEach((h, i) => { ctx.beginPath(); ctx.roundRect(662 + i * 11, 70 - h, 7, h, 2); ctx.fill(); });
+  // wifi
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = 4.5; ctx.lineCap = "round";
+  [8, 16, 24].forEach((r) => { ctx.beginPath(); ctx.arc(736, 72, r, -Math.PI * 0.75, -Math.PI * 0.25); ctx.stroke(); });
+  // batterie
+  ctx.lineWidth = 2.5; ctx.strokeStyle = "rgba(255,255,255,0.55)";
+  ctx.beginPath(); ctx.roundRect(772, 46, 52, 26, 8); ctx.stroke();
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.roundRect(776, 50, 40, 18, 5); ctx.fill();
+  ctx.fillStyle = "rgba(255,255,255,0.55)"; ctx.beginPath(); ctx.roundRect(827, 54, 4, 10, 2); ctx.fill();
+}
+
+// ---------- construction ----------
+window.init = async function (cfg) {
+  CFG = cfg;
+  const racine = document.getElementById("scenes");
+  for (const s of cfg.scenes) {
+    const el = document.createElement("div");
+    el.className = "scene";
+    const sc = { ...s, el, cache: -1 };
+    if (s.type === "bonapp") {
+      el.innerHTML = `<div class="bonapp">
+        <div class="logo"><span data-a="icone">${LOGO}</span><span class="nom m"><span data-a="nom">BonApp</span></span></div>
+        <div class="l1" data-a="l1">${mots(s.l1)}</div>
+        <div class="l2" data-a="l2">${mots(s.l2)}</div>
+        <div class="cta" data-a="cta">${s.bouton}</div>
+        <div class="coches" data-a="coches">${s.coches.map((c) => `<span><b>✓</b>${c}</span>`).join("")}</div>
+      </div>`;
+    } else {
+      el.innerHTML = `
+        <div class="scene3d">
+          <div class="tel">
+            <i class="bouton" style="left:-5px; top:250px; height:56px"></i>
+            <i class="bouton" style="left:-5px; top:340px; height:96px"></i>
+            <i class="bouton" style="left:-5px; top:456px; height:96px"></i>
+            <i class="bouton" style="right:-5px; top:380px; height:140px"></i>
+            <div class="ecran"><canvas width="${W_SRC}" height="${H_ECRAN}"></canvas><div class="ile"></div><div class="reflet"></div></div>
+          </div>
+          ${s.carte ? `<div class="carte"><canvas width="${s.carte.zone[2]}" height="${s.carte.zone[3]}"></canvas></div>` : ""}
+        </div>
+        ${s.titre ? `<div class="titre"><div class="l1">${mots(s.titre.l1)}</div><div class="l2">${mots(s.titre.l2)}</div></div>` : ""}`;
+      sc.tel = el.querySelector(".tel");
+      sc.ecran = el.querySelector(".tel canvas");
+      sc.carteEl = el.querySelector(".carte");
+      sc.carteCv = el.querySelector(".carte canvas");
+      if (sc.carteEl) {
+        const [, , w, h] = s.carte.zone;
+        sc.carteEl.style.width = s.carte.largeur + "px";
+        sc.carteEl.style.height = (s.carte.largeur * h) / w + "px";
+        sc.carteEl.style.margin = `${(-s.carte.largeur * h) / w / 2}px 0 0 ${-s.carte.largeur / 2}px`;
+      }
+      sc.hors = document.createElement("canvas");
+      sc.hors.width = W_SRC; sc.hors.height = 1920;
+    }
+    racine.appendChild(el);
+    SCENES.push(sc);
+  }
+  // grain
+  const g = document.getElementById("grain"), gc = g.getContext("2d"), im = gc.createImageData(300, 300);
+  for (let i = 0; i < im.data.length; i += 4) { const v = Math.random() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+  gc.putImageData(im, 0, 0);
+  g.style.width = "1160px"; g.style.height = "2000px"; g.style.imageRendering = "pixelated";
+  await document.fonts.ready;
+  await Promise.all([document.fonts.load("700 80px 'DM Sans'"), document.fonts.load("600 34px 'DM Sans'"), document.fonts.load("116px 'Caveat Brush'")]);
+  return true;
+};
+
+// ---------- images de l'app ----------
+function chargerImage(url) {
+  return new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = url; });
+}
+
+function flouter(ctx, [x, y, w, h]) {
+  // mosaïque très douce : illisible, mais propre à l'œil
+  const t = document.createElement("canvas");
+  t.width = Math.max(1, Math.round(w / 18)); t.height = Math.max(1, Math.round(h / 18));
+  const tc = t.getContext("2d"); tc.imageSmoothingQuality = "high";
+  tc.drawImage(ctx.canvas, x, y, w, h, 0, 0, t.width, t.height);
+  ctx.save(); ctx.beginPath(); ctx.roundRect(x, y, w, h, 14); ctx.clip();
+  ctx.imageSmoothingEnabled = true; ctx.filter = "blur(6px)";
+  ctx.drawImage(t, 0, 0, t.width, t.height, x - 6, y - 6, w + 12, h + 12);
+  ctx.restore();
+}
+
+async function dessinerEcran(sc, t) {
+  let idx = 1;
+  if (sc.source.type === "video") {
+    const n = sc.nbImages;
+    idx = 1 + clamp(Math.floor((t - sc.debut) * (sc.source.vitesse || 1) * CFG.fpsSource), 0, n - 1);
+  }
+  if (idx === sc.cache) return;
+  sc.cache = idx;
+  const img = await chargerImage(`${CFG.images}/${sc.id}/${String(idx).padStart(5, "0")}.jpg`);
+  const hc = sc.hors.getContext("2d");
+  hc.drawImage(img, 0, 0, W_SRC, 1920);
+  for (const r of sc.flous || []) flouter(hc, r);
+
+  // écran du téléphone : barre d'état propre + zone utile de l'app + bas d'écran
+  const ec = sc.ecran.getContext("2d");
+  ec.fillStyle = "#0c0c0e"; ec.fillRect(0, 0, W_SRC, H_ECRAN);
+  const { haut, bas } = sc.ecranZone;
+  const h = Math.min(bas - haut, H_ECRAN - H_BARRE - 30);
+  ec.drawImage(sc.hors, 0, haut, W_SRC, h, 0, H_BARRE, W_SRC, h);
+  const fin = H_BARRE + h;
+  const dg = ec.createLinearGradient(0, fin - 110, 0, fin);
+  dg.addColorStop(0, "rgba(12,12,14,0)"); dg.addColorStop(1, "rgba(12,12,14,1)");
+  ec.fillStyle = dg; ec.fillRect(0, fin - 110, W_SRC, 110);
+  barreEtat(ec);
+  ec.fillStyle = "rgba(255,255,255,0.45)"; ec.beginPath(); ec.roundRect(W_SRC / 2 - 140, H_ECRAN - 34, 280, 10, 5); ec.fill();
+
+  if (sc.carteCv) {
+    const [x, y, w, hh] = sc.carte.zone;
+    const cc = sc.carteCv.getContext("2d");
+    cc.drawImage(sc.hors, x, y, w, hh, 0, 0, w, hh);
+  }
+}
+
+// ---------- placement à l'instant t ----------
+function poserTitre(sc, tl) {
+  const el = sc.el.querySelector(".titre");
+  if (!el) return;
+  const d0 = sc.titre.a ?? 0.15;
+  const lignes = [...el.children];
+  let k = 0;
+  lignes.forEach((ligne, li) => {
+    ligne.querySelectorAll(".m > span").forEach((w) => {
+      const p = E.out(prog(tl, d0 + li * 0.14 + k * 0.06, 0.55));
+      w.style.transform = `translateY(${(1 - p) * 115}%)`;
+      k++;
+    });
+  });
+}
+
+function poserBonapp(sc, tl) {
+  const q = (sel) => sc.el.querySelector(`[data-a="${sel}"]`);
+  const pi = E.back(prog(tl, 0.0, 0.5));
+  q("icone").style.display = "inline-block";
+  q("icone").style.transform = `scale(${mix(0.4, 1, pi)}) rotate(${mix(-14, 0, E.out(prog(tl, 0, 0.6)))}deg)`;
+  q("icone").style.opacity = E.outCubic(prog(tl, 0, 0.2));
+  q("nom").style.transform = `translateY(${(1 - E.out(prog(tl, 0.08, 0.55))) * 115}%)`;
+  ["l1", "l2"].forEach((cle, li) => {
+    q(cle).querySelectorAll(".m > span").forEach((w, k) => {
+      const p = E.out(prog(tl, 0.22 + li * 0.16 + k * 0.05, 0.55));
+      w.style.transform = `translateY(${(1 - p) * 115}%)`;
+    });
+  });
+  const pc = prog(tl, 0.55, 0.5);
+  q("cta").style.opacity = E.outCubic(pc);
+  q("cta").style.transform = `scale(${mix(0.85, 1, E.back(pc))})`;
+  q("coches").style.opacity = E.outCubic(prog(tl, 0.75, 0.4));
+}
+
+function poserScene(sc, t) {
+  const tl = t - sc.debut;
+  const duree = sc.fin - sc.debut;
+  if (sc.type === "bonapp") { poserBonapp(sc, tl); return; }
+
+  // téléphone : entrée propre à la scène, puis lente dérive de caméra
+  const de = pose(sc.telephone.de), a = pose(sc.telephone.a);
+  let p = lerpPose(de, a, E.sine(clamp(tl / duree)));
+  if (sc.telephone.entree) {
+    const e = E.out(prog(tl, 0, sc.telephone.entree.duree || 0.9));
+    p = lerpPose(pose(sc.telephone.entree.de), p, e);
+  }
+  let flouTel = 0, lum = 1;
+  if (sc.carte) {
+    const pc = prog(tl, sc.carte.a, 0.55);
+    const vis = tl >= sc.carte.a;
+    const cp = lerpPose(pose(sc.carte.pose), pose(sc.carte.derive || sc.carte.pose), E.sine(prog(tl, sc.carte.a, duree - sc.carte.a)));
+    const pop = E.back(pc);
+    const c = { ...cp, z: mix(cp.z - 260, cp.z, E.out(pc)), s: mix(0.55, 1, pop) * cp.s };
+    sc.carteEl.style.transform = tf(c);
+    sc.carteEl.style.opacity = vis ? E.outCubic(prog(tl, sc.carte.a, 0.18)) : 0;
+    const pf = E.outCubic(prog(tl, sc.carte.a + 0.05, 0.45));
+    flouTel = 5 * pf; lum = mix(1, 0.62, pf);
+  }
+  sc.tel.style.transform = tf(p);
+  sc.tel.style.filter = flouTel > 0.01 ? `blur(${flouTel.toFixed(2)}px) brightness(${lum.toFixed(3)})` : "none";
+  poserTitre(sc, tl);
+}
+
+window.seek = async function (t, i) {
+  // halo qui respire
+  const halo = document.getElementById("halo");
+  halo.style.left = 540 + 170 * Math.sin(t * 0.35) + "px";
+  halo.style.top = 760 + 90 * Math.cos(t * 0.27) + "px";
+  // grain qui bouge à chaque image
+  const g = document.getElementById("grain");
+  g.style.transform = `translate(${((i * 37) % 40) - 20}px, ${((i * 53) % 40) - 20}px)`;
+  // éclair au coup fort de la carte BonApp
+  const fb = SCENES.find((s) => s.type === "bonapp");
+  document.getElementById("eclair").style.opacity = fb ? (1 - E.outCubic(prog(t, fb.debut, 0.5))) * (t >= fb.debut ? 0.8 : 0) : 0;
+
+  const travail = [];
+  SCENES.forEach((sc, k) => {
+    const suivante = SCENES[k + 1];
+    const T = sc.fin;
+    // sortie : glissé rapide vers la gauche (ou zoom avant vers la carte BonApp)
+    let x = 0, flou = 0, op = 1, s = 1;
+    const sortieZoom = suivante && suivante.type === "bonapp";
+    if (suivante) {
+      const p = E.in(prog(t, T - 0.22, 0.24));
+      if (sortieZoom) { s = 1 + 0.6 * p; op = 1 - p; flou = 14 * p; }
+      else { x = -1250 * p; flou = 16 * p; }
+    }
+    // entrée : glissé depuis la droite (sauf 1re scène et carte BonApp)
+    if (k > 0 && sc.type !== "bonapp") {
+      const q = E.out(prog(t, sc.debut - 0.06, 0.5));
+      x += 1250 * (1 - q); flou += 16 * Math.pow(1 - q, 1.5);
+    }
+    const visible = t >= sc.debut - 0.06 && (suivante ? t < T + (sortieZoom ? 0.12 : 0.03) : true);
+    sc.el.style.display = visible ? "block" : "none";
+    if (!visible) return;
+    sc.el.style.transform = `translateX(${x.toFixed(1)}px) scale(${s.toFixed(4)})`;
+    sc.el.style.opacity = op;
+    sc.el.style.filter = flou > 0.05 ? `blur(${flou.toFixed(2)}px)` : "none";
+    poserScene(sc, t);
+    if (sc.type !== "bonapp") travail.push(dessinerEcran(sc, t));
+  });
+  await Promise.all(travail);
+  return true;
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Habillage BIMDIGITAL — calque transparent 1080×1920</title>
+<!--
+  Calque d'habillage BIMDIGITAL, rendu image par image par montage/monter.js.
+  - window.init(cfg) remplit les textes à partir du projet (projets/*.json).
+  - window.seek(t) place chaque élément à l'instant t (en secondes) et renvoie
+    une clé d'état : deux images avec la même clé sont identiques.
+  Ouvrir ce fichier dans un navigateur affiche un aperçu animé (?apercu).
+-->
+<style>
+  @font-face { font-family: "League Spartan"; src: url("polices/LeagueSpartan-Variable.ttf") format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Poppins"; src: url("polices/Poppins-Medium.ttf") format("truetype"); font-weight: 500; }
+  @font-face { font-family: "Poppins"; src: url("polices/Poppins-SemiBold.ttf") format("truetype"); font-weight: 600; }
+
+  :root {
+    --red: #D62828;
+    --red-dark: #A91E1E;
+    --cream: #FFF3E0;
+    --ink: #1F1A17;
+    --muted: #5E544D;
+  }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body { position: relative; font-family: "Poppins", sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  body.apercu { background: #3a120a; }
+  [data-anim] { will-change: transform, opacity; opacity: 0; }
+
+  .wordmark { font-family: "League Spartan", sans-serif; font-weight: 800; letter-spacing: 0.02em; line-height: 1; }
+  .wordmark span { font-weight: 600; opacity: 0.85; }
+
+  /* 1. Accroche : surtitre rouge + carte crème, tiers haut */
+  #accroche { position: absolute; left: 0; right: 0; top: 296px; display: flex; flex-direction: column; align-items: center; gap: 22px; transform-origin: 50% 0; }
+  .surtitre {
+    background: var(--red); color: #fff;
+    font: 600 30px/1 "Poppins", sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 15px 28px 12px; border-radius: 999px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+  .carte-accroche {
+    background: var(--cream); color: var(--ink);
+    font: 800 84px/0.98 "League Spartan", sans-serif; text-align: center;
+    padding: 60px 46px 54px; border-radius: 30px; max-width: 900px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+  }
+  .carte-accroche em { font-style: normal; color: var(--red); }
+
+  /* 2. Signature : pastille BIMDIGITAL en haut à gauche */
+  #signature {
+    position: absolute; left: 44px; top: 226px;
+    display: flex; align-items: center; gap: 12px;
+    background: rgba(31, 26, 23, 0.62); padding: 12px 22px 10px 14px; border-radius: 999px;
+  }
+  #signature i { display: block; width: 20px; height: 20px; border-radius: 6px; background: var(--red); margin-top: -2px; }
+  #signature .wordmark { font-size: 28px; }
+
+  /* 3. Carte de fin : panneau rouge plein écran */
+  #fin {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 70% at 50% 0%, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0) 60%),
+      linear-gradient(180deg, var(--red) 0%, var(--red) 55%, var(--red-dark) 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding-bottom: 360px; box-sizing: border-box; text-align: center;
+  }
+  #fin .wordmark { font-size: 148px; }
+  .slogan { margin-top: 26px; font: 500 40px/1.3 "Poppins", sans-serif; color: var(--cream); }
+  .carte-appel {
+    margin-top: 68px; background: #fff; border-radius: 32px; padding: 40px 50px 36px;
+    box-shadow: 0 24px 60px rgba(70, 10, 10, 0.35);
+  }
+  .carte-appel .question { font: 600 34px/1.3 "Poppins", sans-serif; color: var(--muted); }
+  .carte-appel .appel { margin-top: 12px; font: 800 80px/1 "League Spartan", sans-serif; color: var(--red); white-space: nowrap; }
+  .compte { margin-top: 54px; display: flex; align-items: center; gap: 16px; font: 600 42px/1 "Poppins", sans-serif; }
+  .compte svg { width: 40px; height: 40px; fill: #fff; }
+</style>
+</head>
+<body>
+  <div id="accroche" data-anim>
+    <div class="surtitre" id="surtitre"></div>
+    <div class="carte-accroche" id="texte-accroche"></div>
+  </div>
+
+  <div id="signature" data-anim><i></i><div class="wordmark">BIM<span>DIGITAL</span></div></div>
+
+  <div id="fin" data-anim>
+    <div class="wordmark" data-enfant>BIM<span>DIGITAL</span></div>
+    <div class="slogan" id="slogan" data-enfant></div>
+    <div class="carte-appel" id="carte-appel" data-enfant>
+      <div class="question" id="question"></div>
+      <div class="appel" id="appel"></div>
+    </div>
+    <div class="compte" data-enfant>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.66 1.03c1.64-.03 3.26-.01 4.89-.03.05 2.03.88 3.86 2.19 5.21 1.41 1.27 3.25 2.1 5.27 2.24v5.04c-1.91-.05-3.71-.49-5.33-1.25-.78-.38-1.45-.76-2.08-1.2-.01 3.65.01 7.3-.03 10.93-.1 1.85-.72 3.54-1.71 4.95-1.65 2.37-4.33 3.92-7.37 4.01-.12.01-.27.01-.41.01-1.73 0-3.35-.48-4.73-1.32-2.51-1.51-4.24-4.09-4.56-7.09-.03-.63-.04-1.25-.01-1.86.49-4.78 4.49-8.48 9.36-8.48.55 0 1.08.05 1.6.14.03 1.85-.05 3.7-.05 5.55-.42-.15-.91-.24-1.42-.24-1.87 0-3.46 1.19-4.05 2.86-.13.43-.21.92-.21 1.43 0 .21.01.41.04.61.33 2.05 2.09 3.59 4.2 3.59.06 0 .12 0 .18-.01 1.46-.04 2.73-.83 3.45-1.99.27-.37.45-.82.51-1.31.13-2.24.08-4.46.09-6.7.01-5.03-.01-10.05.03-15.07z"/></svg>
+      <span id="compte"></span>
+    </div>
+  </div>
+
+<script>
+  // Courbes : entrée en ease-out franc, sortie en ease-in rapide.
+  const ease = {
+    out: (x) => 1 - Math.pow(1 - x, 5),
+    outCubic: (x) => 1 - Math.pow(1 - x, 3),
+    in: (x) => x * x * x,
+  };
+  const clamp = (x) => Math.max(0, Math.min(1, x));
+  const prog = (t, debut, duree) => clamp((t - debut) / duree);
+  const r3 = (x) => Math.round(x * 1000) / 1000;
+
+  let CFG = null;
+  const $ = (id) => document.getElementById(id);
+
+  window.init = function (cfg) {
+    CFG = cfg;
+    $("surtitre").textContent = cfg.accroche.surtitre;
+    $("texte-accroche").innerHTML = cfg.accroche.texte; // HTML du projet : <br>, <em>, &nbsp;
+    $("slogan").textContent = cfg.fin.slogan;
+    $("question").textContent = cfg.fin.question;
+    $("appel").textContent = cfg.fin.appel;
+    $("compte").textContent = cfg.fin.compte;
+    return document.fonts.ready.then(() => true);
+  };
+
+  function poser(el, { y = 0, s = 1, o = 1 }) {
+    el.style.opacity = o;
+    el.style.transform = `translateY(${y}px) scale(${s})`;
+  }
+
+  window.seek = function (t) {
+    const a = CFG.accroche, sig = CFG.signature, f = CFG.fin;
+    const etat = [];
+
+    // 1. Accroche : lisible dès la 1re image (couverture TikTok), léger « punch » 1,06 → 1.
+    {
+      const pin = ease.out(prog(t, a.debut, 0.35));
+      const pout = ease.in(prog(t, a.fin, 0.22));
+      const visible = t >= a.debut && t < a.fin + 0.22;
+      const v = visible ? { o: r3(1 - pout), s: r3(1.06 - 0.06 * pin), y: r3(-28 * pout) } : { o: 0, s: 1, y: 0 };
+      poser($("accroche"), v); etat.push(v.o, v.s, v.y);
+    }
+
+    // 2. Signature : apparaît après l'accroche, reste jusqu'à la carte de fin.
+    {
+      const p = ease.outCubic(prog(t, sig.debut, 0.35));
+      const v = t >= sig.debut && t < f.debut + 0.6 ? { o: r3(p), y: r3(-10 * (1 - p)) } : { o: 0, y: 0 };
+      poser($("signature"), v); etat.push(v.o, v.y);
+    }
+
+    // 3. Carte de fin : le panneau monte du bas, puis les éléments arrivent en cascade.
+    {
+      const p = ease.out(prog(t, f.debut, 0.55));
+      const v = t >= f.debut ? { o: 1, y: r3(1920 * (1 - p)) } : { o: 0, y: 1920 };
+      poser($("fin"), v); etat.push(v.o, v.y);
+      const retards = [0.16, 0.24, 0.34, 0.46];
+      document.querySelectorAll("#fin [data-enfant]").forEach((el, i) => {
+        const q = prog(t, f.debut + retards[i], 0.45);
+        const w = { o: r3(ease.outCubic(q)), y: r3(36 * (1 - ease.out(q))), s: 1 };
+        if (el.id === "carte-appel") {
+          w.s = r3(0.94 + 0.06 * ease.out(q));
+          // Une seule impulsion d'attention sur l'appel à l'action.
+          w.s = r3(w.s + 0.035 * Math.sin(Math.PI * prog(t, f.debut + 1.7, 0.45)));
+        }
+        poser(el, w); etat.push(w.o, w.y, w.s);
+      });
+    }
+    return etat.join(",");
+  };
+
+  // Aperçu dans un navigateur : fichier ouvert avec ?apercu
+  if (location.search.includes("apercu")) {
+    document.body.classList.add("apercu");
+    fetch("../projets/bonapp-promo.json").then((r) => r.json()).then(async (p) => {
+      await window.init(p.habillage);
+      const fondu = p.audio.fondu_raccord || 0;
+      const duree = p.audio.morceaux.reduce((s, [a, b]) => s + (b - a), 0) - fondu * (p.audio.morceaux.length - 1);
+      const debut = performance.now();
+      const boucle = () => { window.seek(((performance.now() - debut) / 1000) % duree); requestAnimationFrame(boucle); };
+      boucle();
+    });
+  }
+</script>
+</body>
+</html>

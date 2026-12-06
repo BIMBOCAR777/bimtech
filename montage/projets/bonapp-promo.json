@@ -1,0 +1,40 @@
+{
+  "nom": "bonapp-promo",
+  "description": "Vidéo promo BonApp (enregistrement d'écran iPhone du 06/12/2026) habillée BIMDIGITAL pour TikTok / statut WhatsApp.",
+  "source": "../sources/ScreenRecording_12-06-2026_16-03-35_1.mp4",
+  "sortie": "../sorties/bonapp-promo-bimdigital-9x16.mp4",
+
+  "cadrage": {
+    "note": "Zone de la vidéo dans l'enregistrement, sous la croix de fermeture du lecteur, recadrée en 9:16.",
+    "x": 95, "y": 540, "largeur": 982, "hauteur": 1746
+  },
+
+  "video": {
+    "note": "Instant de la source (en s) affiché à 0 s : les boutons du lecteur ont disparu à 1,30 s.",
+    "debut": 1.32
+  },
+
+  "audio": {
+    "note": "Morceaux de la musique source, mis bout à bout. Le 2e reprend une mesure (2,035 s) plus tôt pour finir sur la vraie fin du morceau, et son coup fort tombe sur la carte de fin.",
+    "morceaux": [[1.32, 15.255], [13.22, 16.585]],
+    "fondu_raccord": 0.04,
+    "loudness_lufs": -14
+  },
+
+  "habillage": {
+    "accroche": {
+      "debut": 0,
+      "fin": 2.05,
+      "surtitre": "Restaurateurs de Bamako",
+      "texte": "Encore les commandes<br>sur un <em>cahier</em>&nbsp;?"
+    },
+    "signature": { "debut": 2.35 },
+    "fin": {
+      "debut": 13.93,
+      "slogan": "On digitalise les commerces du Mali",
+      "question": "Tu veux BonApp pour ton resto\u00a0?",
+      "appel": "Commente «\u00a0RESTO\u00a0»",
+      "compte": "@bimtech1"
+    }
+  }
+}

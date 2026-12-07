@@ -1,0 +1,428 @@
+[
+{
+"text": "[excited]",
+"type": "word",
+"start": 0,
+"end": 0.067
+},
+{
+"text": "Auto",
+"type": "word",
+"start": 0.08,
+"end": 0.32
+},
+{
+"text": "24",
+"type": "word",
+"start": 0.4,
+"end": 0.88
+},
+{
+"text": "!",
+"type": "word",
+"start": 1.2,
+"end": 1.24
+},
+{
+"text": "L'automobile",
+"type": "word",
+"start": 1.28,
+"end": 1.84
+},
+{
+"text": "du",
+"type": "word",
+"start": 1.88,
+"end": 1.92
+},
+{
+"text": "monde,",
+"type": "word",
+"start": 2,
+"end": 2.4
+},
+{
+"text": "livrée",
+"type": "word",
+"start": 2.48,
+"end": 2.8
+},
+{
+"text": "à",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "Bamako.",
+"type": "word",
+"start": 3,
+"end": 3.76
+},
+{
+"text": "[confident]",
+"type": "word",
+"start": 3.773,
+"end": 3.827
+},
+{
+"text": "Neuve",
+"type": "word",
+"start": 3.84,
+"end": 4
+},
+{
+"text": "ou",
+"type": "word",
+"start": 4.04,
+"end": 4.08
+},
+{
+"text": "d'occasion,",
+"type": "word",
+"start": 4.12,
+"end": 4.8
+},
+{
+"text": "choisissez",
+"type": "word",
+"start": 4.88,
+"end": 5.28
+},
+{
+"text": "votre",
+"type": "word",
+"start": 5.32,
+"end": 5.52
+},
+{
+"text": "voiture",
+"type": "word",
+"start": 5.56,
+"end": 5.92
+},
+{
+"text": "dans",
+"type": "word",
+"start": 5.947,
+"end": 6
+},
+{
+"text": "notre",
+"type": "word",
+"start": 6.08,
+"end": 6.24
+},
+{
+"text": "catalogue...",
+"type": "word",
+"start": 6.32,
+"end": 7.04
+},
+{
+"text": "ou",
+"type": "word",
+"start": 7.08,
+"end": 7.12
+},
+{
+"text": "faites-la",
+"type": "word",
+"start": 7.2,
+"end": 7.44
+},
+{
+"text": "importer",
+"type": "word",
+"start": 7.6,
+"end": 7.84
+},
+{
+"text": "des",
+"type": "word",
+"start": 7.92,
+"end": 8
+},
+{
+"text": "États-Unis,",
+"type": "word",
+"start": 8.08,
+"end": 8.72
+},
+{
+"text": "de",
+"type": "word",
+"start": 8.76,
+"end": 8.8
+},
+{
+"text": "Dubaï",
+"type": "word",
+"start": 8.88,
+"end": 9.36
+},
+{
+"text": "ou",
+"type": "word",
+"start": 9.4,
+"end": 9.44
+},
+{
+"text": "de",
+"type": "word",
+"start": 9.52,
+"end": 9.6
+},
+{
+"text": "Chine.",
+"type": "word",
+"start": 9.68,
+"end": 10.24
+},
+{
+"text": "[warmly]",
+"type": "word",
+"start": 10.274,
+"end": 10.411
+},
+{
+"text": "Commandez",
+"type": "word",
+"start": 10.446,
+"end": 10.64
+},
+{
+"text": "directement",
+"type": "word",
+"start": 10.8,
+"end": 11.12
+},
+{
+"text": "sur",
+"type": "word",
+"start": 11.2,
+"end": 11.28
+},
+{
+"text": "le",
+"type": "word",
+"start": 11.32,
+"end": 11.36
+},
+{
+"text": "site",
+"type": "word",
+"start": 11.44,
+"end": 11.68
+},
+{
+"text": ":",
+"type": "word",
+"start": 11.92,
+"end": 11.947
+},
+{
+"text": "vous",
+"type": "word",
+"start": 11.973,
+"end": 12
+},
+{
+"text": "êtes",
+"type": "word",
+"start": 12.08,
+"end": 12.16
+},
+{
+"text": "mis",
+"type": "word",
+"start": 12.24,
+"end": 12.32
+},
+{
+"text": "en",
+"type": "word",
+"start": 12.36,
+"end": 12.4
+},
+{
+"text": "relation",
+"type": "word",
+"start": 12.6,
+"end": 12.8
+},
+{
+"text": "avec",
+"type": "word",
+"start": 12.92,
+"end": 13.04
+},
+{
+"text": "un",
+"type": "word",
+"start": 13.08,
+"end": 13.12
+},
+{
+"text": "expert",
+"type": "word",
+"start": 13.28,
+"end": 13.44
+},
+{
+"text": "Auto",
+"type": "word",
+"start": 13.6,
+"end": 13.76
+},
+{
+"text": "24,",
+"type": "word",
+"start": 13.84,
+"end": 14.4
+},
+{
+"text": "qui",
+"type": "word",
+"start": 14.48,
+"end": 14.56
+},
+{
+"text": "valide",
+"type": "word",
+"start": 14.64,
+"end": 14.88
+},
+{
+"text": "votre",
+"type": "word",
+"start": 14.92,
+"end": 15.12
+},
+{
+"text": "commande",
+"type": "word",
+"start": 15.2,
+"end": 15.44
+},
+{
+"text": "avec",
+"type": "word",
+"start": 15.56,
+"end": 15.68
+},
+{
+"text": "vous.",
+"type": "word",
+"start": 15.76,
+"end": 16.16
+},
+{
+"text": "[confident]",
+"type": "word",
+"start": 16.183,
+"end": 16.274
+},
+{
+"text": "Achat,",
+"type": "word",
+"start": 16.297,
+"end": 16.72
+},
+{
+"text": "transport,",
+"type": "word",
+"start": 17,
+"end": 17.44
+},
+{
+"text": "dédouanement",
+"type": "word",
+"start": 17.493,
+"end": 17.92
+},
+{
+"text": ":",
+"type": "word",
+"start": 18.24,
+"end": 18.267
+},
+{
+"text": "on",
+"type": "word",
+"start": 18.293,
+"end": 18.32
+},
+{
+"text": "s'occupe",
+"type": "word",
+"start": 18.4,
+"end": 18.72
+},
+{
+"text": "de",
+"type": "word",
+"start": 18.8,
+"end": 18.88
+},
+{
+"text": "tout.",
+"type": "word",
+"start": 18.96,
+"end": 19.36
+},
+{
+"text": "[excited]",
+"type": "word",
+"start": 19.394,
+"end": 19.531
+},
+{
+"text": "Auto",
+"type": "word",
+"start": 19.566,
+"end": 19.6
+},
+{
+"text": "24.",
+"type": "word",
+"start": 19.68,
+"end": 20.4
+},
+{
+"text": "De",
+"type": "word",
+"start": 20.44,
+"end": 20.48
+},
+{
+"text": "la",
+"type": "word",
+"start": 20.56,
+"end": 20.64
+},
+{
+"text": "commande...",
+"type": "word",
+"start": 20.72,
+"end": 21.413
+},
+{
+"text": "aux",
+"type": "word",
+"start": 21.467,
+"end": 21.52
+},
+{
+"text": "clés",
+"type": "word",
+"start": 21.6,
+"end": 21.76
+},
+{
+"text": "!",
+"type": "word",
+"start": 21.84,
+"end": 22.08
+}
+]

@@ -1,0 +1,860 @@
+{
+ "id": "EP02",
+ "engine": "style2",
+ "episode": "02/30",
+ "title": "Le menu taché",
+ "slug": "le-menu-tache",
+ "file": "bonapp_ep02_le-menu-tache.mp4",
+ "bloc": "Le problème et la promesse",
+ "objectif": "Montrer le coût et la honte du menu papier, puis la carte en ligne modifiable en un clic.",
+ "hook": "Le poulet a augmenté. Ton menu, lui, non.",
+ "caption": "Ton menu papier te coûte plus cher que tu crois 🧾 Épisode 2/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #menudigital #QRcode",
+ "words": true,
+ "target": 54,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Le prix du poulet a encore augmenté au marché."
+  },
+  {
+   "vo": "Et toi, tu retournes chez l'imprimeur ?"
+  },
+  {
+   "vo": "En attendant, tes clients lisent des prix raturés au stylo, sur un menu taché de sauce."
+  },
+  {
+   "vo": "Franchement, ça ne donne pas envie."
+  },
+  {
+   "vo": "Nouveau plat, plat épuisé, nouveau prix : à chaque fois, c'est la même galère."
+  },
+  {
+   "vo": "Et le même billet à donner à l'imprimeur."
+  },
+  {
+   "vo": "Avec BonApp, ta carte est en ligne."
+  },
+  {
+   "vo": "Tu l'ouvres sur ton téléphone, tu changes le prix, tu enregistres."
+  },
+  {
+   "vo": "C'est à jour sur toutes les tables, en une seconde."
+  },
+  {
+   "vo": "Et le QR code, lui, ne change jamais : tu l'imprimes une seule fois."
+  },
+  {
+   "vo": "Un plat du jour ?"
+  },
+  {
+   "vo": "Tu l'ajoutes avec une photo."
+  },
+  {
+   "vo": "Plus de capitaine ?"
+  },
+  {
+   "vo": "Tu le retires de la carte d'un clic."
+  },
+  {
+   "vo": "Fini les menus tachés."
+  },
+  {
+   "vo": "Prochain épisode : les comptes du soir qui ne tombent jamais juste."
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 1,
+   "at": 0,
+   "mood": "tension"
+  },
+  {
+   "scene": 3,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · Le menu papier taché (réel -> dessin)",
+   "beat": 0,
+   "kw": [
+    "augmenté",
+    "imprimeur"
+   ],
+   "els": [
+    {
+     "type": "title",
+     "text": "Le poulet a augmenté.",
+     "kw": "Ton menu, lui, non.",
+     "y": 34,
+     "size": 52,
+     "kwSize": 90,
+     "at": -1,
+     "wiggle": 0.35
+    },
+    {
+     "type": "photo",
+     "draw": "papermenu",
+     "x": 24,
+     "y": 280,
+     "w": 520,
+     "h": 650,
+     "at": 0.05,
+     "title": "Menu",
+     "titleSize": 80,
+     "fs": 33,
+     "rowY0": 150,
+     "rowH": 70,
+     "padX": 40,
+     "items": [
+      {
+       "n": "Attiéké poisson",
+       "p": "2 500"
+      },
+      {
+       "n": "Poulet braisé",
+       "p": "3 000"
+      },
+      {
+       "n": "Capitaine braisé",
+       "p": "5 000"
+      },
+      {
+       "n": "Riz gras",
+       "p": "1 500"
+      },
+      {
+       "n": "Alloco",
+       "p": "1 000"
+      }
+     ],
+     "stains": [
+      {
+       "x": 330,
+       "y": 300,
+       "w": 200,
+       "h": 190
+      },
+      {
+       "k": "stain2",
+       "x": 60,
+       "y": 540,
+       "w": 120,
+       "h": 80
+      },
+      {
+       "k": "stain2",
+       "x": 400,
+       "y": 90,
+       "w": 40,
+       "h": 34
+      }
+     ],
+     "plate": {
+      "img": "poulet",
+      "x": 300,
+      "y": 458,
+      "d": 190,
+      "at": "marché"
+     }
+    },
+    {
+     "type": "chip",
+     "icon": "basket",
+     "sub": "au marché",
+     "text": "le poulet a augmenté",
+     "tone": "red",
+     "x": 572,
+     "y": 290,
+     "w": 440,
+     "size": 31,
+     "at": "augmenté"
+    },
+    {
+     "type": "chip",
+     "icon": "menuStain",
+     "sub": "ton menu papier",
+     "text": "n'a pas bougé",
+     "x": 572,
+     "y": 450,
+     "w": 440,
+     "size": 31,
+     "at": "marché"
+    },
+    {
+     "type": "chip",
+     "icon": "printer",
+     "sub": "et toi ?",
+     "text": "retour chez l'imprimeur",
+     "tone": "orange",
+     "x": 572,
+     "y": 610,
+     "w": 440,
+     "size": 31,
+     "at": "retournes"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "basket",
+     "label": "le poulet",
+     "at": "poulet"
+    },
+    {
+     "icon": "tag",
+     "label": "prix en hausse",
+     "at": "augmenté"
+    },
+    {
+     "icon": "printer",
+     "label": "l'imprimeur",
+     "at": "imprimeur"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "crowd",
+     "at": 0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "name": "2 · Prix raturés au stylo",
+   "beat": 2,
+   "pill": "prix raturés au stylo 😬",
+   "kw": [
+    "raturés",
+    "envie"
+   ],
+   "els": [
+    {
+     "type": "photo",
+     "draw": "papermenu",
+     "x": 40,
+     "y": 110,
+     "w": 600,
+     "h": 560,
+     "at": 0,
+     "title": "Menu",
+     "titleSize": 74,
+     "fs": 40,
+     "rowY0": 150,
+     "rowH": 96,
+     "padX": 40,
+     "items": [
+      {
+       "n": "Attiéké poisson",
+       "p": "2 500"
+      },
+      {
+       "n": "Poulet braisé",
+       "p": "3 000"
+      },
+      {
+       "n": "Capitaine",
+       "p": "5 000"
+      },
+      {
+       "n": "Riz gras",
+       "p": "1 500"
+      }
+     ],
+     "stains": [
+      {
+       "x": 360,
+       "y": 300,
+       "w": 260,
+       "h": 240
+      },
+      {
+       "k": "stain2",
+       "x": 60,
+       "y": 470,
+       "w": 140,
+       "h": 70
+      },
+      {
+       "k": "stain2",
+       "x": 480,
+       "y": 110,
+       "w": 50,
+       "h": 40
+      }
+     ],
+     "edit": {
+      "row": 1,
+      "to": "3 500",
+      "at": "raturés",
+      "writeAt": "stylo"
+     }
+    },
+    {
+     "type": "photo",
+     "draw": "reader",
+     "x": 664,
+     "y": 110,
+     "w": 332,
+     "h": 560,
+     "at": "clients",
+     "squintAt": "lisent"
+    },
+    {
+     "type": "chip",
+     "icon": "pen",
+     "sub": "des prix",
+     "text": "raturés au stylo",
+     "tone": "red",
+     "x": 40,
+     "y": 704,
+     "w": 470,
+     "at": "raturés"
+    },
+    {
+     "type": "chip",
+     "icon": "menuStain",
+     "sub": "un menu",
+     "text": "taché de sauce",
+     "x": 526,
+     "y": 704,
+     "w": 470,
+     "at": "taché"
+    },
+    {
+     "type": "chip",
+     "icon": "eye",
+     "sub": "franchement…",
+     "text": "ça ne donne pas envie",
+     "tone": "orange",
+     "x": 40,
+     "y": 820,
+     "w": 956,
+     "at": "Franchement"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "pen",
+     "label": "au stylo",
+     "at": "stylo"
+    },
+    {
+     "icon": "menuStain",
+     "label": "taché",
+     "at": "taché"
+    },
+    {
+     "icon": "eye",
+     "label": "pas envie",
+     "at": "envie"
+    }
+   ]
+  },
+  {
+   "name": "3 · Réimprimer = temps + argent perdus (motion)",
+   "beat": 4,
+   "pill": "à chaque fois",
+   "kw": [
+    "galère",
+    "billet"
+   ],
+   "els": [
+    {
+     "type": "strikes",
+     "x": 40,
+     "y": 110,
+     "w": 956,
+     "h": 560,
+     "at": 0,
+     "size": 58,
+     "rowH": 166,
+     "padY": 44,
+     "rows": [
+      {
+       "text": "Nouveau plat",
+       "then": "réimpression",
+       "at": "Nouveau",
+       "strike": "galère"
+      },
+      {
+       "text": "Plat épuisé",
+       "then": "personne n'est au courant",
+       "at": "épuisé",
+       "strike": "galère+0.22"
+      },
+      {
+       "text": "Nouveau prix",
+       "then": "réimpression",
+       "at": "prix",
+       "strike": "galère+0.44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Réimprimer =",
+     "center": true,
+     "y": 704,
+     "size": 56,
+     "at": "même"
+    },
+    {
+     "type": "kw",
+     "text": "temps + argent perdus",
+     "center": true,
+     "y": 790,
+     "size": 88,
+     "at": "billet"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "dish",
+     "label": "nouveau plat",
+     "at": "Nouveau"
+    },
+    {
+     "icon": "toggleOff",
+     "label": "plat épuisé",
+     "at": "épuisé"
+    },
+    {
+     "icon": "bill",
+     "label": "le billet",
+     "at": "billet"
+    }
+   ]
+  },
+  {
+   "name": "4 · Changer un prix en 5 secondes (appli)",
+   "beat": 6,
+   "pill": {
+    "text": "avec BonApp",
+    "at": 0.6
+   },
+   "kw": [
+    "ligne",
+    "enregistres"
+   ],
+   "els": [
+    {
+     "type": "admin",
+     "x": 24,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.7,
+     "page": "Ma carte",
+     "badge": "5 plats",
+     "rows": [
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F"
+      },
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 000 F"
+      },
+      {
+       "img": "plat",
+       "n": "Riz gras",
+       "p": "1 500 F"
+      },
+      {
+       "img": "alloco",
+       "n": "Alloco",
+       "p": "1 000 F"
+      },
+      {
+       "img": "bissap",
+       "n": "Jus de bissap",
+       "p": "1 000 F"
+      }
+     ],
+     "edit": {
+      "row": 1,
+      "from": "3 000 F",
+      "to": "3 500 F",
+      "tap": "téléphone",
+      "typeAt": "changes",
+      "save": "enregistres"
+     }
+    },
+    {
+     "type": "side",
+     "s1": "avec BonApp,",
+     "s2": "ta carte est",
+     "kw": "en ligne",
+     "x": 500,
+     "y": 150,
+     "w": 512,
+     "at": "carte",
+     "kwAt": "ligne"
+    },
+    {
+     "type": "chip",
+     "icon": "phone",
+     "sub": "1",
+     "text": "tu l'ouvres",
+     "x": 500,
+     "y": 470,
+     "w": 512,
+     "at": "ouvres"
+    },
+    {
+     "type": "chip",
+     "icon": "tag",
+     "sub": "2",
+     "text": "tu changes le prix",
+     "x": 500,
+     "y": 584,
+     "w": 512,
+     "at": "changes"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "3",
+     "text": "tu enregistres",
+     "tone": "green",
+     "x": 500,
+     "y": 698,
+     "w": 512,
+     "at": "enregistres",
+     "badge": "enregistres+0.35"
+    },
+    {
+     "type": "chip",
+     "icon": "clock",
+     "sub": "changer un prix",
+     "text": "5 secondes",
+     "tone": "orange",
+     "x": 500,
+     "y": 812,
+     "w": 512,
+     "at": "enregistres+0.5"
+    },
+    {
+     "type": "flash",
+     "at": 0.02,
+     "hold": 0.75
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "phone",
+     "label": "ta carte",
+     "at": "carte"
+    },
+    {
+     "icon": "tag",
+     "label": "le prix",
+     "at": "changes"
+    },
+    {
+     "icon": "check",
+     "label": "enregistré",
+     "at": "enregistres"
+    }
+   ]
+  },
+  {
+   "name": "5 · À jour sur toutes les tables (appli, écran partagé)",
+   "beat": 8,
+   "pill": "à jour sur toutes les tables",
+   "kw": [
+    "seconde",
+    "seule"
+   ],
+   "els": [
+    {
+     "type": "admin",
+     "x": 24,
+     "y": 110,
+     "w": 430,
+     "h": 720,
+     "at": 0.02,
+     "kind": "pop",
+     "page": "Ma carte",
+     "rows": [
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F"
+      },
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 500 F"
+      },
+      {
+       "img": "plat",
+       "n": "Riz gras",
+       "p": "1 500 F"
+      },
+      {
+       "img": "alloco",
+       "n": "Alloco",
+       "p": "1 000 F"
+      }
+     ]
+    },
+    {
+     "type": "cmenu",
+     "x": 582,
+     "y": 110,
+     "w": 430,
+     "h": 720,
+     "at": 0.12,
+     "kind": "pop",
+     "resto": "Maquis Chez Awa",
+     "table": "Table 5",
+     "hero": "poulet",
+     "dishes": [
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F"
+      },
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 000 F"
+      },
+      {
+       "img": "plat",
+       "n": "Riz gras",
+       "p": "1 500 F"
+      }
+     ],
+     "update": {
+      "row": 1,
+      "to": "3 500 F",
+      "at": "jour"
+     }
+    },
+    {
+     "type": "icon",
+     "icon": "refresh",
+     "x": 458,
+     "y": 380,
+     "w": 120,
+     "at": "jour",
+     "spin": true
+    },
+    {
+     "type": "chip",
+     "icon": "qr",
+     "sub": "le QR code",
+     "text": "ne change jamais",
+     "x": 24,
+     "y": 850,
+     "w": 488,
+     "at": "QR"
+    },
+    {
+     "type": "chip",
+     "icon": "printer",
+     "sub": "tu l'imprimes",
+     "text": "une seule fois",
+     "tone": "green",
+     "x": 524,
+     "y": 850,
+     "w": 488,
+     "at": "imprimes",
+     "badge": "seule"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "refresh",
+     "label": "à jour",
+     "at": "jour"
+    },
+    {
+     "icon": "table",
+     "label": "toutes les tables",
+     "at": "tables"
+    },
+    {
+     "icon": "qr",
+     "label": "1 seul QR code",
+     "at": "QR"
+    }
+   ]
+  },
+  {
+   "name": "6 · Plat du jour et plat épuisé (appli)",
+   "beat": 10,
+   "pill": "plat du jour ✅ · épuisé ❌",
+   "kw": [
+    "photo",
+    "clic"
+   ],
+   "els": [
+    {
+     "type": "chip",
+     "icon": "camera",
+     "sub": "un plat du jour ?",
+     "text": "Riz gras · 1 500 F",
+     "tone": "green",
+     "x": 24,
+     "y": 120,
+     "w": 520,
+     "at": "plat",
+     "badge": "photo"
+    },
+    {
+     "type": "photo",
+     "draw": "img",
+     "img": "plat",
+     "label": "Plat du jour",
+     "x": 24,
+     "y": 240,
+     "w": 520,
+     "h": 330,
+     "at": "photo"
+    },
+    {
+     "type": "chip",
+     "icon": "toggleOff",
+     "sub": "plus de capitaine ?",
+     "text": "retiré d'un clic",
+     "tone": "red",
+     "x": 24,
+     "y": 610,
+     "w": 520,
+     "at": "capitaine"
+    },
+    {
+     "type": "admin",
+     "x": 572,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "kind": "pop",
+     "page": "Ma carte",
+     "addBtn": true,
+     "rows": [
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 500 F"
+      },
+      {
+       "img": "attieke",
+       "n": "Capitaine braisé",
+       "p": "5 000 F",
+       "offLabel": "Épuisé"
+      },
+      {
+       "img": "alloco",
+       "n": "Alloco",
+       "p": "1 000 F"
+      },
+      {
+       "img": "bissap",
+       "n": "Jus de bissap",
+       "p": "1 000 F"
+      }
+     ],
+     "add": {
+      "img": "plat",
+      "n": "Riz gras",
+      "badge": "Plat du jour",
+      "p": "1 500 F",
+      "tap": "ajoutes",
+      "at": "photo"
+     },
+     "toggle": {
+      "row": 1,
+      "at": "retires"
+     }
+    },
+    {
+     "type": "text",
+     "text": "Plat du jour ✅",
+     "x": 24,
+     "y": 744,
+     "size": 54,
+     "at": "photo+0.3"
+    },
+    {
+     "type": "text",
+     "text": "Épuisé ❌",
+     "x": 24,
+     "y": 830,
+     "size": 54,
+     "at": "retires+0.3"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "dish",
+     "label": "plat du jour",
+     "at": "plat"
+    },
+    {
+     "icon": "camera",
+     "label": "une photo",
+     "at": "photo"
+    },
+    {
+     "icon": "toggleOff",
+     "label": "épuisé",
+     "at": "retires"
+    }
+   ]
+  },
+  {
+   "name": "7 · Fin (motion)",
+   "beat": 14,
+   "kw": [
+    "tachés",
+    "comptes"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "next": "Les comptes du soir",
+     "nextIcon": "calc",
+     "free": "Fini les menus tachés",
+     "freeAt": "Fini",
+     "nextAt": "Prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "refresh",
+     "label": "carte en ligne",
+     "at": "Fini"
+    },
+    {
+     "icon": "calc",
+     "label": "épisode 3",
+     "at": "Prochain"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

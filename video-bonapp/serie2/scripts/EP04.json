@@ -1,0 +1,747 @@
+{
+ "id": "EP04",
+ "engine": "style2",
+ "episode": "04/30",
+ "title": "BonApp en 60 secondes",
+ "slug": "bonapp-en-60-secondes",
+ "file": "bonapp_ep04_bonapp-en-60-secondes.mp4",
+ "bloc": "Le problème et la promesse",
+ "objectif": "Donner la vue d'ensemble en 5 étapes numérotées : créer, imprimer, le client commande, la cuisine prépare, le patron suit.",
+ "hook": "Ton resto entier dans ton téléphone. En 60 secondes.",
+ "caption": "BonApp expliqué en 1 minute ⏱️ Épisode 4/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #digital",
+ "words": true,
+ "target": 53,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "BonApp, c'est ton restaurant entier dans ton téléphone."
+  },
+  {
+   "vo": "Je t'explique en une minute."
+  },
+  {
+   "vo": "Un : tu crées ton espace gratuitement, et tu ajoutes tes plats avec leurs photos et leurs prix en francs CFA.",
+   "tts": "Un : tu crées ton espace gratuitement, et tu ajoutes tes plats avec leurs photos et leurs prix en francs C.F.A."
+  },
+  {
+   "vo": "Deux : tu imprimes un QR code par table, et tu le poses à côté du piment."
+  },
+  {
+   "vo": "Trois : ton client scanne, il choisit sur place, à emporter ou en livraison, et il valide depuis son téléphone."
+  },
+  {
+   "vo": "Quatre : la commande sonne en cuisine."
+  },
+  {
+   "vo": "Ton équipe la passe en préparation, puis prête, et ton client suit tout en direct."
+  },
+  {
+   "vo": "Cinq : toi, tu suis tes ventes, ton équipe et ta carte, où que tu sois."
+  },
+  {
+   "vo": "Même quand tu n'es pas au restaurant."
+  },
+  {
+   "vo": "Pas besoin d'informaticien : ton téléphone suffit."
+  },
+  {
+   "vo": "Dans cette série, je te montre chaque étape, une par une."
+  },
+  {
+   "vo": "Abonne-toi pour ne rien rater."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 6,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · Awa devant son maquis (réel -> dessin)",
+   "beat": 0,
+   "kw": [
+    "téléphone",
+    "minute"
+   ],
+   "els": [
+    {
+     "type": "title",
+     "text": "Ton resto entier",
+     "kw": "dans ton téléphone",
+     "y": 34,
+     "size": 56,
+     "kwSize": 88,
+     "at": -1,
+     "wiggle": 0.35
+    },
+    {
+     "type": "photo",
+     "draw": "entrance",
+     "x": 40,
+     "y": 270,
+     "w": 956,
+     "h": 560,
+     "at": 0.05,
+     "phoneAt": "téléphone"
+    },
+    {
+     "type": "chip",
+     "icon": "clock",
+     "sub": "je t'explique",
+     "text": "en 60 secondes",
+     "tone": "orange",
+     "x": 263,
+     "y": 852,
+     "w": 510,
+     "at": "explique"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "table",
+     "label": "ton resto",
+     "at": "restaurant"
+    },
+    {
+     "icon": "phone",
+     "label": "ton téléphone",
+     "at": "téléphone"
+    },
+    {
+     "icon": "clock",
+     "label": "1 minute",
+     "at": "minute"
+    }
+   ]
+  },
+  {
+   "name": "2 · 1 · Tu crées ta carte (appli)",
+   "beat": 2,
+   "pill": "1 · Tu crées ta carte",
+   "kw": [
+    "gratuitement",
+    "CFA"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "1",
+     "x": 40,
+     "y": 110,
+     "at": "Un"
+    },
+    {
+     "type": "chip",
+     "icon": "form",
+     "sub": "tu crées",
+     "text": "ton espace",
+     "x": 40,
+     "y": 320,
+     "w": 510,
+     "at": "crées",
+     "badge": "gratuitement"
+    },
+    {
+     "type": "chip",
+     "icon": "camera",
+     "sub": "tu ajoutes tes plats",
+     "text": "avec leurs photos",
+     "x": 40,
+     "y": 440,
+     "w": 510,
+     "at": "photos"
+    },
+    {
+     "type": "chip",
+     "icon": "tag",
+     "sub": "et leurs prix",
+     "text": "en francs CFA",
+     "tone": "orange",
+     "x": 40,
+     "y": 560,
+     "w": 510,
+     "at": "prix"
+    },
+    {
+     "type": "kw",
+     "text": "gratuitement",
+     "x": 40,
+     "y": 712,
+     "size": 84,
+     "at": "gratuitement"
+    },
+    {
+     "type": "admin",
+     "x": 572,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "kind": "pop",
+     "page": "Ma carte",
+     "badge": "3 plats",
+     "rows": [
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F",
+       "at": "ajoutes"
+      },
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 500 F",
+       "at": "photos"
+      },
+      {
+       "img": "alloco",
+       "n": "Alloco",
+       "p": "1 000 F",
+       "at": "prix"
+      }
+     ],
+     "signup": {
+      "fields": [
+       {
+        "label": "Nom du restaurant",
+        "value": "Maquis Chez Awa",
+        "at": 0.2
+       },
+       {
+        "label": "E-mail",
+        "value": "awa@exemple.com",
+        "at": "espace"
+       }
+      ],
+      "button": "Créer mon espace",
+      "tap": "gratuitement+0.45"
+     }
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "form",
+     "label": "ton espace",
+     "at": "espace"
+    },
+    {
+     "icon": "camera",
+     "label": "les photos",
+     "at": "photos"
+    },
+    {
+     "icon": "tag",
+     "label": "prix en F CFA",
+     "at": "prix"
+    }
+   ]
+  },
+  {
+   "name": "3 · 2 · Un QR code par table (réel -> dessin)",
+   "beat": 3,
+   "pill": "2 · Un QR code par table",
+   "kw": [
+    "table",
+    "piment"
+   ],
+   "els": [
+    {
+     "type": "photo",
+     "draw": "qrtable",
+     "x": 40,
+     "y": 110,
+     "w": 956,
+     "h": 600,
+     "at": 0.02,
+     "placeAt": "poses"
+    },
+    {
+     "type": "num",
+     "text": "2",
+     "x": 806,
+     "y": 130,
+     "at": "Deux"
+    },
+    {
+     "type": "chip",
+     "icon": "printer",
+     "sub": "tu imprimes",
+     "text": "un QR code par table",
+     "x": 40,
+     "y": 740,
+     "w": 470,
+     "at": "imprimes"
+    },
+    {
+     "type": "chip",
+     "icon": "chili",
+     "sub": "tu le poses",
+     "text": "à côté du piment",
+     "tone": "red",
+     "x": 526,
+     "y": 740,
+     "w": 470,
+     "at": "poses"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "printer",
+     "label": "imprimer",
+     "at": "imprimes"
+    },
+    {
+     "icon": "qr",
+     "label": "1 QR par table",
+     "at": "table"
+    },
+    {
+     "icon": "chili",
+     "label": "à côté du piment",
+     "at": "piment"
+    }
+   ]
+  },
+  {
+   "name": "4 · 3 · Le client commande (appli)",
+   "beat": 4,
+   "pill": "3 · Le client commande",
+   "kw": [
+    "scanne",
+    "valide"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "3",
+     "x": 40,
+     "y": 110,
+     "at": "Trois"
+    },
+    {
+     "type": "chip",
+     "icon": "qr",
+     "sub": "ton client",
+     "text": "scanne",
+     "x": 40,
+     "y": 320,
+     "w": 510,
+     "at": "scanne"
+    },
+    {
+     "type": "chip",
+     "icon": "bag",
+     "sub": "il choisit",
+     "text": "sur place, à emporter ou en livraison",
+     "x": 40,
+     "y": 440,
+     "w": 510,
+     "at": "choisit"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "il valide",
+     "text": "depuis son téléphone",
+     "tone": "green",
+     "x": 40,
+     "y": 610,
+     "w": 510,
+     "at": "valide",
+     "badge": "valide+0.3"
+    },
+    {
+     "type": "order",
+     "x": 572,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "table": "Table 5",
+     "resto": "Maquis Chez Awa",
+     "hero": "poulet",
+     "scanAt": 0.05,
+     "menuAt": "scanne+0.1",
+     "tapAt": "choisit",
+     "cartAt": "sur",
+     "modes": [
+      {
+       "text": "Sur place (Table 5)",
+       "at": "place+0.15"
+      },
+      {
+       "text": "À emporter",
+       "at": "emporter"
+      },
+      {
+       "text": "Livraison",
+       "at": "livraison"
+      }
+     ],
+     "pick": 0,
+     "pickAt": "livraison+0.45",
+     "validAt": "valide",
+     "dishes": [
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 500 F"
+      },
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F"
+      },
+      {
+       "img": "bissap",
+       "n": "Jus de bissap",
+       "p": "1 000 F"
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "qr",
+     "label": "il scanne",
+     "at": "scanne"
+    },
+    {
+     "icon": "bag",
+     "label": "son choix",
+     "at": "choisit"
+    },
+    {
+     "icon": "check",
+     "label": "il valide",
+     "at": "valide"
+    }
+   ]
+  },
+  {
+   "name": "5 · 4 · La cuisine prépare, le client suit (appli)",
+   "beat": 5,
+   "pill": "4 · La cuisine prépare, le client suit",
+   "kw": [
+    "sonne",
+    "direct"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "4",
+     "x": 40,
+     "y": 110,
+     "at": "Quatre"
+    },
+    {
+     "type": "track",
+     "x": 40,
+     "y": 300,
+     "w": 330,
+     "h": 640,
+     "at": 0.3,
+     "kind": "pop",
+     "id": "CMD-0042",
+     "where": "Table 5",
+     "steps": [
+      {
+       "text": "Reçue",
+       "sub": "en cuisine",
+       "at": "sonne"
+      },
+      {
+       "text": "En préparation",
+       "at": "préparation"
+      },
+      {
+       "text": "Prête",
+       "sub": "bon appétit !",
+       "at": "prête"
+      }
+     ]
+    },
+    {
+     "type": "tablet",
+     "x": 390,
+     "y": 110,
+     "w": 606,
+     "h": 830,
+     "at": 0.02,
+     "orders": [
+      {
+       "id": "CMD-0038",
+       "where": "Table 1",
+       "items": "Riz gras ×2",
+       "at": "pre",
+       "status": [
+        [
+         "pre",
+         "Prête",
+         "green"
+        ]
+       ]
+      },
+      {
+       "id": "CMD-0039",
+       "where": "À emporter",
+       "items": "Alloco ×2",
+       "at": "pre",
+       "status": [
+        [
+         "pre",
+         "Prête",
+         "green"
+        ]
+       ]
+      },
+      {
+       "id": "CMD-0040",
+       "where": "Table 3",
+       "items": "Attiéké poisson ×2",
+       "at": "pre",
+       "status": [
+        [
+         "pre",
+         "En préparation",
+         "orange"
+        ]
+       ]
+      },
+      {
+       "id": "CMD-0041",
+       "where": "Table 7",
+       "items": "Jus de bissap ×3",
+       "at": "pre",
+       "status": [
+        [
+         "pre",
+         "En préparation",
+         "orange"
+        ]
+       ]
+      },
+      {
+       "id": "CMD-0042",
+       "where": "Table 5",
+       "items": "Poulet braisé ×1",
+       "at": "sonne",
+       "gold": true,
+       "sound": "notif",
+       "status": [
+        [
+         "sonne+0.2",
+         "Nouvelle",
+         "gold"
+        ],
+        [
+         "préparation",
+         "En préparation",
+         "orange"
+        ],
+        [
+         "prête",
+         "Prête",
+         "green"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "bell",
+     "label": "en cuisine",
+     "at": "sonne"
+    },
+    {
+     "icon": "chef",
+     "label": "ton équipe",
+     "at": "équipe"
+    },
+    {
+     "icon": "live",
+     "label": "en direct",
+     "at": "direct"
+    }
+   ]
+  },
+  {
+   "name": "6 · 5 · Tu suis tout, partout (appli + taxi)",
+   "beat": 7,
+   "pill": "5 · Tu suis tout, partout",
+   "kw": [
+    "ventes",
+    "restaurant"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "5",
+     "x": 40,
+     "y": 110,
+     "at": "Cinq"
+    },
+    {
+     "type": "icon",
+     "icon": "chart",
+     "x": 65,
+     "y": 320,
+     "w": 120,
+     "at": "ventes"
+    },
+    {
+     "type": "icon",
+     "icon": "team",
+     "x": 65,
+     "y": 460,
+     "w": 120,
+     "at": "équipe"
+    },
+    {
+     "type": "icon",
+     "icon": "dish",
+     "x": 65,
+     "y": 600,
+     "w": 120,
+     "at": "carte"
+    },
+    {
+     "type": "dash",
+     "x": 230,
+     "y": 110,
+     "w": 766,
+     "h": 590,
+     "at": 0.02,
+     "title": "Tableau de bord",
+     "tag": "Aujourd'hui",
+     "demo": "Exemple de démo",
+     "kpis": [
+      {
+       "label": "Chiffre du jour",
+       "value": 187500,
+       "unit": "F",
+       "at": "ventes",
+       "to": "équipe",
+       "gold": true
+      },
+      {
+       "label": "Commandes",
+       "value": 64,
+       "at": "ventes+0.2",
+       "to": "équipe"
+      }
+     ],
+     "bars": {
+      "title": "Plats les plus vendus",
+      "top": 310,
+      "at": "carte",
+      "rows": [
+       {
+        "n": "Poulet braisé",
+        "v": 24,
+        "at": "carte"
+       },
+       {
+        "n": "Attiéké poisson",
+        "v": 18,
+        "at": "carte+0.25"
+       },
+       {
+        "n": "Jus de bissap",
+        "v": 15,
+        "at": "carte+0.5"
+       }
+      ]
+     }
+    },
+    {
+     "type": "photo",
+     "draw": "taxi",
+     "x": 40,
+     "y": 722,
+     "w": 600,
+     "h": 220,
+     "at": "Même"
+    },
+    {
+     "type": "chip",
+     "icon": "pin",
+     "sub": "où que tu sois",
+     "text": "même hors du resto",
+     "tone": "orange",
+     "x": 660,
+     "y": 760,
+     "w": 336,
+     "at": "sois"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "chart",
+     "label": "tes ventes",
+     "at": "ventes"
+    },
+    {
+     "icon": "team",
+     "label": "ton équipe",
+     "at": "équipe"
+    },
+    {
+     "icon": "pin",
+     "label": "partout",
+     "at": "sois"
+    }
+   ]
+  },
+  {
+   "name": "7 · Fin (motion)",
+   "beat": 9,
+   "kw": [
+    "informaticien",
+    "étape"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "next": "Commencer à 0 franc",
+     "nextIcon": "gift",
+     "free": "Pas besoin d'informaticien",
+     "freeIcon": "noPc",
+     "freeTone": "orange",
+     "freeAt": "Pas",
+     "nextAt": "série",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "noPc",
+     "label": "0 informaticien",
+     "at": "informaticien"
+    },
+    {
+     "icon": "phone",
+     "label": "ton téléphone",
+     "at": "suffit"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

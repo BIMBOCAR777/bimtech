@@ -38,6 +38,9 @@ async function load(page, scriptPath, build) {
   if (info.errors && info.errors.length) { console.error("Script à corriger :\n  " + info.errors.join("\n  ")); process.exitCode = 1; }
   // force le chargement des polices utilisées par la vidéo (emoji compris)
   await page.evaluate((T) => { for (let i = 0; i <= 10; i++) BA.seek((T * i) / 10); return document.fonts.ready; }, info.total);
+  // toutes les polices déclarées (@font-face) chargées d'avance : sinon un texte qui n'apparaît qu'au milieu
+  // de la vidéo (ex. l'ardoise écrite à la main) reste invisible le temps que sa police se charge
+  await page.evaluate(() => Promise.all([...document.fonts].map((f) => f.load().catch(() => null))));
   await page.waitForTimeout(150);
   return { script, timing, cfg, info };
 }

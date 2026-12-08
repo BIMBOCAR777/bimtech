@@ -84,7 +84,23 @@ avec le mot-clé surligné.
 | Épisode | Titre | État |
 |---|---|---|
 | EP01 | Le cahier du samedi soir | fait le 4 décembre (47,9 s) — à publier, textes dans `serie2/PUBLICATION.md` |
-| EP02 | Le menu taché (annoncé à la fin d'EP01) | attend le brief |
+| EP02 | Le menu taché | fait le 8 décembre (45,3 s) |
+| EP03 | Les comptes du soir | fait le 8 décembre (48,8 s) — chiffres du tableau de bord = démo (affiché à l'écran) |
+| EP04 | BonApp en 60 secondes | fait le 8 décembre (44,7 s) |
+| EP05 | Commencer à 0 franc | **en attente de crédits** : voix ≈ 784 crédits, il en restait 168 le 8 décembre ; remise à zéro le 3 janvier 2027 (ou recharge) |
+
+Le brief des 30 épisodes (scènes, textes, voix off, légendes) est le fichier `serie-tiktok-bonapp.md` envoyé le 8 décembre
+(pas dans le dépôt : le redemander à l'utilisateur pour EP05 et la suite). Durées : la voix de Tony sans blancs donne
+≈ 45 s là où le brief annonce 53-57 s ; accepté comme pour EP01.
+
+**Composants ajoutés pour EP02-EP04** (`style2/engine2b.js`, `style2/style2b.css`, icônes `style2/icons2.js`) :
+dessins `papermenu` (menu papier taché, prix raturé au stylo), `reader`, `night` (23 h, la caisse), `bills`, `notifs`,
+`slate` (ardoise), `worried`, `entrance` (devant le maquis), `qrtable` (QR posé à côté du piment), `taxi`, `img` (photo de plat) ;
+composants `num` (gros numéro d'étape), `strikes` (liste barrée), `icon`, `admin` (téléphone du restaurateur noir et or :
+modifier un prix, ajouter un plat, plat épuisé, inscription, fiche de commande « Encaissé »), `dash` (tableau de bord,
+étiquette « Exemple de démo »), `cmenu` (menu client mis à jour en direct), `order` (scan → panier → sur place / à emporter /
+livraison → valider), `track` (suivi du client). Statuts de commande sur la tablette : `"status": [[mot, texte, ton], …]`.
+Données de démo : Maquis Chez Awa, CMD-0042 table 5, plats et prix du brief.
 
 **Fabriquer** :
 
@@ -102,7 +118,11 @@ cd video-bonapp
   avec Tony (`creative_generate_speech`, horodatage des mots), la télécharger dans
   `.cache/tts/imports/EPxx_tony.mp3` + `EPxx_tony.words.json` ; `build2.sh` la découpe alors par phrase
   (`audio.py import`) au lieu d'appeler l'API. EP01 a été fait ainsi (≈ 780 crédits).
-- Vérifier la voix : transcription Whisper (sherpa-onnx, `.cache/sherpa-onnx-whisper-small`) des `vo_*.wav` de `serie2/build/EPxx/`.
+- Vérifier la voix : `python3 tools/check_voice.py EP02 EP03` (Whisper, sherpa-onnx ; lit `serie2/build/EPxx/`).
+  Dans un conteneur neuf : `pip install sherpa-onnx` puis télécharger le modèle (commande affichée par l'outil).
+- Contrôle rapide de la mise en page avant la vidéo : `node tools/render.js stills serie2/scripts/EPxx.json serie2/build/EPxx auto`
+  (après `audio.py import`). Toujours regarder : pas de carte vide pendant que la voix parle, rien qui se chevauche.
+- Crédits ElevenLabs : une prise par épisode, `generations_count` **1** (sinon 2 prises facturées).
 
 **Clé API (4 décembre)** : le secret réseau « Clé API ElevenLabs » de l'environnement contient l'**identifiant** de la clé,
 pas la clé `sk_…` ; le proxy écrase l'en-tête `xi-api-key`, donc l'API répond « API key ID used as API key ».

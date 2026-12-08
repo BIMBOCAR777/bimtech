@@ -32,7 +32,7 @@ def words(s):
 
 
 for vid in sys.argv[1:]:
-    b = os.path.join(ROOT, "build", vid)
+    b = os.path.join(ROOT, "serie2", "build", vid) if vid.startswith("EP") else os.path.join(ROOT, "build", vid)
     T = json.load(open(os.path.join(b, "timing.json"), encoding="utf-8"))
     print(f"== {vid} · {T['total']:.1f} s · voix {T.get('engine')} {T.get('voice', '')}")
     for i, bt in enumerate(T["beats"]):

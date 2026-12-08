@@ -1,0 +1,699 @@
+{
+ "id": "EP03",
+ "engine": "style2",
+ "episode": "03/30",
+ "title": "Les comptes du soir",
+ "slug": "les-comptes-du-soir",
+ "file": "bonapp_ep03_les-comptes-du-soir.mp4",
+ "bloc": "Le problème et la promesse",
+ "objectif": "Faire ressentir le flou des comptes de fin de service, puis montrer que chaque commande est enregistrée et que l'encaissement est suivi.",
+ "hook": "Combien tu as vraiment vendu aujourd'hui ?",
+ "caption": "Le soir, tes comptes tombent juste ? 💸 Épisode 3/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #gestion #entrepreneur",
+ "words": true,
+ "target": 57,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Vingt-trois heures."
+  },
+  {
+   "vo": "Le service est fini, et c'est l'heure de compter."
+  },
+  {
+   "vo": "Des billets, des transferts sur le téléphone, le crédit d'un habitué…"
+  },
+  {
+   "vo": "Et comme chaque soir, les comptes ne tombent pas juste."
+  },
+  {
+   "vo": "Et tu ne sais toujours pas quel plat te rapporte vraiment, ni à quelle heure tu vends le plus."
+  },
+  {
+   "vo": "Avec BonApp, chaque commande est enregistrée automatiquement."
+  },
+  {
+   "vo": "Ton tableau de bord te donne le chiffre du jour, le nombre de commandes et ton panier moyen."
+  },
+  {
+   "vo": "Quand un client paie, ton serveur appuie sur « Encaissé ».",
+   "tts": "Quand un client paie, ton serveur appuie sur Encaissé."
+  },
+  {
+   "vo": "Tu sais exactement ce qui est payé, et ce qui ne l'est pas."
+  },
+  {
+   "vo": "Et tu vois enfin tes plats stars, ceux qui font vraiment tourner ta maison."
+  },
+  {
+   "vo": "Le soir, tu compares ta caisse avec BonApp, et tu sais tout de suite s'il manque quelque chose."
+  },
+  {
+   "vo": "Fini les nuits à recompter."
+  },
+  {
+   "vo": "Prochain épisode : BonApp expliqué en une minute."
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "none"
+  },
+  {
+   "scene": 1,
+   "at": 0,
+   "mood": "tension"
+  },
+  {
+   "scene": 3,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · 23 h, Awa compte la caisse (réel -> dessin)",
+   "beat": 0,
+   "kw": [
+    "heures",
+    "compter"
+   ],
+   "els": [
+    {
+     "type": "title",
+     "text": "Combien tu as VRAIMENT",
+     "kw": "vendu aujourd'hui ?",
+     "y": 34,
+     "size": 52,
+     "kwSize": 88,
+     "at": -1,
+     "wiggle": 0.35
+    },
+    {
+     "type": "photo",
+     "draw": "night",
+     "x": 40,
+     "y": 280,
+     "w": 956,
+     "h": 500,
+     "at": 0.05,
+     "countAt": 0.4
+    },
+    {
+     "type": "chip",
+     "icon": "clock",
+     "sub": "23 h",
+     "text": "le service est fini",
+     "x": 40,
+     "y": 812,
+     "w": 470,
+     "at": "service"
+    },
+    {
+     "type": "chip",
+     "icon": "calc",
+     "sub": "et maintenant…",
+     "text": "l'heure de compter",
+     "tone": "orange",
+     "x": 526,
+     "y": 812,
+     "w": 470,
+     "at": "compter"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "clock",
+     "label": "23 h",
+     "at": "Vingt-trois"
+    },
+    {
+     "icon": "moon",
+     "label": "fin du service",
+     "at": "fini"
+    },
+    {
+     "icon": "calc",
+     "label": "les comptes",
+     "at": "compter"
+    }
+   ]
+  },
+  {
+   "name": "2 · Billets, transferts, ardoise (réel -> dessin)",
+   "beat": 2,
+   "kw": [
+    "crédit",
+    "juste"
+   ],
+   "els": [
+    {
+     "type": "photo",
+     "draw": "bills",
+     "x": 40,
+     "y": 110,
+     "w": 470,
+     "h": 300,
+     "at": "billets"
+    },
+    {
+     "type": "photo",
+     "draw": "notifs",
+     "x": 526,
+     "y": 110,
+     "w": 470,
+     "h": 300,
+     "at": "transferts",
+     "at2": [
+      "transferts+0.1",
+      "transferts+0.45",
+      "téléphone"
+     ]
+    },
+    {
+     "type": "photo",
+     "draw": "slate",
+     "x": 40,
+     "y": 430,
+     "w": 470,
+     "h": 290,
+     "at": "crédit",
+     "lines": [
+      "crédit Bakary :",
+      "4 500"
+     ],
+     "writeAt": "crédit+0.1",
+     "fs": 54
+    },
+    {
+     "type": "photo",
+     "draw": "worried",
+     "x": 526,
+     "y": 430,
+     "w": 470,
+     "h": 290,
+     "at": "comme",
+     "rubAt": "comptes"
+    },
+    {
+     "type": "text",
+     "text": "Les comptes ne tombent",
+     "center": true,
+     "y": 748,
+     "size": 58,
+     "at": "comptes"
+    },
+    {
+     "type": "kw",
+     "text": "jamais juste",
+     "center": true,
+     "y": 830,
+     "size": 92,
+     "at": "juste"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "bill",
+     "label": "les billets",
+     "at": "billets"
+    },
+    {
+     "icon": "transfer",
+     "label": "les transferts",
+     "at": "transferts"
+    },
+    {
+     "icon": "slate",
+     "label": "le crédit",
+     "at": "crédit"
+    }
+   ]
+  },
+  {
+   "name": "3 · Les deux questions (motion)",
+   "beat": 4,
+   "pill": "tu ne sais toujours pas",
+   "kw": [
+    "rapporte",
+    "plus"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "text": "?",
+     "x": 60,
+     "y": 70,
+     "size": 380,
+     "color": "#CF450C",
+     "weight": 800,
+     "at": 0.15,
+     "kind": "pop"
+    },
+    {
+     "type": "text",
+     "text": "Quel plat",
+     "x": 330,
+     "y": 170,
+     "size": 66,
+     "at": "quel"
+    },
+    {
+     "type": "kw",
+     "text": "te rapporte ?",
+     "x": 330,
+     "y": 258,
+     "size": 92,
+     "at": "rapporte"
+    },
+    {
+     "type": "text",
+     "text": "?",
+     "x": 760,
+     "y": 450,
+     "size": 380,
+     "color": "#CF450C",
+     "weight": 800,
+     "at": "heure",
+     "kind": "pop"
+    },
+    {
+     "type": "text",
+     "text": "À quelle heure",
+     "x": 60,
+     "y": 550,
+     "size": 66,
+     "at": "heure"
+    },
+    {
+     "type": "kw",
+     "text": "c'est le rush ?",
+     "x": 60,
+     "y": 638,
+     "size": 92,
+     "at": "vends"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "dish",
+     "label": "quel plat ?",
+     "at": "plat"
+    },
+    {
+     "icon": "clock",
+     "label": "quelle heure ?",
+     "at": "heure"
+    },
+    {
+     "icon": "chart",
+     "label": "tes ventes",
+     "at": "vends"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.15,
+     "vol": 0.9
+    },
+    {
+     "name": "pop",
+     "at": "heure",
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "name": "4 · Tableau de bord (appli)",
+   "beat": 5,
+   "pill": {
+    "text": "avec BonApp",
+    "at": 0.6
+   },
+   "kw": [
+    "enregistrée",
+    "moyen"
+   ],
+   "els": [
+    {
+     "type": "dash",
+     "x": 40,
+     "y": 110,
+     "w": 956,
+     "h": 330,
+     "at": 0.7,
+     "title": "Tableau de bord",
+     "tag": "Aujourd'hui",
+     "demo": "Exemple de démo",
+     "kpis": [
+      {
+       "label": "Chiffre du jour",
+       "value": 187500,
+       "unit": "F",
+       "at": "chiffre",
+       "to": "jour",
+       "gold": true
+      },
+      {
+       "label": "Commandes",
+       "value": 64,
+       "at": "nombre",
+       "to": "commandes"
+      },
+      {
+       "label": "Panier moyen",
+       "value": 2930,
+       "unit": "F",
+       "at": "panier",
+       "to": "moyen"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Chaque commande est",
+     "center": true,
+     "y": 486,
+     "size": 58,
+     "at": "chaque"
+    },
+    {
+     "type": "kw",
+     "text": "enregistrée",
+     "center": true,
+     "y": 570,
+     "size": 104,
+     "at": "enregistrée"
+    },
+    {
+     "type": "chip",
+     "icon": "receipt",
+     "sub": "chaque commande",
+     "text": "enregistrée automatiquement",
+     "tone": "green",
+     "x": 40,
+     "y": 780,
+     "w": 956,
+     "at": "automatiquement",
+     "badge": "automatiquement+0.35"
+    },
+    {
+     "type": "flash",
+     "at": 0.02,
+     "hold": 0.75
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "receipt",
+     "label": "chaque commande",
+     "at": "commande"
+    },
+    {
+     "icon": "chart",
+     "label": "chiffre du jour",
+     "at": "chiffre"
+    },
+    {
+     "icon": "cart",
+     "label": "panier moyen",
+     "at": "panier"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "chiffre",
+     "vol": 0.5
+    },
+    {
+     "name": "click",
+     "at": "nombre",
+     "vol": 0.5
+    },
+    {
+     "name": "click",
+     "at": "panier",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "name": "5 · « Encaissé » -> Payé (appli)",
+   "beat": 7,
+   "pill": "« Encaissé » → Payé ✅",
+   "kw": [
+    "Encaissé",
+    "payé"
+   ],
+   "els": [
+    {
+     "type": "admin",
+     "x": 24,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "kind": "pop",
+     "page": "Commande",
+     "badge": "Table 5",
+     "order": {
+      "id": "CMD-0042",
+      "where": "Table 5",
+      "items": [
+       [
+        "Poulet braisé ×1",
+        "3 500 F"
+       ],
+       [
+        "Jus de bissap ×2",
+        "2 000 F"
+       ]
+      ],
+      "total": "5 500 F",
+      "payAt": "Encaissé"
+     }
+    },
+    {
+     "type": "chip",
+     "icon": "user",
+     "sub": "Fanta, ta serveuse",
+     "text": "appuie sur « Encaissé »",
+     "x": 500,
+     "y": 130,
+     "w": 512,
+     "at": "serveur"
+    },
+    {
+     "type": "chip",
+     "icon": "clock",
+     "sub": "avant",
+     "text": "En attente",
+     "tone": "orange",
+     "x": 500,
+     "y": 260,
+     "w": 512,
+     "at": "client"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "après",
+     "text": "Payé ✅",
+     "tone": "green",
+     "x": 500,
+     "y": 376,
+     "w": 512,
+     "at": "Encaissé+0.2",
+     "badge": "Encaissé+0.5"
+    },
+    {
+     "type": "text",
+     "text": "Tu sais ce qui est",
+     "x": 500,
+     "y": 540,
+     "size": 50,
+     "at": "exactement"
+    },
+    {
+     "type": "kw",
+     "text": "payé",
+     "x": 500,
+     "y": 614,
+     "size": 96,
+     "at": "payé"
+    },
+    {
+     "type": "text",
+     "text": "… et ce qui ne l'est pas.",
+     "x": 500,
+     "y": 760,
+     "size": 44,
+     "at": "pas"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "user",
+     "label": "ton serveur",
+     "at": "serveur"
+    },
+    {
+     "icon": "register",
+     "label": "« Encaissé »",
+     "at": "Encaissé"
+    },
+    {
+     "icon": "check",
+     "label": "payé",
+     "at": "payé"
+    }
+   ]
+  },
+  {
+   "name": "6 · Plats stars et caisse du soir (appli)",
+   "beat": 9,
+   "pill": "Tes plats stars ⭐",
+   "kw": [
+    "stars",
+    "manque"
+   ],
+   "els": [
+    {
+     "type": "dash",
+     "x": 40,
+     "y": 110,
+     "w": 956,
+     "h": 470,
+     "at": 0.02,
+     "title": "Tableau de bord",
+     "tag": "Aujourd'hui",
+     "demo": "Exemple de démo",
+     "bars": {
+      "title": "Plats les plus vendus",
+      "top": 140,
+      "at": 0.1,
+      "rows": [
+       {
+        "n": "Poulet braisé",
+        "v": 24,
+        "at": "vois"
+       },
+       {
+        "n": "Attiéké poisson",
+        "v": 18,
+        "at": "enfin"
+       },
+       {
+        "n": "Jus de bissap",
+        "v": 15,
+        "at": "stars"
+       }
+      ]
+     }
+    },
+    {
+     "type": "chip",
+     "icon": "register",
+     "sub": "ta caisse",
+     "text": "187 500 F",
+     "x": 40,
+     "y": 620,
+     "w": 420,
+     "size": 40,
+     "at": "caisse"
+    },
+    {
+     "type": "eq",
+     "x": 478,
+     "y": 608,
+     "at": "avec+0.2"
+    },
+    {
+     "type": "chip",
+     "icon": "phone",
+     "sub": "BonApp",
+     "text": "187 500 F",
+     "tone": "orange",
+     "x": 576,
+     "y": 620,
+     "w": 420,
+     "size": 40,
+     "at": "avec+0.2"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "tout de suite",
+     "text": "tu vois s'il manque quelque chose",
+     "tone": "green",
+     "x": 40,
+     "y": 790,
+     "w": 956,
+     "at": "suite",
+     "badge": "manque"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "star",
+     "label": "plats stars",
+     "at": "stars"
+    },
+    {
+     "icon": "register",
+     "label": "ta caisse",
+     "at": "caisse"
+    },
+    {
+     "icon": "check",
+     "label": "tout de suite",
+     "at": "suite"
+    }
+   ]
+  },
+  {
+   "name": "7 · Fin (motion)",
+   "beat": 11,
+   "kw": [
+    "recompter",
+    "minute"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "next": "BonApp en 60 secondes",
+     "nextIcon": "clock",
+     "free": "Fini les nuits à recompter",
+     "freeAt": "Fini",
+     "nextAt": "Prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "calc",
+     "label": "fini de recompter",
+     "at": "Fini"
+    },
+    {
+     "icon": "clock",
+     "label": "épisode 4",
+     "at": "Prochain"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

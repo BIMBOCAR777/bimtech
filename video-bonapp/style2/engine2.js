@@ -381,10 +381,12 @@ const BA = (() => {
     const list = el.querySelector(".list");
     const ords = o.orders.map((d, idx) => {
       const at = d.at === "pre" ? -1e6 + idx : resolve(d.at, sc); // les plus anciennes d'abord
-      const node = $(`<div class="ord ${d.gold ? "new" : ""}"><div class="id">${esc(d.id)}</div><div class="wh">${esc(d.where)}</div><div class="its">${esc(d.items)}</div><div class="nt">${esc(d.note || "")}</div></div>`);
+      const node = $(`<div class="ord ${d.gold ? "new" : ""}"><div class="id">${esc(d.id)}</div><div class="wh">${esc(d.where)}</div><div class="its">${esc(d.items)}</div><div class="nt">${esc(d.note || "")}</div>${d.status ? `<div class="st"></div>` : ""}</div>`);
       list.appendChild(node);
       if (d.at !== "pre") sfx(d.sound || "tick", at, d.sound ? 1 : 0.8);
-      return { node, at, hl: d.hl ? d.hl.map((x) => [resolve(x[0], sc), x[1]]) : [] };
+      const st = (d.status || []).map((x) => ({ t: x[0] === "pre" ? -1e9 : resolve(x[0], sc), text: x[1], tone: x[2] || "" }));
+      st.forEach((x) => { if (x.t > 0) sfx("click", x.t, 0.8); });
+      return { node, at, st, stEl: node.querySelector(".st"), hl: d.hl ? d.hl.map((x) => [resolve(x[0], sc), x[1]]) : [] };
     });
     const ROW = 112;
     return add(el, layer, { at: resolve(o.at, sc), kind: "up", dur: 0.6, upd(lt, t) {
@@ -399,6 +401,10 @@ const BA = (() => {
         od.node.style.opacity = cl((t - od.at) / 0.2);
         const glow = od.at > 0 ? cl(1 - (t - od.at) / 1.4) : 0;
         od.node.style.boxShadow = glow > 0 ? `0 0 ${(30 * glow).toFixed(0)}px rgba(212,168,74,${(0.7 * glow).toFixed(2)})` : "none";
+        if (od.stEl) { let cur = null; od.st.forEach((x) => { if (t >= x.t) cur = x; });
+          od.stEl.style.visibility = cur ? "visible" : "hidden";
+          if (cur) { od.stEl.textContent = cur.text; od.stEl.className = "st " + cur.tone;
+            const q = t - cur.t; od.stEl.style.transform = `scale(${(q < 0.5 && cur.t > 0 ? 0.8 + 0.2 * spring(q / 0.4) : 1).toFixed(3)})`; } }
         od.hl.forEach(([ht, sel]) => { const q = t - ht; const n = od.node.querySelector(sel);
           n.style.boxShadow = q > 0 && q < 1.1 ? `0 0 0 ${(5 * Math.sin(Math.PI * cl(q / 1.1))).toFixed(1)}px #D4A84A` : "none";
           n.style.borderRadius = "10px"; });
@@ -411,8 +417,8 @@ const BA = (() => {
     const el = $(`<div class="end">
       <div class="abs e1" style="left:420px;top:330px">${""}<div class="bigmark">${ic("cloche")}</div></div>
       <div class="abs e2" style="left:0;right:0;top:600px;text-align:center"><span class="bw">BonApp</span></div>
-      <div class="abs e3" style="left:0;right:0;top:800px;display:flex;justify-content:center"><div class="chip green" style="position:relative"><div class="ic">${ic("check")}</div><div class="tx" style="font-size:40px">Gratuit pour commencer</div></div></div>
-      <div class="abs e4" style="left:0;right:0;top:950px;display:flex;justify-content:center"><div class="tease"><div class="ic">${ic("menuStain")}</div><div><small>Épisode suivant</small><b>${esc(o.next || "")}</b></div></div></div>
+      <div class="abs e3" style="left:0;right:0;top:800px;display:flex;justify-content:center"><div class="chip ${o.freeTone || "green"}" style="position:relative"><div class="ic">${ic(o.freeIcon || "check")}</div><div class="tx" style="font-size:40px">${esc(o.free || "Gratuit pour commencer")}</div></div></div>
+      <div class="abs e4" style="left:0;right:0;top:950px;display:flex;justify-content:center"><div class="tease"><div class="ic">${ic(o.nextIcon || "menuStain")}</div><div><small>Épisode suivant</small><b>${esc(o.next || "")}</b></div></div></div>
       <div class="abs e5" style="left:0;right:0;top:1110px;display:flex;justify-content:center"><div class="bio">${ic("arrowUp")}Lien dans la bio</div></div></div>`);
     overEl.appendChild(el);
     const at = resolve(o.at, sc);
@@ -530,5 +536,10 @@ const BA = (() => {
   }
 
   function cover() { /* la couverture = une image de la vidéo (voir build2.sh) */ }
-  return { load, seek, cover };
+  // extensions (style2/engine2b.js) : nouveaux dessins et composants, avec les mêmes outils
+  function extend(fn) {
+    fn({ $, cl, eo, eio, spring, norm, ic, esc, resolve, wordEnd, sfx, add, pos, wipe, person, lights, twinkle, smoke, qrSvg,
+      DRAW, COMP, IMG, over: () => overEl, err: (m) => ERR.push(m) });
+  }
+  return { load, seek, cover, extend };
 })();

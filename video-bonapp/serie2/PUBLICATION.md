@@ -3,6 +3,28 @@
 Rappels : activer « contenu généré par IA » sur TikTok (voix de synthèse) ; les écrans BonApp sont des maquettes.
 EP05 à EP08 : voix Liam (offre gratuite ElevenLabs, **sans licence commerciale**) : à refaire avec Tony après le passage au Starter avant une publication commerciale.
 
+## Calendrier (début le lundi 21 décembre)
+
+Heures de Bamako. La série 1 (V11 à V30) occupe déjà 15h30 en semaine jusqu'au 15 janvier : la série 2 passe donc
+le matin à **10h00** (avant les courses et la préparation du midi), pour garder au moins 5 heures entre deux vidéos.
+Si la série 1 n'est plus publiée, mettre la série 2 à **15h30**.
+
+| N° | Date | Heure | Épisode | Voix | À faire avant |
+|---|---|---|---|---|---|
+| EP01 | lun. 21 déc. | 10h00 | Le cahier du samedi soir | Tony | — |
+| EP02 | mar. 22 déc. | 10h00 | Le menu taché | Tony | — |
+| EP03 | mer. 23 déc. | 22h45 | Les comptes du soir | Tony | — (publié à l'heure où les restos font leurs comptes) |
+| EP04 | jeu. 24 déc. | 10h00 | BonApp en 60 secondes | Tony | — |
+| — | ven. 25 déc. | — | Noël : pas d'épisode (V15 à 20h00) | — | — |
+| EP05 | sam. 26 déc. | 15h00 | Commencer à 0 franc | Liam | passer au Starter (licence commerciale), idéalement refaire la voix avec Tony |
+| — | dim. 27 déc. | — | Réponse en vidéo au meilleur commentaire de la semaine | — | — |
+| EP06 | lun. 28 déc. | 10h00 | Starter, Pro ou Business ? | Liam | idem EP05 |
+| EP07 | mar. 29 déc. | 10h00 | Je crée un restaurant en 2 minutes | Liam | idem + vérifier que « 1:52 » est le vrai temps d'inscription |
+| EP08 | mer. 30 déc. | 10h00 | Payer ton abonnement par Mobile Money | Liam | idem + faire un vrai paiement de bout en bout |
+
+Chaque jour de publication : cocher « contenu généré par IA », mettre la couverture de `covers/`, répondre aux
+commentaires dans l'heure. Après une semaine ou deux, ajuster les heures avec Statistiques → Abonnés de TikTok.
+
 ## Épisode 01/30 · Le cahier du samedi soir
 
 - Vidéo : `videos/bonapp_ep01_le-cahier-du-samedi-soir.mp4` (47,9 s, voix Tony)

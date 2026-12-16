@@ -92,6 +92,9 @@ avec le mot-clé surligné.
 | EP07 | Je crée un restaurant en 2 minutes | fait le 16 décembre (39,8 s), voix Liam — à refaire avec Tony. Chrono « 1:52 » à vérifier sur une vraie inscription |
 | EP08 | Payer ton abonnement par Mobile Money | fait le 16 décembre (40,8 s), voix Liam — à refaire avec Tony. Page de paiement = maquette neutre ; faire un vrai paiement avant publication |
 
+Calendrier de publication EP01-EP08 (du lundi 21 au mercredi 30 décembre, 10h00 en semaine car la série 1 occupe 15h30,
+EP03 à 22h45, pas d'épisode à Noël) : dans `serie2/PUBLICATION.md`.
+
 Le brief des 30 épisodes (scènes, textes, voix off, légendes), envoyé le 8 décembre, est rangé dans
 `video-bonapp/serie2/brief/serie-tiktok-bonapp.md`. Voix off EP05 à EP30 : 20 629 caractères (≈ 20 600 crédits avec
 `eleven_multilingual_v2`, 1 crédit par caractère) ; EP05 à EP16 ≈ 9 500 crédits, EP17 à EP30 ≈ 11 100 crédits.

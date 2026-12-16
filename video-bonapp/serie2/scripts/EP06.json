@@ -13,6 +13,10 @@
  "words": true,
  "target": 53,
  "tail": 1.1,
+ "elevenlabs": {
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "voice_name": "Liam - Energetic, Social Media Creator (voix de base ElevenLabs, en attendant Tony)"
+ },
  "beats": [
   {
    "vo": "Quinze mille francs CFA par mois, soit cinq cents francs par jour."

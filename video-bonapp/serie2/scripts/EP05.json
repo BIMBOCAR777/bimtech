@@ -13,6 +13,10 @@
  "words": true,
  "target": 54,
  "tail": 1.1,
+ "elevenlabs": {
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "voice_name": "Liam - Energetic, Social Media Creator (voix de base ElevenLabs, en attendant Tony)"
+ },
  "beats": [
   {
    "vo": "Zéro franc CFA."

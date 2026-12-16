@@ -3,7 +3,7 @@
 
     python3 -I tools/eleven_take.py EP05 EP06 ...
 
-Écrit .cache/tts/imports/EPxx_tony.mp3 et EPxx_tony.words.json (le format que lit `audio.py import`,
+Écrit .cache/tts/imports/EPxx_take.mp3 et EPxx_take.words.json (le format que lit `audio.py import`,
 donc build2.sh s'en sert tout seul). Une prise déjà faite n'est jamais refaite.
 Pas de nouvel essai automatique : un appel = une prise facturée.
 La clé n'est jamais écrite ici : ELEVENLABS_API_KEY, ou le secret réseau de l'environnement
@@ -57,7 +57,7 @@ def main(ids):
         script = audio.load_json(sp)
         cfg = audio.script_config(dict(cfg0), script)
         text = " ".join(audio.tts_text(b, cfg) for b in script["beats"])
-        dst = os.path.join(ROOT, ".cache", "tts", "imports", f"{i}_tony")
+        dst = os.path.join(ROOT, ".cache", "tts", "imports", f"{i}_take")
         jobs.append((i, cfg, text, dst))
     todo = [j for j in jobs if not os.path.exists(j[3] + ".mp3")]
     need = sum(len(j[2]) for j in todo)

@@ -12,7 +12,8 @@ for id in "$@"; do
   file=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['file'])" "$s")
   # voix : une prise entière déjà faite (connecteur ElevenLabs, avec l'horodatage des mots) si elle existe,
   # sinon l'API ElevenLabs phrase par phrase (clé ELEVENLABS_API_KEY)
-  imp=".cache/tts/imports/${id}_tony"
+  imp=".cache/tts/imports/${id}_take"   # prise faite par tools/eleven_take.py (API)
+  [ -f "$imp.mp3" ] || imp=".cache/tts/imports/${id}_tony"   # prise faite par le connecteur
   if [ -f "$imp.mp3" ] && [ -f "$imp.words.json" ]; then
     python3 -I tools/audio.py import "$s" "$b" "$imp.mp3" "$imp.words.json"
   else

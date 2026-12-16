@@ -1,6 +1,7 @@
 # BonApp — série 2 (30 épisodes) : textes à publier
 
 Rappels : activer « contenu généré par IA » sur TikTok (voix de synthèse) ; les écrans BonApp sont des maquettes.
+EP05 à EP08 : voix Liam (offre gratuite ElevenLabs, **sans licence commerciale**) : à refaire avec Tony après le passage au Starter avant une publication commerciale.
 
 ## Épisode 01/30 · Le cahier du samedi soir
 
@@ -58,5 +59,54 @@ BonApp expliqué en 1 minute ⏱️ Épisode 4/30. Lien dans la bio.
 
 ## Épisode 05/30 · Commencer à 0 franc
 
-En attente : crédits ElevenLabs insuffisants en décembre (voix ≈ 784 crédits, il en restait 168 le 8 décembre).
-À faire après la remise à zéro du 3 janvier, ou plus tôt avec une recharge.
+- Vidéo : `videos/bonapp_ep05_commencer-a-0-franc.mp4` (39,5 s, voix Liam : voix de base ElevenLabs, en attendant Tony)
+- Couverture : `covers/bonapp_ep05_commencer-a-0-franc.jpg`
+
+Légende :
+
+```
+Oui, c'est vraiment gratuit. Pour toujours. 🆓 Épisode 5/30. Lien dans la bio.
+
+#BonApp #restaurant #Mali #Bamako #restaurateur #gratuit #maquis
+```
+
+## Épisode 06/30 · Starter, Pro ou Business ?
+
+- Vidéo : `videos/bonapp_ep06_starter-pro-ou-business.mp4` (42,8 s, voix Liam : voix de base ElevenLabs, en attendant Tony)
+- Couverture : `covers/bonapp_ep06_starter-pro-ou-business.jpg`
+
+Légende :
+
+```
+Quelle formule BonApp pour ton resto ? 🤔 Épisode 6/30. Lien dans la bio.
+
+#BonApp #restaurant #Mali #Bamako #restaurateur #prix #entrepreneur
+```
+
+## Épisode 07/30 · Je crée un restaurant en 2 minutes
+
+- Vidéo : `videos/bonapp_ep07_je-cree-un-restaurant-en-2-minutes.mp4` (39,8 s, voix Liam : voix de base ElevenLabs, en attendant Tony)
+- Couverture : `covers/bonapp_ep07_je-cree-un-restaurant-en-2-minutes.jpg`
+- À vérifier avant de publier : filmer une vraie inscription (compte de démo, à supprimer ensuite) et n'afficher « 1:52 » que si c'est le temps réel.
+
+Légende :
+
+```
+Ton restaurant en ligne en moins de 2 minutes 🚀 Épisode 7/30. Lien dans la bio.
+
+#BonApp #restaurant #Mali #Bamako #restaurateur #tuto #digital
+```
+
+## Épisode 08/30 · Payer ton abonnement par Mobile Money
+
+- Vidéo : `videos/bonapp_ep08_payer-ton-abonnement-par-mobile-money.mp4` (0 s, voix Liam : voix de base ElevenLabs, en attendant Tony)
+- Couverture : `covers/bonapp_ep08_payer-ton-abonnement-par-mobile-money.jpg`
+- À vérifier avant de publier : faire un vrai paiement de bout en bout. La page de paiement montrée est une maquette neutre « Paiement sécurisé » (sans logo d'opérateur) ; mieux : filmer la vraie page du partenaire de paiement.
+
+Légende :
+
+```
+L'abonnement BonApp se paie en Mobile Money 📱 Épisode 8/30. Lien dans la bio.
+
+#BonApp #restaurant #Mali #Bamako #restaurateur #OrangeMoney #Wave #MobileMoney
+```

@@ -87,10 +87,10 @@ avec le mot-clé surligné.
 | EP02 | Le menu taché | fait le 8 décembre (45,3 s) |
 | EP03 | Les comptes du soir | fait le 8 décembre (48,8 s) — chiffres du tableau de bord = démo (affiché à l'écran) |
 | EP04 | BonApp en 60 secondes | fait le 8 décembre (44,7 s) |
-| EP05 | Commencer à 0 franc | script prêt, mise en page vérifiée avec une voix provisoire ; **attend la voix de Tony** |
-| EP06 | Starter, Pro ou Business ? | script prêt, mise en page vérifiée ; attend la voix |
-| EP07 | Je crée un restaurant en 2 minutes | script prêt, mise en page vérifiée ; attend la voix. Chrono « 1:52 » à vérifier sur une vraie inscription |
-| EP08 | Payer ton abonnement par Mobile Money | script prêt, mise en page vérifiée ; attend la voix. Page de paiement = maquette neutre (pas d'imitation d'opérateur) ; faire un vrai paiement avant publication |
+| EP05 | Commencer à 0 franc | fait le 16 décembre (39,5 s) avec **Liam** (voix de base gratuite) — à refaire avec Tony après le Starter |
+| EP06 | Starter, Pro ou Business ? | fait le 16 décembre (42,8 s), voix Liam — à refaire avec Tony |
+| EP07 | Je crée un restaurant en 2 minutes | fait le 16 décembre (39,8 s), voix Liam — à refaire avec Tony. Chrono « 1:52 » à vérifier sur une vraie inscription |
+| EP08 | Payer ton abonnement par Mobile Money | fait le 16 décembre (40,8 s), voix Liam — à refaire avec Tony. Page de paiement = maquette neutre ; faire un vrai paiement avant publication |
 
 Le brief des 30 épisodes (scènes, textes, voix off, légendes), envoyé le 8 décembre, est rangé dans
 `video-bonapp/serie2/brief/serie-tiktok-bonapp.md`. Voix off EP05 à EP30 : 20 629 caractères (≈ 20 600 crédits avec
@@ -112,8 +112,9 @@ Données de démo : Maquis Chez Awa, CMD-0042 table 5, plats et prix du brief.
 
 **Nouveau compte, état au 16 décembre** : la clé API du nouveau compte marche par le secret réseau sur l'hôte
 **`api.elevenlabs.io`** (pas `api.us.`). Tony y est ajouté (« Mes voix »). Mais l'offre gratuite refuse les voix de la
-bibliothèque par l'API (« paid_plan_required ») : l'utilisateur a choisi d'**attendre le passage en Starter** pour faire
-EP05-EP08 avec Tony (pas de voix de remplacement). Ensuite : `python3 -I tools/eleven_take.py EP05 EP06 EP07 EP08`
+bibliothèque par l'API (« paid_plan_required ») : l'utilisateur a d'abord voulu attendre le Starter, puis a choisi
+de faire EP05-EP08 tout de suite avec **Liam** (`TX3LPaxmHKxFdv7VOQHJ`, voix de base, accent anglophone), clé `elevenlabs`
+dans ces 4 scripts. Pour les refaire avec Tony : retirer cette clé et supprimer `.cache/tts/imports/EPxx_take.*`. Ensuite : `python3 -I tools/eleven_take.py EP05 EP06 EP07 EP08`
 (une prise par épisode, vérifie les crédits avant, aucun nouvel essai automatique), puis `./build2.sh EP05 …`.
 
 **Composants ajoutés pour EP05-EP08** (`style2/engine2c.js`, `style2/style2c.css`, icônes `style2/icons3.js`) :

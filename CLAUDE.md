@@ -89,8 +89,13 @@ avec le mot-clé surligné.
 | EP04 | BonApp en 60 secondes | fait le 8 décembre (44,7 s) |
 | EP05 | Commencer à 0 franc | **en attente de crédits** : voix ≈ 784 crédits, il en restait 168 le 8 décembre ; remise à zéro le 3 janvier 2027 (ou recharge) |
 
-Le brief des 30 épisodes (scènes, textes, voix off, légendes) est le fichier `serie-tiktok-bonapp.md` envoyé le 8 décembre
-(pas dans le dépôt : le redemander à l'utilisateur pour EP05 et la suite). Durées : la voix de Tony sans blancs donne
+Le brief des 30 épisodes (scènes, textes, voix off, légendes), envoyé le 8 décembre, est rangé dans
+`video-bonapp/serie2/brief/serie-tiktok-bonapp.md`. Voix off EP05 à EP30 : 20 629 caractères (≈ 20 600 crédits avec
+`eleven_multilingual_v2`, 1 crédit par caractère) ; EP05 à EP16 ≈ 9 500 crédits, EP17 à EP30 ≈ 11 100 crédits.
+
+**Nouveau compte ElevenLabs (16 décembre)** : l'utilisateur veut faire la suite avec un nouveau compte de 10 000 crédits
+(= l'offre gratuite). Avant de générer : vérifier avec `account_get_usage` que le connecteur pointe bien sur ce compte,
+que Tony y est (bibliothèque → « Mes voix »), et rappeler que l'offre gratuite n'a pas de licence commerciale. Durées : la voix de Tony sans blancs donne
 ≈ 45 s là où le brief annonce 53-57 s ; accepté comme pour EP01.
 
 **Composants ajoutés pour EP02-EP04** (`style2/engine2b.js`, `style2/style2b.css`, icônes `style2/icons2.js`) :

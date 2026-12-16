@@ -110,6 +110,12 @@ modifier un prix, ajouter un plat, plat épuisé, inscription, fiche de commande
 livraison → valider), `track` (suivi du client). Statuts de commande sur la tablette : `"status": [[mot, texte, ton], …]`.
 Données de démo : Maquis Chez Awa, CMD-0042 table 5, plats et prix du brief.
 
+**Nouveau compte, état au 16 décembre** : la clé API du nouveau compte marche par le secret réseau sur l'hôte
+**`api.elevenlabs.io`** (pas `api.us.`). Tony y est ajouté (« Mes voix »). Mais l'offre gratuite refuse les voix de la
+bibliothèque par l'API (« paid_plan_required ») : l'utilisateur a choisi d'**attendre le passage en Starter** pour faire
+EP05-EP08 avec Tony (pas de voix de remplacement). Ensuite : `python3 -I tools/eleven_take.py EP05 EP06 EP07 EP08`
+(une prise par épisode, vérifie les crédits avant, aucun nouvel essai automatique), puis `./build2.sh EP05 …`.
+
 **Composants ajoutés pour EP05-EP08** (`style2/engine2c.js`, `style2/style2c.css`, icônes `style2/icons3.js`) :
 dessins `kiosk` (petit maquis de jour), `wallet` (portefeuille sans carte → téléphone) ; composants `big` (panneau à gros texte),
 `counters`, `plan` (fiche d'une formule, option `zoom`), `stairs` (escalier des formules), `chrono` (en haut à droite, sur

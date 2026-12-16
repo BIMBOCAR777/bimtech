@@ -1,0 +1,527 @@
+{
+ "id": "EP06",
+ "engine": "style2",
+ "episode": "06/30",
+ "title": "Starter, Pro ou Business ?",
+ "slug": "starter-pro-ou-business",
+ "file": "bonapp_ep06_starter-pro-ou-business.mp4",
+ "bloc": "Le problème et la promesse",
+ "objectif": "Présenter les trois formules payantes avec leurs prix et limites exacts, sans inventer de popularité ni de fonctions.",
+ "hook": "500 francs par jour. Le prix d'un jus de bissap.",
+ "caption": "Quelle formule BonApp pour ton resto ? 🤔 Épisode 6/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #prix #entrepreneur",
+ "words": true,
+ "target": 53,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Quinze mille francs CFA par mois, soit cinq cents francs par jour."
+  },
+  {
+   "vo": "C'est la formule Starter."
+  },
+  {
+   "vo": "Tu passes à cinquante plats, cinq cents commandes par mois, vingt-cinq tables et cinq comptes équipe."
+  },
+  {
+   "vo": "Et tu débloques les statistiques et la gestion des stocks."
+  },
+  {
+   "vo": "Trente-cinq mille francs, c'est Pro, pour les restos qui tournent tous les jours : deux cents plats, deux mille commandes, soixante tables, quinze comptes."
+  },
+  {
+   "vo": "Avec les réservations, le fichier clients et la fidélité, et les exports pour ton comptable."
+  },
+  {
+   "vo": "Soixante-quinze mille francs, c'est Business : plats, commandes et tables illimités, jusqu'à quatre-vingt-dix-neuf comptes, et le support WhatsApp prioritaire."
+  },
+  {
+   "vo": "Chaque formule contient tout ce qu'a celle du dessous."
+  },
+  {
+   "vo": "Et quand ton resto grandit, tu changes de formule depuis ta page Abonnement."
+  },
+  {
+   "vo": "Prochain épisode : je crée un restaurant devant toi, en deux minutes."
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 4,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · 500 F par jour = un bissap (motion)",
+   "beat": 0,
+   "kw": [
+    "cinq",
+    "Starter"
+   ],
+   "els": [
+    {
+     "type": "title",
+     "text": "500 F par jour",
+     "kw": "le prix d'un bissap",
+     "y": 30,
+     "size": 60,
+     "kwSize": 84,
+     "at": -1,
+     "wiggle": "jour"
+    },
+    {
+     "type": "photo",
+     "draw": "img",
+     "img": "bissap",
+     "label": "Jus de bissap",
+     "x": 40,
+     "y": 290,
+     "w": 440,
+     "h": 640,
+     "at": -1,
+     "kind": "pop"
+    },
+    {
+     "type": "big",
+     "bg": "cream",
+     "text": "15 000",
+     "size": 150,
+     "sub": "FCFA / mois",
+     "subSize": 56,
+     "x": 510,
+     "y": 290,
+     "w": 486,
+     "h": 300,
+     "at": "Quinze",
+     "dropAt": "Quinze",
+     "subAt": "mois"
+    },
+    {
+     "type": "kw",
+     "text": "= 500 F / jour",
+     "x": 510,
+     "y": 630,
+     "size": 84,
+     "at": "cinq"
+    },
+    {
+     "type": "chip",
+     "icon": "stairs",
+     "sub": "c'est la formule",
+     "text": "Starter",
+     "tone": "orange",
+     "x": 510,
+     "y": 790,
+     "w": 486,
+     "at": "Starter"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "bill",
+     "label": "15 000 F / mois",
+     "at": "Quinze"
+    },
+    {
+     "icon": "glass",
+     "label": "500 F / jour",
+     "at": "jour"
+    },
+    {
+     "icon": "stairs",
+     "label": "Starter",
+     "at": "Starter"
+    }
+   ]
+  },
+  {
+   "name": "2 · Starter (motion)",
+   "beat": 2,
+   "pill": "Starter : + statistiques + stocks",
+   "kw": [
+    "cinquante",
+    "statistiques",
+    "stocks"
+   ],
+   "els": [
+    {
+     "type": "plan",
+     "theme": "cream",
+     "name": "Starter",
+     "price": 15000,
+     "priceAt": 0.05,
+     "x": 40,
+     "y": 120,
+     "w": 956,
+     "at": 0.02,
+     "kind": "up",
+     "limCols": 2,
+     "limits": [
+      {
+       "v": "50",
+       "l": "plats",
+       "at": "cinquante"
+      },
+      {
+       "v": "500",
+       "l": "commandes / mois",
+       "at": "cinq"
+      },
+      {
+       "v": "25",
+       "l": "tables",
+       "at": "vingt"
+      },
+      {
+       "v": "5",
+       "l": "comptes équipe",
+       "at": "comptes"
+      }
+     ],
+     "badges": [
+      {
+       "icon": "chart",
+       "text": "Statistiques semaine et mois",
+       "at": "statistiques"
+      },
+      {
+       "icon": "basket",
+       "text": "Gestion des stocks",
+       "at": "stocks"
+      }
+     ],
+     "zoom": 1.42,
+     "h": 0
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "dish",
+     "label": "50 plats",
+     "at": "cinquante"
+    },
+    {
+     "icon": "chart",
+     "label": "statistiques",
+     "at": "statistiques"
+    },
+    {
+     "icon": "basket",
+     "label": "stocks",
+     "at": "stocks"
+    }
+   ]
+  },
+  {
+   "name": "3 · Pro (motion)",
+   "beat": 4,
+   "pill": "Pro : réservations, clients, exports",
+   "kw": [
+    "Pro",
+    "réservations",
+    "exports"
+   ],
+   "els": [
+    {
+     "type": "plan",
+     "theme": "dark",
+     "name": "Pro",
+     "tag": "tous les jours",
+     "price": 35000,
+     "priceAt": "Trente",
+     "x": 40,
+     "y": 120,
+     "w": 956,
+     "at": 0.02,
+     "kind": "up",
+     "limCols": 2,
+     "limits": [
+      {
+       "v": "200",
+       "l": "plats",
+       "at": "deux"
+      },
+      {
+       "v": "2 000",
+       "l": "commandes / mois",
+       "at": "mille#2"
+      },
+      {
+       "v": "60",
+       "l": "tables",
+       "at": "soixante"
+      },
+      {
+       "v": "15",
+       "l": "comptes équipe",
+       "at": "quinze"
+      }
+     ],
+     "badges": [
+      {
+       "icon": "calendar",
+       "text": "Réservations",
+       "at": "réservations"
+      },
+      {
+       "icon": "star",
+       "text": "Fichier clients et fidélité",
+       "at": "fichier"
+      },
+      {
+       "icon": "file",
+       "text": "Exports PDF et CSV",
+       "at": "exports"
+      }
+     ],
+     "zoom": 1.3,
+     "h": 0
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "calendar",
+     "label": "réservations",
+     "at": "réservations"
+    },
+    {
+     "icon": "star",
+     "label": "fidélité",
+     "at": "fidélité"
+    },
+    {
+     "icon": "file",
+     "label": "exports",
+     "at": "exports"
+    }
+   ]
+  },
+  {
+   "name": "4 · Business (motion)",
+   "beat": 6,
+   "pill": "Business : illimité",
+   "kw": [
+    "Business",
+    "illimités",
+    "WhatsApp"
+   ],
+   "els": [
+    {
+     "type": "plan",
+     "theme": "orange",
+     "name": "Business",
+     "price": 75000,
+     "priceAt": "Soixante",
+     "x": 40,
+     "y": 120,
+     "w": 956,
+     "at": 0.02,
+     "kind": "up",
+     "limCols": 1,
+     "limits": [
+      {
+       "v": "Illimités",
+       "l": "plats, commandes et tables",
+       "at": "illimités"
+      },
+      {
+       "v": "99",
+       "l": "comptes équipe",
+       "at": "quatre"
+      }
+     ],
+     "badges": [
+      {
+       "icon": "whatsapp",
+       "text": "Support WhatsApp prioritaire",
+       "at": "WhatsApp"
+      }
+     ],
+     "zoom": 1.42,
+     "h": 0
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "infinity",
+     "label": "illimité",
+     "at": "illimités"
+    },
+    {
+     "icon": "team",
+     "label": "99 comptes",
+     "at": "quatre"
+    },
+    {
+     "icon": "whatsapp",
+     "label": "support prioritaire",
+     "at": "WhatsApp"
+    }
+   ]
+  },
+  {
+   "name": "5 · Chaque formule contient celle du dessous (appli)",
+   "beat": 7,
+   "pill": "Chaque formule = celle du dessous + plus",
+   "kw": [
+    "tout",
+    "Abonnement"
+   ],
+   "els": [
+    {
+     "type": "chip",
+     "icon": "layers",
+     "sub": "chaque formule contient",
+     "text": "tout celle du dessous",
+     "x": 40,
+     "y": 120,
+     "w": 530,
+     "at": "contient"
+    },
+    {
+     "type": "stairs",
+     "x": 60,
+     "y": 300,
+     "w": 490,
+     "h": 440,
+     "steps": [
+      {
+       "n": "Gratuit",
+       "at": "Chaque"
+      },
+      {
+       "n": "Starter",
+       "tone": "orange",
+       "at": "formule"
+      },
+      {
+       "n": "Pro",
+       "tone": "gold",
+       "at": "tout"
+      },
+      {
+       "n": "Business",
+       "tone": "orange",
+       "at": "dessous"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "icon": "refresh",
+     "sub": "tu changes de formule",
+     "text": "page Abonnement",
+     "tone": "orange",
+     "x": 40,
+     "y": 790,
+     "w": 530,
+     "at": "changes"
+    },
+    {
+     "type": "web",
+     "x": 596,
+     "y": 120,
+     "w": 410,
+     "h": 800,
+     "at": 0.05,
+     "screens": [
+      {
+       "kind": "plans",
+       "theme": "dark",
+       "page": "Abonnement",
+       "current": {
+        "i": 1,
+        "status": [
+         [
+          "pre",
+          "Actif",
+          "green"
+         ]
+        ]
+       },
+       "focus": [
+        [
+         "dessous",
+         0
+        ],
+        [
+         "changes",
+         2
+        ],
+        [
+         "Abonnement",
+         3
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "layers",
+     "label": "tout inclus",
+     "at": "contient"
+    },
+    {
+     "icon": "grow",
+     "label": "ton resto grandit",
+     "at": "grandit"
+    },
+    {
+     "icon": "file",
+     "label": "page Abonnement",
+     "at": "Abonnement"
+    }
+   ]
+  },
+  {
+   "name": "6 · Fin (motion)",
+   "beat": 9,
+   "kw": [
+    "minutes"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "free": "Gratuit · Starter · Pro · Business",
+     "freeIcon": "stairs",
+     "freeTone": "orange",
+     "freeAt": 0.25,
+     "next": "Je crée un restaurant en 2 minutes",
+     "nextIcon": "stopwatch",
+     "nextAt": "Prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "stopwatch",
+     "label": "2 minutes",
+     "at": "minutes"
+    },
+    {
+     "icon": "phone",
+     "label": "devant toi",
+     "at": "devant"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

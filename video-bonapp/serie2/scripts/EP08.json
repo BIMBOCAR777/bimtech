@@ -1,0 +1,675 @@
+{
+ "id": "EP08",
+ "engine": "style2",
+ "episode": "08/30",
+ "title": "Payer ton abonnement par Mobile Money",
+ "slug": "payer-ton-abonnement-par-mobile-money",
+ "file": "bonapp_ep08_payer-ton-abonnement-par-mobile-money.mp4",
+ "bloc": "Démarrer",
+ "objectif": "Montrer le paiement de l'abonnement par SASPay (Orange Money, Wave, Moov Money, Mobi Cash) et l'activation de la formule.",
+ "hook": "Pas de carte bancaire ? Pas de problème.",
+ "caption": "L'abonnement BonApp se paie en Mobile Money 📱 Épisode 8/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #OrangeMoney #Wave #MobileMoney",
+ "words": true,
+ "target": 55,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Pas de carte bancaire ?"
+  },
+  {
+   "vo": "Aucun problème : ton abonnement BonApp se paie avec ton téléphone."
+  },
+  {
+   "vo": "Et c'est réglé en deux minutes."
+  },
+  {
+   "vo": "Si tu as choisi Starter, Pro ou Business, BonApp t'amène sur ta page Abonnement."
+  },
+  {
+   "vo": "Tu appuies sur « Payer »."
+  },
+  {
+   "vo": "Tu arrives sur la page de paiement sécurisée de notre partenaire."
+  },
+  {
+   "vo": "Tu choisis Orange Money, Wave, Moov Money ou Mobi Cash."
+  },
+  {
+   "vo": "Pas besoin de compte en banque : ton compte mobile suffit."
+  },
+  {
+   "vo": "Tu confirmes sur ton téléphone, comme pour n'importe quel paiement."
+  },
+  {
+   "vo": "Dès que le paiement est confirmé, ta formule s'active, ton espace s'ouvre, et ta facture est créée."
+  },
+  {
+   "vo": "Pas besoin de nous envoyer une capture d'écran : tout est automatique."
+  },
+  {
+   "vo": "Pas prêt à payer aujourd'hui ?"
+  },
+  {
+   "vo": "Tu peux passer à la formule Gratuite, et changer plus tard."
+  },
+  {
+   "vo": "Tes plats et tes réglages restent là."
+  },
+  {
+   "vo": "Prochain épisode : on ajoute notre premier plat."
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 6,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · Pas de carte bancaire (réel -> dessin)",
+   "beat": 0,
+   "kw": [
+    "carte",
+    "téléphone",
+    "deux"
+   ],
+   "els": [
+    {
+     "type": "title",
+     "text": "Pas de carte bancaire ?",
+     "kw": "Pas de problème.",
+     "y": 30,
+     "size": 60,
+     "kwSize": 84,
+     "at": -1,
+     "kwAt": "problème"
+    },
+    {
+     "type": "photo",
+     "draw": "wallet",
+     "x": 40,
+     "y": 290,
+     "w": 956,
+     "h": 420,
+     "at": -1,
+     "kind": "pop",
+     "openAt": "carte",
+     "shrugAt": "problème",
+     "phoneAt": "téléphone"
+    },
+    {
+     "type": "chip",
+     "icon": "mobileMoney",
+     "sub": "ton abonnement se paie",
+     "text": "avec ton téléphone",
+     "x": 40,
+     "y": 745,
+     "w": 540,
+     "at": "téléphone",
+     "tone": "orange"
+    },
+    {
+     "type": "chip",
+     "icon": "stopwatch",
+     "sub": "c'est réglé en",
+     "text": "2 minutes",
+     "x": 600,
+     "y": 745,
+     "w": 396,
+     "at": "réglé"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "cardOff",
+     "label": "sans carte",
+     "at": "carte"
+    },
+    {
+     "icon": "phone",
+     "label": "ton téléphone",
+     "at": "téléphone"
+    },
+    {
+     "icon": "stopwatch",
+     "label": "2 minutes",
+     "at": "minutes"
+    }
+   ]
+  },
+  {
+   "name": "2 · Page Abonnement, Payer (appli)",
+   "beat": 3,
+   "pill": "Page Abonnement → « Payer »",
+   "kw": [
+    "Abonnement",
+    "Payer"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "1",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "stairs",
+     "sub": "tu as choisi",
+     "text": "Starter, Pro ou Business",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "Starter"
+    },
+    {
+     "type": "chip",
+     "icon": "file",
+     "sub": "BonApp t'amène sur",
+     "text": "ta page Abonnement",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "Abonnement"
+    },
+    {
+     "type": "chip",
+     "icon": "mobileMoney",
+     "sub": "tu appuies sur",
+     "text": "« Payer »",
+     "x": 40,
+     "y": 670,
+     "w": 510,
+     "at": "Payer",
+     "tone": "orange"
+    },
+    {
+     "type": "web",
+     "over": true,
+     "x": 572,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "outScene": 5,
+     "screens": [
+      {
+       "kind": "plans",
+       "theme": "dark",
+       "page": "Abonnement",
+       "current": {
+        "i": 2,
+        "status": [
+         [
+          "pre",
+          "Paiement en attente",
+          "orange"
+         ]
+        ]
+       },
+       "focus": [
+        [
+         "Starter",
+         1
+        ],
+        [
+         "Pro",
+         2
+        ],
+        [
+         "Business",
+         3
+        ]
+       ],
+       "btn": {
+        "i": 2,
+        "text": "Payer",
+        "at": "Payer"
+       }
+      },
+      {
+       "kind": "pay",
+       "scene": 2,
+       "at": "start+0.05",
+       "merchant": "BonApp · Formule Pro",
+       "amount": "35 000 FCFA",
+       "hl": [
+        "Orange",
+        "Wave",
+        "Moov",
+        "Mobi"
+       ],
+       "pick": 0,
+       "pickAt": "mobile",
+       "payAt": "suffit"
+      },
+      {
+       "kind": "confirm",
+       "scene": 3,
+       "at": "start+0.05",
+       "amount": "35 000 FCFA",
+       "tap": "comme"
+      },
+      {
+       "kind": "plans",
+       "scene": 4,
+       "at": "start+0.05",
+       "theme": "dark",
+       "page": "Abonnement",
+       "current": {
+        "i": 2,
+        "status": [
+         [
+          "pre",
+          "Paiement en attente",
+          "orange"
+         ],
+         [
+          "active",
+          "Actif",
+          "green"
+         ]
+        ],
+        "notes": [
+         {
+          "at": "ouvre",
+          "text": "Espace ouvert",
+          "icon": "check"
+         },
+         {
+          "at": "facture",
+          "text": "Facture créée",
+          "icon": "file"
+         }
+        ]
+       },
+       "toast": {
+        "at": "confirmé",
+        "text": "Paiement reçu",
+        "out": "capture"
+       }
+      },
+      {
+       "kind": "plans",
+       "scene": 5,
+       "at": "start+0.05",
+       "theme": "dark",
+       "page": "Abonnement",
+       "current": {
+        "i": 2,
+        "status": [
+         [
+          "pre",
+          "Actif",
+          "green"
+         ]
+        ]
+       },
+       "btn": {
+        "i": 0,
+        "text": "Passer au Gratuit",
+        "at": "passer",
+        "hover": true
+       },
+       "focus": [
+        [
+         "plats",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "stairs",
+     "label": "ta formule",
+     "at": "Starter"
+    },
+    {
+     "icon": "file",
+     "label": "page Abonnement",
+     "at": "Abonnement"
+    },
+    {
+     "icon": "mobileMoney",
+     "label": "Payer",
+     "at": "Payer"
+    }
+   ]
+  },
+  {
+   "name": "3 · Page de paiement sécurisée (appli)",
+   "beat": 5,
+   "pill": "Orange Money · Wave · Moov Money · Mobi Cash",
+   "kw": [
+    "sécurisée",
+    "Orange",
+    "mobile"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "2",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "lock",
+     "sub": "la page de paiement",
+     "text": "sécurisée",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "sécurisée"
+    },
+    {
+     "type": "chip",
+     "icon": "mobileMoney",
+     "sub": "tu choisis ton",
+     "text": "Mobile Money",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "choisis"
+    },
+    {
+     "type": "chip",
+     "icon": "cardOff",
+     "sub": "pas besoin de",
+     "text": "compte en banque",
+     "x": 40,
+     "y": 670,
+     "w": 510,
+     "at": "banque"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "ton compte mobile",
+     "text": "suffit",
+     "x": 40,
+     "y": 795,
+     "w": 510,
+     "at": "suffit",
+     "tone": "green",
+     "badge": "suffit"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "lock",
+     "label": "sécurisé",
+     "at": "sécurisée"
+    },
+    {
+     "icon": "mobileMoney",
+     "label": "Mobile Money",
+     "at": "Orange"
+    },
+    {
+     "icon": "cardOff",
+     "label": "sans banque",
+     "at": "banque"
+    }
+   ]
+  },
+  {
+   "name": "4 · Tu confirmes (appli)",
+   "beat": 8,
+   "pill": "Tu confirmes sur ton téléphone",
+   "kw": [
+    "confirmes",
+    "paiement"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "3",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "confirm",
+     "sub": "tu confirmes",
+     "text": "sur ton téléphone",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "confirmes",
+     "tone": "orange"
+    },
+    {
+     "type": "chip",
+     "icon": "phone",
+     "sub": "comme pour",
+     "text": "n'importe quel paiement",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "comme"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "confirm",
+     "label": "tu confirmes",
+     "at": "confirmes"
+    },
+    {
+     "icon": "phone",
+     "label": "ton téléphone",
+     "at": "téléphone"
+    },
+    {
+     "icon": "check",
+     "label": "c'est payé",
+     "at": "paiement"
+    }
+   ]
+  },
+  {
+   "name": "5 · Formule activée (appli)",
+   "beat": 9,
+   "pill": "Formule activée",
+   "kw": [
+    "active",
+    "facture",
+    "automatique"
+   ],
+   "els": [
+    {
+     "type": "kw",
+     "text": "activée",
+     "x": 40,
+     "y": 130,
+     "size": 100,
+     "at": "active"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "ta formule",
+     "text": "s'active",
+     "x": 40,
+     "y": 330,
+     "w": 510,
+     "at": "active",
+     "tone": "green"
+    },
+    {
+     "type": "chip",
+     "icon": "chart",
+     "sub": "ton espace",
+     "text": "s'ouvre",
+     "x": 40,
+     "y": 455,
+     "w": 510,
+     "at": "ouvre"
+    },
+    {
+     "type": "chip",
+     "icon": "file",
+     "sub": "ta facture",
+     "text": "est créée",
+     "x": 40,
+     "y": 580,
+     "w": 510,
+     "at": "facture"
+    },
+    {
+     "type": "chip",
+     "icon": "camera",
+     "sub": "pas de capture d'écran :",
+     "text": "tout est automatique",
+     "x": 40,
+     "y": 705,
+     "w": 510,
+     "at": "automatique",
+     "tone": "orange"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "check",
+     "label": "formule active",
+     "at": "active"
+    },
+    {
+     "icon": "file",
+     "label": "facture créée",
+     "at": "facture"
+    },
+    {
+     "icon": "bolt",
+     "label": "automatique",
+     "at": "automatique"
+    }
+   ]
+  },
+  {
+   "name": "6 · Pas prêt ? Passe au Gratuit (appli)",
+   "beat": 11,
+   "pill": "Pas prêt ? Passe au Gratuit",
+   "kw": [
+    "Gratuite",
+    "restent"
+   ],
+   "els": [
+    {
+     "type": "kw",
+     "text": "pas prêt ?",
+     "x": 40,
+     "y": 130,
+     "size": 100,
+     "at": "prêt"
+    },
+    {
+     "type": "chip",
+     "icon": "gift",
+     "sub": "tu passes à la",
+     "text": "formule Gratuite",
+     "x": 40,
+     "y": 330,
+     "w": 510,
+     "at": "Gratuite",
+     "tone": "orange"
+    },
+    {
+     "type": "chip",
+     "icon": "refresh",
+     "sub": "et tu changes",
+     "text": "plus tard",
+     "x": 40,
+     "y": 455,
+     "w": 510,
+     "at": "changer"
+    },
+    {
+     "type": "chip",
+     "icon": "dish",
+     "sub": "tes plats et tes réglages",
+     "text": "restent là",
+     "x": 40,
+     "y": 580,
+     "w": 510,
+     "at": "restent",
+     "tone": "green",
+     "badge": "là"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "gift",
+     "label": "Gratuit",
+     "at": "Gratuite"
+    },
+    {
+     "icon": "refresh",
+     "label": "plus tard",
+     "at": "tard"
+    },
+    {
+     "icon": "check",
+     "label": "rien de perdu",
+     "at": "restent"
+    }
+   ]
+  },
+  {
+   "name": "7 · Fin (motion)",
+   "beat": 14,
+   "kw": [
+    "plat"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "free": "Abonnement payé en 1 minute",
+     "freeIcon": "mobileMoney",
+     "freeTone": "orange",
+     "freeAt": 0.25,
+     "next": "Ajouter ton premier plat",
+     "nextIcon": "dish",
+     "nextAt": "Prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "mobileMoney",
+     "label": "payé",
+     "at": "Prochain"
+    },
+    {
+     "icon": "dish",
+     "label": "premier plat",
+     "at": "plat"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

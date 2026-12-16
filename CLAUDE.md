@@ -87,7 +87,10 @@ avec le mot-clé surligné.
 | EP02 | Le menu taché | fait le 8 décembre (45,3 s) |
 | EP03 | Les comptes du soir | fait le 8 décembre (48,8 s) — chiffres du tableau de bord = démo (affiché à l'écran) |
 | EP04 | BonApp en 60 secondes | fait le 8 décembre (44,7 s) |
-| EP05 | Commencer à 0 franc | **en attente de crédits** : voix ≈ 784 crédits, il en restait 168 le 8 décembre ; remise à zéro le 3 janvier 2027 (ou recharge) |
+| EP05 | Commencer à 0 franc | script prêt, mise en page vérifiée avec une voix provisoire ; **attend la voix de Tony** |
+| EP06 | Starter, Pro ou Business ? | script prêt, mise en page vérifiée ; attend la voix |
+| EP07 | Je crée un restaurant en 2 minutes | script prêt, mise en page vérifiée ; attend la voix. Chrono « 1:52 » à vérifier sur une vraie inscription |
+| EP08 | Payer ton abonnement par Mobile Money | script prêt, mise en page vérifiée ; attend la voix. Page de paiement = maquette neutre (pas d'imitation d'opérateur) ; faire un vrai paiement avant publication |
 
 Le brief des 30 épisodes (scènes, textes, voix off, légendes), envoyé le 8 décembre, est rangé dans
 `video-bonapp/serie2/brief/serie-tiktok-bonapp.md`. Voix off EP05 à EP30 : 20 629 caractères (≈ 20 600 crédits avec
@@ -106,6 +109,17 @@ modifier un prix, ajouter un plat, plat épuisé, inscription, fiche de commande
 étiquette « Exemple de démo »), `cmenu` (menu client mis à jour en direct), `order` (scan → panier → sur place / à emporter /
 livraison → valider), `track` (suivi du client). Statuts de commande sur la tablette : `"status": [[mot, texte, ton], …]`.
 Données de démo : Maquis Chez Awa, CMD-0042 table 5, plats et prix du brief.
+
+**Composants ajoutés pour EP05-EP08** (`style2/engine2c.js`, `style2/style2c.css`, icônes `style2/icons3.js`) :
+dessins `kiosk` (petit maquis de jour), `wallet` (portefeuille sans carte → téléphone) ; composants `big` (panneau à gros texte),
+`counters`, `plan` (fiche d'une formule, option `zoom`), `stairs` (escalier des formules), `chrono` (en haut à droite, sur
+plusieurs scènes), `admin` + `alert` (limite atteinte), `web` (téléphone à plusieurs écrans : `home`, `plans`, `form`, `code`,
+`space`, `pay`, `confirm`). Avec `"over": true`, le téléphone `web` reste d'une scène à l'autre ; chaque écran vise sa scène
+avec `"scene": i` et le téléphone sort à `outScene` / `outAt`.
+
+**Tester sans crédits** : `python3 -I tools/placeholder_take.py serie2/scripts/EPxx.json <dossier>` fabrique une voix provisoire
+(bips calés sur la longueur des mots, ≈ la durée de Tony), puis `node tools/render.js stills serie2/scripts/EPxx.json <dossier> auto`.
+Ne jamais écrire cette voix provisoire dans `.cache/tts/imports`.
 
 **Fabriquer** :
 

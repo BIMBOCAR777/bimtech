@@ -539,7 +539,7 @@ const BA = (() => {
   // extensions (style2/engine2b.js) : nouveaux dessins et composants, avec les mêmes outils
   function extend(fn) {
     fn({ $, cl, eo, eio, spring, norm, ic, esc, resolve, wordEnd, sfx, add, pos, wipe, person, lights, twinkle, smoke, qrSvg,
-      DRAW, COMP, IMG, over: () => overEl, err: (m) => ERR.push(m) });
+      DRAW, COMP, IMG, over: () => overEl, scenes: () => SCENES, err: (m) => ERR.push(m) });
   }
   return { load, seek, cover, extend };
 })();

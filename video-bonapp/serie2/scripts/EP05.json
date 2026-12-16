@@ -1,0 +1,531 @@
+{
+ "id": "EP05",
+ "engine": "style2",
+ "episode": "05/30",
+ "title": "Commencer à 0 franc",
+ "slug": "commencer-a-0-franc",
+ "file": "bonapp_ep05_commencer-a-0-franc.mp4",
+ "bloc": "Le problème et la promesse",
+ "objectif": "Présenter la formule Gratuite (pour toujours, sans carte bancaire) et ses limites exactes, et rassurer sur le passage à la formule du dessus.",
+ "hook": "0 franc. Pour toujours.",
+ "caption": "Oui, c'est vraiment gratuit. Pour toujours. 🆓 Épisode 5/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #gratuit #maquis",
+ "words": true,
+ "target": 54,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Zéro franc CFA."
+  },
+  {
+   "vo": "Pas un essai de quinze jours, pas de carte bancaire."
+  },
+  {
+   "vo": "La formule Gratuite de BonApp, c'est pour toujours."
+  },
+  {
+   "vo": "Avec elle, tu as ton menu digital avec QR code, l'écran des commandes pour ta cuisine, et tes ventes du jour."
+  },
+  {
+   "vo": "Tu peux mettre jusqu'à quinze plats, recevoir cent commandes par mois, équiper dix tables, avec deux comptes pour ton équipe, toi compris."
+  },
+  {
+   "vo": "Pour un petit maquis, ou pour essayer avec ta vraie carte, c'est largement suffisant."
+  },
+  {
+   "vo": "Tu testes avec tes vrais clients, sans aucun risque."
+  },
+  {
+   "vo": "Et le jour où tu grandis, BonApp te prévient quand tu atteins une limite."
+  },
+  {
+   "vo": "Tu passes à la formule du dessus, et tu ne perds rien de ce que tu as créé."
+  },
+  {
+   "vo": "Commence gratuitement, ce soir."
+  },
+  {
+   "vo": "Prochain épisode : Starter, Pro et Business, laquelle est faite pour toi ?"
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 5,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · 0 FCFA, pour toujours (motion)",
+   "beat": 0,
+   "kw": [
+    "zéro",
+    "toujours"
+   ],
+   "els": [
+    {
+     "type": "big",
+     "bg": "orange",
+     "text": "0 FCFA",
+     "size": 250,
+     "sub": "pour toujours",
+     "subSize": 92,
+     "x": 40,
+     "y": 30,
+     "w": 956,
+     "h": 470,
+     "at": -1,
+     "dropAt": 0,
+     "subAt": 0.2
+    },
+    {
+     "type": "strikes",
+     "x": 40,
+     "y": 650,
+     "w": 956,
+     "h": 280,
+     "at": "Pas",
+     "size": 58,
+     "rowH": 130,
+     "padY": 22,
+     "rows": [
+      {
+       "text": "Un essai de 15 jours",
+       "then": "non : c'est pour toujours",
+       "at": "essai",
+       "strike": "jours+0.15"
+      },
+      {
+       "text": "Une carte bancaire",
+       "then": "pas besoin",
+       "at": "carte",
+       "strike": "bancaire+0.15"
+      }
+     ]
+    },
+    {
+     "type": "kw",
+     "text": "Formule Gratuite",
+     "tone": "dark",
+     "x": 0,
+     "y": 530,
+     "size": 80,
+     "at": "Gratuite",
+     "center": true
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "gift",
+     "label": "0 franc",
+     "at": "Zéro"
+    },
+    {
+     "icon": "cardOff",
+     "label": "sans carte",
+     "at": "bancaire"
+    },
+    {
+     "icon": "infinity",
+     "label": "pour toujours",
+     "at": "toujours"
+    }
+   ]
+  },
+  {
+   "name": "2 · Ce que tu as avec le Gratuit (appli)",
+   "beat": 3,
+   "pill": "La formule Gratuite",
+   "kw": [
+    "menu",
+    "cuisine",
+    "ventes"
+   ],
+   "els": [
+    {
+     "type": "plan",
+     "theme": "cream",
+     "name": "Gratuit",
+     "tag": "pour toujours",
+     "price": 0,
+     "x": 40,
+     "y": 120,
+     "w": 540,
+     "at": 0.02,
+     "kind": "up",
+     "features": [
+      {
+       "icon": "qr",
+       "text": "Menu digital QR code",
+       "at": "menu"
+      },
+      {
+       "icon": "chef",
+       "text": "Écran cuisine",
+       "at": "écran"
+      },
+      {
+       "icon": "chart",
+       "text": "Ventes du jour",
+       "at": "ventes"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "icon": "bill",
+     "sub": "tes clients paient",
+     "text": "en espèces",
+     "x": 40,
+     "y": 560,
+     "w": 540,
+     "at": "ventes+0.2"
+    },
+    {
+     "type": "web",
+     "x": 598,
+     "y": 120,
+     "w": 410,
+     "h": 800,
+     "at": 0.05,
+     "screens": [
+      {
+       "kind": "plans",
+       "title": "Choisis ta formule",
+       "focus": [
+        [
+         "elle",
+         0
+        ],
+        [
+         "menu",
+         0
+        ],
+        [
+         "ventes",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "qr",
+     "label": "menu QR",
+     "at": "QR"
+    },
+    {
+     "icon": "chef",
+     "label": "écran cuisine",
+     "at": "cuisine"
+    },
+    {
+     "icon": "chart",
+     "label": "ventes du jour",
+     "at": "ventes"
+    }
+   ]
+  },
+  {
+   "name": "3 · Les limites exactes (motion)",
+   "beat": 4,
+   "pill": "Ce que tu peux faire",
+   "kw": [
+    "quinze",
+    "cent",
+    "dix",
+    "deux"
+   ],
+   "els": [
+    {
+     "type": "counters",
+     "x": 40,
+     "y": 120,
+     "w": 956,
+     "h": 620,
+     "cols": 2,
+     "size": 150,
+     "labelSize": 38,
+     "items": [
+      {
+       "v": 15,
+       "label": "plats",
+       "at": "quinze"
+      },
+      {
+       "v": 100,
+       "label": "commandes / mois",
+       "at": "cent"
+      },
+      {
+       "v": 10,
+       "label": "tables",
+       "at": "dix"
+      },
+      {
+       "v": 2,
+       "label": "comptes équipe",
+       "at": "deux"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "icon": "user",
+     "sub": "deux comptes,",
+     "text": "toi compris",
+     "tone": "orange",
+     "x": 263,
+     "y": 790,
+     "w": 510,
+     "at": "toi"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "dish",
+     "label": "15 plats",
+     "at": "quinze"
+    },
+    {
+     "icon": "receipt",
+     "label": "100 commandes",
+     "at": "cent"
+    },
+    {
+     "icon": "team",
+     "label": "2 comptes",
+     "at": "deux"
+    }
+   ]
+  },
+  {
+   "name": "4 · Parfait pour démarrer (réel -> dessin)",
+   "beat": 5,
+   "pill": "Parfait pour démarrer",
+   "kw": [
+    "maquis",
+    "suffisant",
+    "risque"
+   ],
+   "els": [
+    {
+     "type": "photo",
+     "draw": "kiosk",
+     "x": 40,
+     "y": 120,
+     "w": 956,
+     "h": 540,
+     "at": 0.02,
+     "waveAt": "petit"
+    },
+    {
+     "type": "chip",
+     "icon": "table",
+     "sub": "pour un",
+     "text": "petit maquis",
+     "x": 40,
+     "y": 690,
+     "w": 470,
+     "at": "petit"
+    },
+    {
+     "type": "chip",
+     "icon": "dish",
+     "sub": "ou pour essayer",
+     "text": "avec ta vraie carte",
+     "x": 526,
+     "y": 690,
+     "w": 470,
+     "at": "essayer"
+    },
+    {
+     "type": "chip",
+     "icon": "shield",
+     "sub": "avec tes vrais clients",
+     "text": "sans aucun risque",
+     "tone": "green",
+     "x": 223,
+     "y": 815,
+     "w": 590,
+     "at": "testes",
+     "badge": "risque"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "table",
+     "label": "petit maquis",
+     "at": "petit"
+    },
+    {
+     "icon": "dish",
+     "label": "ta vraie carte",
+     "at": "carte"
+    },
+    {
+     "icon": "shield",
+     "label": "0 risque",
+     "at": "risque"
+    }
+   ]
+  },
+  {
+   "name": "5 · Tu grandis ? Tu changes de formule (appli)",
+   "beat": 7,
+   "pill": "Tu grandis ? Tu changes de formule",
+   "kw": [
+    "grandis",
+    "limite",
+    "perds"
+   ],
+   "els": [
+    {
+     "type": "kw",
+     "text": "tu grandis ?",
+     "x": 40,
+     "y": 150,
+     "size": 96,
+     "at": "grandis"
+    },
+    {
+     "type": "chip",
+     "icon": "bell",
+     "sub": "BonApp te prévient",
+     "text": "limite atteinte",
+     "x": 40,
+     "y": 330,
+     "w": 510,
+     "at": "prévient"
+    },
+    {
+     "type": "chip",
+     "icon": "stairs",
+     "sub": "tu passes à",
+     "text": "la formule du dessus",
+     "x": 40,
+     "y": 455,
+     "w": 510,
+     "at": "passes"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "tu ne perds rien",
+     "text": "de ce que tu as créé",
+     "tone": "green",
+     "x": 40,
+     "y": 580,
+     "w": 510,
+     "at": "perds",
+     "badge": "créé"
+    },
+    {
+     "type": "admin",
+     "x": 572,
+     "y": 120,
+     "w": 440,
+     "h": 810,
+     "at": 0.02,
+     "kind": "up",
+     "page": "Ma carte",
+     "badge": "15 / 15 plats",
+     "rows": [
+      {
+       "img": "attieke",
+       "n": "Attiéké poisson",
+       "p": "2 500 F"
+      },
+      {
+       "img": "poulet",
+       "n": "Poulet braisé",
+       "p": "3 500 F"
+      },
+      {
+       "img": "alloco",
+       "n": "Alloco",
+       "p": "1 000 F"
+      },
+      {
+       "img": "bissap",
+       "n": "Jus de bissap",
+       "p": "1 000 F"
+      }
+     ],
+     "alert": {
+      "at": "limite",
+      "title": "Limite atteinte",
+      "text": "Limite de 15 plats atteinte avec la formule Gratuit. Passez à la formule Starter (50 plats) depuis la page Abonnement."
+     }
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "grow",
+     "label": "tu grandis",
+     "at": "grandis"
+    },
+    {
+     "icon": "bell",
+     "label": "BonApp prévient",
+     "at": "prévient"
+    },
+    {
+     "icon": "check",
+     "label": "rien de perdu",
+     "at": "perds"
+    }
+   ]
+  },
+  {
+   "name": "6 · Fin (motion)",
+   "beat": 9,
+   "kw": [
+    "gratuitement",
+    "Starter"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "free": "Commence gratuitement ce soir",
+     "freeIcon": "gift",
+     "freeTone": "orange",
+     "freeAt": "gratuitement",
+     "next": "Starter, Pro ou Business ?",
+     "nextIcon": "stairs",
+     "nextAt": "Prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "gift",
+     "label": "gratuit",
+     "at": "gratuitement"
+    },
+    {
+     "icon": "stairs",
+     "label": "3 formules",
+     "at": "Starter"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

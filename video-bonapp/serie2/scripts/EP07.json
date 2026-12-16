@@ -1,0 +1,654 @@
+{
+ "id": "EP07",
+ "engine": "style2",
+ "episode": "07/30",
+ "title": "Je crée un restaurant en 2 minutes",
+ "slug": "je-cree-un-restaurant-en-2-minutes",
+ "file": "bonapp_ep07_je-cree-un-restaurant-en-2-minutes.mp4",
+ "bloc": "Démarrer",
+ "objectif": "Montrer l'inscription réelle pas à pas : formule, formulaire, code à 6 chiffres par email, arrivée dans l'espace.",
+ "hook": "Je crée un restaurant en 2 minutes. Regarde.",
+ "caption": "Ton restaurant en ligne en moins de 2 minutes 🚀 Épisode 7/30. Lien dans la bio.",
+ "hashtags": "#BonApp #restaurant #Mali #Bamako #restaurateur #tuto #digital",
+ "words": true,
+ "target": 55,
+ "tail": 1.1,
+ "beats": [
+  {
+   "vo": "Je crée un restaurant devant toi."
+  },
+  {
+   "vo": "Chrono lancé."
+  },
+  {
+   "vo": "Sur le site BonApp, je choisis ma formule."
+  },
+  {
+   "vo": "Pour l'exemple, je prends Gratuit."
+  },
+  {
+   "vo": "Je remplis le nom du restaurant, mon nom, mon numéro malien, mon email, et un mot de passe d'au moins huit caractères."
+  },
+  {
+   "vo": "BonApp m'envoie un code à six chiffres par email."
+  },
+  {
+   "vo": "Je le tape, et mon compte est confirmé."
+  },
+  {
+   "vo": "Ce code prouve que l'email est bien à moi."
+  },
+  {
+   "vo": "Pas reçu ?"
+  },
+  {
+   "vo": "Le bouton « Renvoyer le code » apparaît au bout d'une minute."
+  },
+  {
+   "vo": "Et voilà mon espace : tableau de bord, commandes, carte, équipe."
+  },
+  {
+   "vo": "Mes premières catégories sont même déjà prêtes."
+  },
+  {
+   "vo": "Il ne me reste qu'à ajouter mes plats et imprimer mes QR codes."
+  },
+  {
+   "vo": "Moins de deux minutes, sans informaticien, depuis mon téléphone."
+  },
+  {
+   "vo": "Si tu choisis une formule payante, il reste une étape : le paiement."
+  },
+  {
+   "vo": "C'est le prochain épisode."
+  },
+  {
+   "vo": "Abonne-toi."
+  }
+ ],
+ "music": [
+  {
+   "scene": 0,
+   "at": 0,
+   "mood": "groove"
+  },
+  {
+   "scene": 6,
+   "at": 0,
+   "mood": "light"
+  }
+ ],
+ "scenes": [
+  {
+   "name": "1 · Chrono lancé (appli)",
+   "beat": 0,
+   "kw": [
+    "restaurant",
+    "Chrono"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "text": "Je crée",
+     "x": 40,
+     "y": 120,
+     "size": 74,
+     "weight": 800,
+     "at": -1
+    },
+    {
+     "type": "text",
+     "text": "un resto",
+     "x": 40,
+     "y": 205,
+     "size": 74,
+     "weight": 800,
+     "at": -1
+    },
+    {
+     "type": "kw",
+     "text": "en 2 min",
+     "x": 40,
+     "y": 310,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "type": "chip",
+     "icon": "stopwatch",
+     "sub": "devant toi,",
+     "text": "chrono lancé",
+     "x": 40,
+     "y": 560,
+     "w": 510,
+     "at": "Chrono",
+     "tone": "orange"
+    },
+    {
+     "type": "web",
+     "over": true,
+     "x": 572,
+     "y": 110,
+     "w": 440,
+     "h": 820,
+     "at": 0.02,
+     "outScene": 4,
+     "screens": [
+      {
+       "kind": "home",
+       "strikeAt": 0.3,
+       "tap": "lancé"
+      },
+      {
+       "kind": "plans",
+       "scene": 1,
+       "at": "site",
+       "title": "Choisis ta formule",
+       "pick": {
+        "i": 0,
+        "at": "Gratuit"
+       }
+      },
+      {
+       "kind": "form",
+       "scene": 2,
+       "at": "start+0.05",
+       "fields": [
+        {
+         "label": "Nom du restaurant",
+         "value": "Maquis Chez Awa",
+         "at": "restaurant"
+        },
+        {
+         "label": "Ton nom",
+         "value": "Awa",
+         "at": "nom#2"
+        },
+        {
+         "label": "Téléphone",
+         "value": "+223 •• •• •• ••",
+         "at": "numéro"
+        },
+        {
+         "label": "Email",
+         "value": "awa@example.com",
+         "at": "email"
+        },
+        {
+         "label": "Mot de passe (8 caractères min.)",
+         "value": "••••••••••",
+         "at": "passe",
+         "step": 0.07
+        }
+       ],
+       "tap": "caractères"
+      },
+      {
+       "kind": "code",
+       "scene": 3,
+       "at": "start+0.05",
+       "code": "482719",
+       "notifAt": "envoie",
+       "typeAt": "tape",
+       "okAt": "confirmé",
+       "resendAt": "minute"
+      },
+      {
+       "kind": "space",
+       "scene": 4,
+       "at": "start+0.05",
+       "page": "Bienvenue, Awa",
+       "menuAt": [
+        "tableau",
+        "commandes",
+        "carte",
+        "équipe",
+        "équipe+0.2"
+       ],
+       "carteAt": "premières",
+       "addAt": "ajouter",
+       "qrAt": "QR"
+      }
+     ]
+    },
+    {
+     "type": "chrono",
+     "startAt": "Chrono",
+     "stopScene": 5,
+     "stopAt": "Moins",
+     "end": "1:52"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "table",
+     "label": "un restaurant",
+     "at": "restaurant"
+    },
+    {
+     "icon": "phone",
+     "label": "devant toi",
+     "at": "devant"
+    },
+    {
+     "icon": "stopwatch",
+     "label": "chrono lancé",
+     "at": "Chrono"
+    }
+   ]
+  },
+  {
+   "name": "2 · Étape 1, la formule (appli)",
+   "beat": 2,
+   "pill": "Étape 1 · la formule",
+   "kw": [
+    "formule",
+    "Gratuit"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "1",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "globe",
+     "sub": "sur le site",
+     "text": "BonApp",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "site"
+    },
+    {
+     "type": "chip",
+     "icon": "stairs",
+     "sub": "je choisis",
+     "text": "ma formule",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "formule"
+    },
+    {
+     "type": "chip",
+     "icon": "gift",
+     "sub": "pour l'exemple :",
+     "text": "Gratuit",
+     "x": 40,
+     "y": 670,
+     "w": 510,
+     "at": "Gratuit",
+     "tone": "orange"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "globe",
+     "label": "le site",
+     "at": "site"
+    },
+    {
+     "icon": "stairs",
+     "label": "la formule",
+     "at": "formule"
+    },
+    {
+     "icon": "gift",
+     "label": "Gratuit",
+     "at": "Gratuit"
+    }
+   ]
+  },
+  {
+   "name": "3 · Étape 2, le formulaire (appli)",
+   "beat": 4,
+   "pill": "Étape 2 · nom, téléphone, email",
+   "kw": [
+    "restaurant",
+    "email",
+    "huit"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "2",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "table",
+     "sub": "nom du restaurant",
+     "text": "et ton nom",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "restaurant"
+    },
+    {
+     "type": "chip",
+     "icon": "phone",
+     "sub": "numéro malien",
+     "text": "+223",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "numéro"
+    },
+    {
+     "type": "chip",
+     "icon": "mail",
+     "sub": "ton email",
+     "text": "+ mot de passe",
+     "x": 40,
+     "y": 670,
+     "w": 510,
+     "at": "email"
+    },
+    {
+     "type": "chip",
+     "icon": "lock",
+     "sub": "mot de passe :",
+     "text": "8 caractères min.",
+     "x": 40,
+     "y": 795,
+     "w": 510,
+     "at": "huit",
+     "tone": "orange"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "table",
+     "label": "le nom",
+     "at": "restaurant"
+    },
+    {
+     "icon": "phone",
+     "label": "+223",
+     "at": "numéro"
+    },
+    {
+     "icon": "mail",
+     "label": "l'email",
+     "at": "email"
+    }
+   ]
+  },
+  {
+   "name": "4 · Étape 3, le code (appli)",
+   "beat": 5,
+   "pill": "Étape 3 · le code à 6 chiffres",
+   "kw": [
+    "six",
+    "confirmé",
+    "minute"
+   ],
+   "els": [
+    {
+     "type": "num",
+     "text": "3",
+     "x": 40,
+     "y": 110,
+     "at": 0.02
+    },
+    {
+     "type": "chip",
+     "icon": "mail",
+     "sub": "un code à 6 chiffres",
+     "text": "par email",
+     "x": 40,
+     "y": 420,
+     "w": 510,
+     "at": "code"
+    },
+    {
+     "type": "chip",
+     "icon": "check",
+     "sub": "je le tape :",
+     "text": "compte confirmé",
+     "x": 40,
+     "y": 545,
+     "w": 510,
+     "at": "confirmé",
+     "tone": "green"
+    },
+    {
+     "type": "chip",
+     "icon": "shield",
+     "sub": "la preuve que",
+     "text": "l'email est à moi",
+     "x": 40,
+     "y": 670,
+     "w": 510,
+     "at": "prouve"
+    },
+    {
+     "type": "chip",
+     "icon": "refresh",
+     "sub": "pas reçu ? au bout d'1 min",
+     "text": "Renvoyer le code",
+     "x": 40,
+     "y": 795,
+     "w": 510,
+     "at": "Renvoyer",
+     "tone": "orange"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "mail",
+     "label": "code par email",
+     "at": "envoie"
+    },
+    {
+     "icon": "check",
+     "label": "compte confirmé",
+     "at": "confirmé"
+    },
+    {
+     "icon": "refresh",
+     "label": "renvoyer",
+     "at": "Renvoyer"
+    }
+   ]
+  },
+  {
+   "name": "5 · Mon espace est prêt (appli)",
+   "beat": 10,
+   "pill": "Mon espace est prêt",
+   "kw": [
+    "espace",
+    "prêtes",
+    "QR"
+   ],
+   "els": [
+    {
+     "type": "kw",
+     "text": "c'est prêt",
+     "x": 40,
+     "y": 130,
+     "size": 100,
+     "at": "espace"
+    },
+    {
+     "type": "chip",
+     "icon": "chart",
+     "sub": "tableau de bord, commandes,",
+     "text": "carte, équipe",
+     "x": 40,
+     "y": 330,
+     "w": 510,
+     "at": "tableau"
+    },
+    {
+     "type": "chip",
+     "icon": "dish",
+     "sub": "mes catégories",
+     "text": "déjà prêtes",
+     "x": 40,
+     "y": 455,
+     "w": 510,
+     "at": "catégories",
+     "tone": "green",
+     "badge": "prêtes"
+    },
+    {
+     "type": "chip",
+     "icon": "plus",
+     "sub": "il me reste à",
+     "text": "ajouter mes plats",
+     "x": 40,
+     "y": 580,
+     "w": 510,
+     "at": "ajouter"
+    },
+    {
+     "type": "chip",
+     "icon": "qr",
+     "sub": "et à",
+     "text": "imprimer mes QR codes",
+     "x": 40,
+     "y": 705,
+     "w": 510,
+     "at": "imprimer",
+     "tone": "orange"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "chart",
+     "label": "mon espace",
+     "at": "espace"
+    },
+    {
+     "icon": "dish",
+     "label": "catégories prêtes",
+     "at": "catégories"
+    },
+    {
+     "icon": "qr",
+     "label": "QR codes",
+     "at": "QR"
+    }
+   ]
+  },
+  {
+   "name": "6 · 1 min 52 (motion)",
+   "beat": 13,
+   "kw": [
+    "deux",
+    "informaticien",
+    "téléphone"
+   ],
+   "els": [
+    {
+     "type": "big",
+     "bg": "orange",
+     "text": "1 min 52",
+     "size": 200,
+     "sub": "chrono arrêté",
+     "subSize": 70,
+     "x": 40,
+     "y": 40,
+     "w": 956,
+     "h": 470,
+     "at": -0.01,
+     "dropAt": 0
+    },
+    {
+     "type": "chip",
+     "icon": "noPc",
+     "sub": "sans",
+     "text": "informaticien",
+     "x": 40,
+     "y": 580,
+     "w": 470,
+     "at": "informaticien"
+    },
+    {
+     "type": "chip",
+     "icon": "phone",
+     "sub": "depuis",
+     "text": "mon téléphone",
+     "x": 526,
+     "y": 580,
+     "w": 470,
+     "at": "téléphone",
+     "tone": "orange"
+    },
+    {
+     "type": "kw",
+     "text": "moins de 2 minutes",
+     "tone": "dark",
+     "x": 0,
+     "y": 750,
+     "size": 80,
+     "at": "Moins",
+     "center": true
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "stopwatch",
+     "label": "< 2 minutes",
+     "at": "Moins"
+    },
+    {
+     "icon": "noPc",
+     "label": "sans informaticien",
+     "at": "informaticien"
+    },
+    {
+     "icon": "phone",
+     "label": "mon téléphone",
+     "at": "téléphone"
+    }
+   ]
+  },
+  {
+   "name": "7 · Fin (motion)",
+   "beat": 14,
+   "kw": [
+    "paiement",
+    "prochain"
+   ],
+   "els": [
+    {
+     "type": "endcard",
+     "at": 0,
+     "free": "Formule payante ? Une étape de plus",
+     "freeIcon": "mobileMoney",
+     "freeTone": "orange",
+     "freeAt": "payante",
+     "next": "Payer ton abonnement par Mobile Money",
+     "nextIcon": "mobileMoney",
+     "nextAt": "prochain",
+     "bioAt": "Abonne"
+    }
+   ],
+   "tiles": [
+    {
+     "icon": "stairs",
+     "label": "formule payante",
+     "at": "payante"
+    },
+    {
+     "icon": "mobileMoney",
+     "label": "le paiement",
+     "at": "paiement"
+    },
+    {
+     "icon": "plus",
+     "label": "abonne-toi",
+     "at": "Abonne"
+    }
+   ]
+  }
+ ]
+}

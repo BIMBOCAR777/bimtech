@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Scripts TikTok – Semaine 1 – BIM | BonApp & IA</title>
+<style>
+  @page { size: A4; margin: 10mm 13mm 12mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 24pt; margin: 0 0 4mm; color: #b8400e; letter-spacing: -0.3px; }
+  h2 { font-size: 14pt; margin: 0 0 1.5mm; color: #1d1d1f; }
+  h3 { font-size: 10pt; margin: 3mm 0 1.5mm; color: #b8400e; text-transform: uppercase; letter-spacing: 0.6px; }
+  p { margin: 0 0 2.5mm; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .cover { padding-top: 35mm; }
+  .cover .sub { font-size: 13pt; color: #555; margin-bottom: 12mm; }
+  .tag { display: inline-block; background: #b8400e; color: #fff; border-radius: 3px; padding: 1px 7px; font-size: 8.5pt; font-weight: bold; margin-right: 4px; }
+  .tag.grey { background: #6b6b6b; }
+  .tag.green { background: #2f7d4f; }
+  .meta { width: 100%; border-collapse: collapse; margin: 1.5mm 0 2mm; font-size: 8.9pt; }
+  .meta td { border: 1px solid #e3d6cc; padding: 1.1mm 2mm; vertical-align: top; }
+  .meta td.k { background: #faf3ee; font-weight: bold; width: 28%; }
+  .hook { border: 2px solid #b8400e; border-radius: 4px; padding: 2mm 3.5mm; margin: 2mm 0; background: #fff8f4; }
+  .hook .lbl { font-size: 8pt; font-weight: bold; color: #b8400e; text-transform: uppercase; letter-spacing: 0.6px; }
+  .hook .txt { font-size: 12pt; font-weight: bold; }
+  table.shot { width: 100%; border-collapse: collapse; font-size: 8.8pt; margin: 1.5mm 0; }
+  table.shot th { background: #1d1d1f; color: #fff; text-align: left; padding: 1.2mm 2mm; font-size: 8.6pt; }
+  table.shot td { border-bottom: 1px solid #e6e6e6; padding: 1.1mm 2mm; vertical-align: top; }
+  table.shot td.t { white-space: nowrap; font-weight: bold; color: #b8400e; width: 13%; }
+  table.shot td.i { width: 32%; color: #444; }
+  .read { background: #f4f4f6; border-left: 4px solid #1d1d1f; padding: 2.5mm 4mm; margin: 1.5mm 0 2mm; font-size: 10.8pt; line-height: 1.5; }
+  .read p { margin: 0 0 1.6mm; }
+  .read .pause { color: #b8400e; font-size: 9pt; font-style: italic; }
+  .bm { background: #eef6f1; border-left: 4px solid #2f7d4f; padding: 2mm 4mm; margin: 1.5mm 0 2mm; font-size: 9.8pt; }
+  .caption { background: #fafafa; border: 1px dashed #999; padding: 2mm 3.5mm; font-size: 9pt; margin: 1.5mm 0; }
+  .tip { font-size: 8.8pt; color: #444; border-top: 1px solid #ddd; padding-top: 1.5mm; margin-top: 2mm; }
+  .warn { background: #fff4d6; border: 1px solid #e8c766; padding: 2mm 3.5mm; border-radius: 3px; font-size: 8.9pt; margin: 2mm 0; }
+  ul, ol { margin: 0 0 2.5mm 5mm; padding-left: 4mm; }
+  li { margin-bottom: 1mm; }
+  table.plan { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 3mm 0; }
+  table.plan th { background: #b8400e; color: #fff; padding: 1.8mm 2mm; text-align: left; }
+  table.plan td { border: 1px solid #e3d6cc; padding: 1.8mm 2mm; vertical-align: top; }
+  .check li { list-style: none; margin-left: -4mm; }
+  .check li:before { content: "[  ]  "; font-family: "DejaVu Sans Mono"; color: #b8400e; }
+  .small { font-size: 8.8pt; color: #555; }
+  .num { font-size: 30pt; font-weight: bold; color: #b8400e; float: right; line-height: 1; }
+</style>
+</head>
+<body>
+
+<!-- ================= COUVERTURE ================= -->
+<div class="page cover">
+  <div class="tag">TIKTOK @bimbocar6</div><div class="tag grey">SEMAINE 1</div>
+  <h1 style="margin-top:6mm">Scripts vidéo<br>prêts à tourner</h1>
+  <div class="sub">BIM | BonApp &amp; IA — 7 vidéos face caméra, de ce soir à dimanche</div>
+
+  <p><b>L'histoire de ton compte :</b></p>
+  <div class="hook"><div class="txt" style="font-size:12pt">« Étudiant malien, je construis BonApp, l'appli des restos de Bamako. Pour la financer, je vends des pubs IA en bambara aux boutiques. Je vous montre tout. »</div></div>
+
+  <h3>Ce que contient ce document</h3>
+  <ol>
+    <li>Ce qu'il faut faire <b>avant</b> de tourner (15 minutes).</li>
+    <li>Le planning des 7 vidéos.</li>
+    <li>Les 7 scripts complets : le plan de tournage, <b>le texte à lire mot à mot</b>, le texte à afficher à l'écran, la version bambara et la légende à copier.</li>
+    <li>La fiche de suivi à remplir chaque soir.</li>
+  </ol>
+
+  <h3>Comment lire les scripts</h3>
+  <ul>
+    <li><b>Encadré gris « À DIRE » :</b> c'est ton texte. Lis-le 2 à 3 fois, puis dis-le avec tes mots. Pas besoin de l'apprendre par cœur.</li>
+    <li><b>Encadré orange :</b> le texte à afficher en haut de l'écran pendant les 3 premières secondes.</li>
+    <li><b>Encadré vert :</b> la version en bambara. Je l'ai écrite dans le bambara courant de Bamako, mais je ne suis pas locuteur natif : <b>redis-la avec tes propres mots</b>.</li>
+    <li><b>[Crochets] :</b> à remplacer par <b>tes vrais chiffres</b>. N'invente jamais un chiffre : ta crédibilité, c'est ce que tu vends.</li>
+  </ul>
+
+  <p class="small" style="margin-top:10mm">Chaque format s'appuie sur des vidéos africaines qui ont vraiment percé (relevé vidIQ, décembre 2026) : @bigbouo (1,7 M de vues), @kevin.tiono (736 000), @alycoulibaly9 (398 000), @oumar_coulby (263 000), @edsonprince62.</p>
+</div>
+
+<!-- ================= AVANT DE TOURNER ================= -->
+<div class="page">
+  <h2>Avant de tourner (aujourd'hui, 15 minutes)</h2>
+
+  <h3>1. Le profil</h3>
+  <ul class="check">
+    <li><b>Nom :</b> BIM | BonApp &amp; IA</li>
+    <li><b>Photo :</b> de face, souriant, lumière devant toi, fond simple</li>
+    <li><b>Bio</b> (à copier) :<br>
+      <span style="font-family:'DejaVu Sans Mono';font-size:9.2pt">Étudiant au Mali · Je construis BonApp en public<br>L'appli qui digitalise les restos de Bamako<br>Pubs IA en bambara pour ta boutique<br>Écris BONAPP ou PUB</span></li>
+    <li>Dans les anciennes légendes, <b>enlever « Lien dans la bio »</b> (ta bio n'a pas de lien) et le remplacer par « Écris BONAPP en commentaire ».</li>
+    <li>Passer le compte en <b>compte professionnel</b> (Paramètres → Compte) pour voir les statistiques et pouvoir ajouter plus tard un lien.</li>
+  </ul>
+
+  <h3>2. Le matériel</h3>
+  <ul class="check">
+    <li>Téléphone <b>à la verticale</b>, objectif nettoyé, posé à hauteur des yeux (trépied, pile de livres…)</li>
+    <li><b>Lumière face à toi</b> (fenêtre ou lampe devant toi, jamais derrière)</li>
+    <li><b>Endroit calme</b> ; un micro-cravate si tu en as un</li>
+    <li>CapCut installé, <b>sous-titres automatiques</b> activés</li>
+  </ul>
+
+  <h3>3. Les règles pour toutes les vidéos</h3>
+  <ol>
+    <li><b>Tu parles dès la première seconde.</b> Pas de « Salut tout le monde », pas de silence au début.</li>
+    <li><b>Le texte du hook</b> s'affiche en haut de l'écran dès la 1ʳᵉ image.</li>
+    <li><b>Une phrase, une coupe</b> au montage : tu supprimes tous les silences et les « euh ».</li>
+    <li><b>Un seul appel à l'action</b> par vidéo : « Écris BONAPP » (restos) <b>ou</b> « Écris PUB » (boutiques) <b>ou</b> « Abonne-toi pour la suite ».</li>
+    <li><b>Publication à 19 h</b>, puis la même vidéo en Short YouTube et en Reel Instagram.</li>
+    <li><b>Tu réponds à tous les commentaires</b> dans la première heure.</li>
+  </ol>
+
+</div>
+
+<div class="page">
+  <h2>Le planning des 7 vidéos</h2>
+  <table class="plan">
+    <tr><th>Jour</th><th>Vidéo</th><th>Format</th><th>Durée</th><th>Appel à l'action</th></tr>
+    <tr><td><b>1 – Ce soir</b></td><td>« Ça fait 21 vidéos… et vous ne m'avez jamais vu »</td><td>Étape franchie + build in public</td><td>40-50 s</td><td>Abonne-toi</td></tr>
+    <tr><td><b>2</b></td><td>« Restaurateurs de Bamako, arrêtez le cahier »</td><td>Conviction</td><td>60-75 s</td><td>BONAPP</td></tr>
+    <tr><td><b>3</b></td><td>« Gagne 20 000 F par pub IA en bambara »</td><td>Tuto chiffré en FCFA</td><td>60-90 s</td><td>Enregistre / PUB</td></tr>
+    <tr><td><b>4</b></td><td>« Si les restos de Bamako avaient des pubs de film – Partie 1 »</td><td>Création IA locale</td><td>30-40 s</td><td>PUB</td></tr>
+    <tr><td><b>5</b></td><td>« Ton menu papier te coûte plus cher que tu crois »</td><td>Tuto chiffré en FCFA (BonApp)</td><td>45-60 s</td><td>BONAPP</td></tr>
+    <tr><td><b>6</b></td><td>« Les 5 outils avec lesquels je fais mes pubs IA »</td><td>Liste d'outils</td><td>45-60 s</td><td>Commente</td></tr>
+    <tr><td><b>7</b></td><td>« Semaine 1 : les vrais chiffres » <i>ou</i> réponse à un commentaire</td><td>Preuve / réponse</td><td>35-45 s</td><td>Abonne-toi</td></tr>
+  </table>
+  <p class="small">Si tu publies demain plutôt que ce soir, décale simplement tout d'un jour. La vidéo 1 doit toujours passer en premier.</p>
+</div>
+
+<!-- ================= VIDÉO 1 ================= -->
+<div class="page">
+  <div class="num">1</div>
+  <span class="tag">CE SOIR</span><span class="tag grey">ÉTAPE FRANCHIE + BUILD IN PUBLIC</span>
+  <h2 style="margin-top:2mm">« Ça fait 21 vidéos… et vous ne m'avez jamais vu »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Te présenter, mettre un visage sur le compte, lancer la série « Jour X ».</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@momobofaitai, « J'ai encore atteint une autre étape de ma vie » (1,9 M de vues) ; @bigbouo (1,7 M)</td></tr>
+    <tr><td class="k">Durée / lieu</td><td>40-50 s · ta chambre ou le campus, ordinateur ouvert sur BonApp derrière toi</td></tr>
+    <tr><td class="k">À préparer</td><td>2 passages de 4 s de ton animation BonApp existante (QR code → cuisine)</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">21 vidéos sur ce compte… et vous ne m'avez jamais vu. Jour 1.</div></div>
+
+  <table class="shot">
+    <tr><th>Temps</th><th>Ce qu'on voit</th><th>Ce que tu fais</th></tr>
+    <tr><td class="t">0-3 s</td><td class="i">Gros plan sur toi, regard caméra</td><td>Tu commences directement, un petit sourire.</td></tr>
+    <tr><td class="t">3-12 s</td><td class="i">Toi, plan poitrine</td><td>Tu te présentes.</td></tr>
+    <tr><td class="t">12-18 s</td><td class="i">Animation BonApp (4 s)</td><td>Voix off : tu expliques BonApp.</td></tr>
+    <tr><td class="t">18-32 s</td><td class="i">Toi</td><td>Tu expliques comment tu finances BonApp.</td></tr>
+    <tr><td class="t">32-45 s</td><td class="i">Toi, plus proche</td><td>La promesse : tout montrer.</td></tr>
+    <tr><td class="t">45-50 s</td><td class="i">Texte « Jour 1 »</td><td>L'appel à l'action.</td></tr>
+  </table>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Ça fait 21 vidéos que je poste sur ce compte… et vous ne m'avez jamais vu.</p>
+    <p>Moi, c'est BIM. Je suis étudiant en master à Bazo, et je construis BonApp : l'appli qui remplace le cahier de commandes dans les restos de Bamako.</p>
+    <p class="pause">[animation BonApp]</p>
+    <p>Le client scanne le QR code sur la table, il commande, et la cuisine reçoit tout directement. Plus de commande oubliée.</p>
+    <p>Pour payer tout ça, je fais des pubs vidéo avec l'IA, en bambara, pour les boutiques. Chaque pub que je vends, c'est de l'argent pour BonApp.</p>
+    <p>À partir d'aujourd'hui, je vous montre tout : les restos qui disent oui, ceux qui disent non, ce que je gagne, et ce que je perds.</p>
+    <p>C'est le jour 1. Abonne-toi pour voir la suite.</p>
+  </div>
+
+  <div class="bm"><b>Bambara :</b> « Video 21 ni ne ye bila nin compte kan… aw ma ne ye abada. Ne tɔgɔ ye BIM ye. Ne ye kalanden ye Bazo. Ne bɛ BonApp dilan : appli min bɛ dumunikɛyɔrɔw dɛmɛ Bamako. Bi ka taa, ne bɛna fɛn bɛɛ jira aw la. Abonne aw yɛrɛ la. »</div>
+
+  <div class="caption"><b>Légende :</b> Jour 1 : je construis BonApp, l'appli des restos de Bamako, et je vous montre tout. Abonne-toi pour la suite. #buildinpublic #bamako #mali #startup #restaurant #etudiant #malitiktok</div>
+  <p class="tip"><b>Astuce :</b> épingle cette vidéo en haut de ton profil. C'est elle qui explique qui tu es à chaque nouveau visiteur.</p>
+</div>
+
+<!-- ================= VIDÉO 2 ================= -->
+<div class="page">
+  <div class="num">2</div>
+  <span class="tag">JOUR 2</span><span class="tag grey">CONVICTION</span>
+  <h2 style="margin-top:2mm">« Restaurateurs de Bamako, arrêtez le cahier de commandes »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Faire réagir les restaurateurs, obtenir des commentaires et des premiers testeurs.</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@kevin.tiono, « Lancez des SaaS svp, je vais vous aider » (234 000 vues, 1 400 commentaires)</td></tr>
+    <tr><td class="k">Durée / lieu</td><td>60-75 s · plan fixe face caméra ; idéalement devant un restaurant ou une rue animée</td></tr>
+    <tr><td class="k">À préparer</td><td>Un vieux cahier ou carnet de commandes à tenir en main (accessoire)</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">Restaurateurs de Bamako, arrêtez le cahier de commandes. S'il vous plaît.</div></div>
+
+  <table class="shot">
+    <tr><th>Temps</th><th>Ce qu'on voit</th><th>Ce que tu fais</th></tr>
+    <tr><td class="t">0-4 s</td><td class="i">Toi, tu montres le cahier à la caméra</td><td>Phrase choc, ton sérieux et bienveillant.</td></tr>
+    <tr><td class="t">4-25 s</td><td class="i">Toi</td><td>Les 3 problèmes du cahier.</td></tr>
+    <tr><td class="t">25-45 s</td><td class="i">Toi + 4 s d'animation BonApp</td><td>La solution, simplement.</td></tr>
+    <tr><td class="t">45-65 s</td><td class="i">Toi, plus proche</td><td>L'offre : tu viens l'installer gratuitement.</td></tr>
+  </table>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Restaurateurs de Bamako… arrêtez le cahier de commandes. S'il vous plaît.</p>
+    <p>Je sais, ça marche depuis des années. Mais regardez ce qui se passe un samedi soir : le serveur écrit vite, la cuisine n'arrive pas à lire, une commande est oubliée… et le client part sans rien dire. Il ne revient jamais.</p>
+    <p>Et à la fin du mois, vous ne savez même pas quel plat se vend le mieux.</p>
+    <p class="pause">[animation BonApp]</p>
+    <p>Aujourd'hui, avec un simple QR code sur la table, le client commande lui-même depuis son téléphone, et la cuisine reçoit tout, écrit proprement. Pas besoin d'ordinateur. Un téléphone suffit.</p>
+    <p>Je suis étudiant, et je construis cette appli pour les restos de chez nous. Alors voilà ce que je propose : cette semaine, je viens l'installer gratuitement dans [3] restaurants de Bamako. Je reste avec vous pendant le service pour vous montrer.</p>
+    <p>Vous avez un resto ? Écrivez BONAPP en commentaire, je vous contacte.</p>
+  </div>
+
+  <div class="bm"><b>Bambara (accroche + fin) :</b> « Dumunikɛyɔrɔtigiw Bamako, aw ye cahier bila. Aw ni ce. … Dogokun nin na, ne bɛ na a bila dumunikɛyɔrɔ [3] la fu. I bɛ dumunikɛyɔrɔ dɔ tigi ye wa ? Sɛbɛn BONAPP commentaire la. »</div>
+
+  <div class="caption"><b>Légende :</b> Restaurateurs de Bamako, je viens installer BonApp gratuitement dans [3] restos cette semaine. Écris BONAPP. #restaurantbamako #bamako #restaurateur #mali #malitiktok #startupmali</div>
+  <div class="warn"><b>Ne promets que ce que tu peux tenir.</b> Si tu ne peux faire que 2 installations, dis 2.</div>
+</div>
+
+<!-- ================= VIDÉO 3 ================= -->
+<div class="page">
+  <div class="num">3</div>
+  <span class="tag">JOUR 3</span><span class="tag grey">TUTO CHIFFRÉ EN FCFA</span>
+  <h2 style="margin-top:2mm">« Gagne 20 000 F par pub IA en bambara, depuis ton téléphone »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Faire enregistrer la vidéo (signal fort pour TikTok) et montrer ton savoir-faire.</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@kevin.tiono, « Gagner 150 000 FCFA grâce au Vibe Motion design » : 290 000 vues, <b>6,7 % d'enregistrements</b> (19 300)</td></tr>
+    <tr><td class="k">Durée / montage</td><td>60-90 s · <b>écran partagé</b> : l'écran du téléphone en haut, toi en bas (CapCut → Superposition)</td></tr>
+    <tr><td class="k">À préparer</td><td>L'enregistrement d'écran d'une vraie pub que tu fabriques, étape par étape (accéléré au montage)</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">20 000 F par pub vidéo en bambara. Depuis ton téléphone.</div></div>
+
+  <table class="shot">
+    <tr><th>Temps</th><th>Ce qu'on voit</th><th>Ce que tu fais</th></tr>
+    <tr><td class="t">0-3 s</td><td class="i">En haut : la pub finie qui tourne. En bas : toi</td><td>Le résultat d'abord, puis la promesse.</td></tr>
+    <tr><td class="t">3-10 s</td><td class="i">Toi</td><td>Pourquoi les boutiques paient.</td></tr>
+    <tr><td class="t">10-55 s</td><td class="i">Écran : étape 1 à 4 (accéléré)</td><td>Les 4 étapes.</td></tr>
+    <tr><td class="t">55-70 s</td><td class="i">Toi</td><td>Le prix, l'acompte, l'appel à l'action.</td></tr>
+  </table>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Cette pub, je l'ai vendue 20 000 francs à une boutique de Bamako. Et je l'ai faite avec mon téléphone. Je te montre comment.</p>
+    <p>Les boutiques ont de bons produits, mais personne ne les voit. Une vidéo courte, en bambara, sur TikTok et en statut WhatsApp, ça change tout.</p>
+    <p><b>Étape 1 :</b> le commerçant m'envoie des photos de ses produits et ses prix.</p>
+    <p><b>Étape 2 :</b> j'écris un texte court de 30 secondes avec ChatGPT, puis je le corrige pour qu'il sonne bien bambara.</p>
+    <p><b>Étape 3 :</b> je génère la voix en bambara avec [ton outil de voix].</p>
+    <p><b>Étape 4 :</b> je monte tout sur CapCut : les photos, la voix, les sous-titres, la musique. Trente secondes.</p>
+    <p>Je livre en 48 heures, 20 000 francs la vidéo, et je demande toujours 50 % avant de commencer. Toujours.</p>
+    <p>Enregistre cette vidéo pour la retrouver. Et si tu as une boutique et que tu veux la tienne, écris PUB en commentaire.</p>
+  </div>
+
+  <div class="bm"><b>Bambara (accroche) :</b> « Nin pub in, ne y'a feere 20 000 F la butiki dɔ ma Bamako. Ne y'a dilan ni ne ka telefɔni dɔrɔn ye. Ne bɛ a jira i la cogo min na. »</div>
+
+  <div class="caption"><b>Légende :</b> 20 000 F par pub IA en bambara : mes 4 étapes exactes. Enregistre pour plus tard. #pubIA #ia #chatgpt #bamako #mali #bambara #businessenligne</div>
+  <p class="tip"><b>Important :</b> ne cite que les outils que tu utilises vraiment. Demande l'accord de la boutique avant de montrer sa pub.</p>
+</div>
+
+<!-- ================= VIDÉO 4 ================= -->
+<div class="page">
+  <div class="num">4</div>
+  <span class="tag">JOUR 4</span><span class="tag grey">CRÉATION IA LOCALE</span><span class="tag green">SÉRIE</span>
+  <h2 style="margin-top:2mm">« Si les restos de Bamako avaient des pubs de film – Partie 1 : le riz gras »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Des vues et des partages. Montrer ton talent sans vendre : les demandes de pubs viendront d'elles-mêmes.</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@kevin.tiono, « Anime ivoirien », scène IA dans un maquis : 736 000 vues, <b>27 % de likes</b>, 21 000 partages. La partie 2 a fait 262 000 vues.</td></tr>
+    <tr><td class="k">Durée</td><td>30-40 s : 25 s de mini-pub IA + 5 à 8 s de toi à la fin</td></tr>
+    <tr><td class="k">Temps de fabrication</td><td>2 à 4 h (prévois-le la veille)</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">Si les restos de Bamako avaient des pubs de film… Partie 1 : le riz gras</div></div>
+
+  <h3>Fabrication de la mini-pub (25 s, 5 plans de 5 s)</h3>
+  <table class="shot">
+    <tr><th>Plan</th><th>Image à générer (IA)</th><th>Voix off en bambara + texte</th></tr>
+    <tr><td class="t">1</td><td class="i">Plan cinéma : une rue de Bamako au coucher du soleil, des motos, un petit restaurant éclairé</td><td>Musique épique. Texte : <i>BAMAKO. 19 H.</i></td></tr>
+    <tr><td class="t">2</td><td class="i">Gros plan au ralenti : une marmite de riz gras fumante, une louche qui sert</td><td>« Bamako sɔgɔma fɔ su… » (ton dramatique)</td></tr>
+    <tr><td class="t">3</td><td class="i">L'assiette servie : riz gras, viande, légumes, vapeur, lumière dorée</td><td>« Riz gras min bɛ i nege bɔ… »</td></tr>
+    <tr><td class="t">4</td><td class="i">Des clients qui sourient à table, ambiance chaleureuse</td><td>« Mɔgɔ bɛɛ bɛ segin. »</td></tr>
+    <tr><td class="t">5</td><td class="i">Logo fictif « Chez [nom] » + texte <i>Bientôt dans ton quartier</i></td><td>Musique qui monte, puis silence.</td></tr>
+  </table>
+  <p class="small">Images : ton générateur d'images IA habituel (ChatGPT ou autre). Animation : ton outil vidéo IA, ou effet zoom/mouvement dans CapCut. Voix : ton outil de voix bambara. <b>Plats, lieux et visages maliens.</b></p>
+
+  <h3>À dire (la fin, face caméra, 5-8 s)</h3>
+  <div class="read">
+    <p>Si les restos de Bamako avaient des pubs comme ça… tout le monde aurait faim.</p>
+    <p>Partie 2 : le capitaine braisé. Et si tu veux une pub comme ça pour ton resto ou ta boutique, écris PUB.</p>
+  </div>
+
+  <div class="bm"><b>Bambara (fin) :</b> « Ni Bamako dumunikɛyɔrɔw tun bɛ pub nunnu bɔ… kɔngɔ tun bɛna mɔgɔ bɛɛ minɛ. Partie 2 : capitaine braisé. I b'a fɛ i ka pub ɲɔgɔn wa ? Sɛbɛn PUB. »</div>
+
+  <div class="caption"><b>Légende :</b> Si les restos de Bamako avaient des pubs de film. Partie 1 : le riz gras. Quel plat pour la partie 2 ? #bamako #mali #riz #pubIA #ia #cuisinemalienne #malitiktok</div>
+  <p class="tip"><b>La série :</b> partie 2 le capitaine braisé, partie 3 les brochettes, partie 4 le tiguadèguè… Demande en commentaire quel plat les gens veulent voir : ça fait monter l'engagement. Plus tard, fais la même chose avec le <b>vrai</b> restaurant d'un client, avec son accord.</p>
+</div>
+
+<!-- ================= VIDÉO 5 ================= -->
+<div class="page">
+  <div class="num">5</div>
+  <span class="tag">JOUR 5</span><span class="tag grey">TUTO CHIFFRÉ EN FCFA (BONAPP)</span>
+  <h2 style="margin-top:2mm">« Ton menu papier te coûte plus cher que tu crois »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Montrer aux restaurateurs l'argent qu'ils perdent, puis BonApp comme solution. Faire enregistrer la vidéo.</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@edsonprince62, « Ce petit QR code peut te rapporter 300 000 FCFA » (68 000 vues) ; ses tutos chiffrés sont enregistrés par 4 à 5 % des gens qui les voient.</td></tr>
+    <tr><td class="k">Durée / lieu</td><td>45-60 s · dans un restaurant (avec accord) ou chez toi avec un vrai menu papier en main</td></tr>
+    <tr><td class="k">À préparer</td><td><b>Vrais prix</b> : combien coûte l'impression d'un menu à Bamako (demande à un imprimeur) ; ton téléphone avec le menu BonApp</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">Ton menu papier te coûte [X] F par an. Et tu ne le sais pas.</div></div>
+
+  <table class="shot">
+    <tr><th>Temps</th><th>Ce qu'on voit</th><th>Ce que tu fais</th></tr>
+    <tr><td class="t">0-4 s</td><td class="i">Toi, tu tiens un menu papier taché ou abîmé</td><td>Phrase choc.</td></tr>
+    <tr><td class="t">4-25 s</td><td class="i">Toi + chiffres à l'écran un par un</td><td>Le calcul.</td></tr>
+    <tr><td class="t">25-45 s</td><td class="i">Gros plan : tu scannes le QR code, le menu BonApp s'ouvre</td><td>La solution.</td></tr>
+    <tr><td class="t">45-55 s</td><td class="i">Toi</td><td>L'appel à l'action.</td></tr>
+  </table>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Ton menu papier te coûte plus cher que tu crois. Regarde.</p>
+    <p>Un menu imprimé, à Bamako, c'est environ [X] francs. Il se tache, il se déchire : tu le refais [X] fois par an. Et chaque fois que tu changes un prix, tu dois tout réimprimer.</p>
+    <p>Au total, ça fait [X] francs par an. Juste pour du papier.</p>
+    <p>Et le pire : quand un plat est fini, le client le commande quand même… et il est déçu.</p>
+    <p class="pause">[tu scannes le QR code]</p>
+    <p>Avec BonApp, ton menu est sur un QR code. Le client scanne, il voit les photos et les prix. Tu changes un prix en 10 secondes, depuis ton téléphone. Un plat est fini ? Tu le caches. C'est tout.</p>
+    <p>Tu veux le tester gratuitement dans ton resto ? Écris BONAPP en commentaire.</p>
+  </div>
+
+  <div class="bm"><b>Bambara (accroche) :</b> « I ka menu papier bɛ wari caman ta i la ka tɛmɛ i hakili kan. A filɛ. »</div>
+
+  <div class="caption"><b>Légende :</b> Ton menu papier te coûte [X] F par an. La solution tient dans un QR code. Écris BONAPP pour tester gratuitement. #menudigital #qrcode #restaurantbamako #bamako #mali #restaurateur</div>
+  <div class="warn"><b>N'invente aucun prix.</b> Si tu n'as pas de chiffre sûr, dis « plusieurs milliers de francs », jamais un faux montant.</div>
+</div>
+
+<!-- ================= VIDÉO 6 ================= -->
+<div class="page">
+  <div class="num">6</div>
+  <span class="tag">JOUR 6</span><span class="tag grey">LISTE D'OUTILS</span>
+  <h2 style="margin-top:2mm">« Les 5 outils avec lesquels je fais mes pubs IA en bambara »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Des enregistrements et des commentaires (« et toi, tu utilises quoi ? »).</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@bigbouo, « Les 5 applications que j'utilise chaque jour pour mon business » : 9,3 % de likes, <b>4,2 % d'enregistrements</b> ; @moussa_ouatt7 (Mali), « 4 IA que personne ne connaît » : 44 fois sa moyenne</td></tr>
+    <tr><td class="k">Durée / montage</td><td>45-60 s · toi en bas, l'écran de chaque outil en haut (environ 8 s par outil)</td></tr>
+    <tr><td class="k">À préparer</td><td>Une courte capture d'écran de chaque outil <b>que tu utilises vraiment</b></td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">Les 5 outils avec lesquels je fais des pubs à 20 000 F</div></div>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Voici les 5 outils avec lesquels je fais des pubs vidéo en bambara à 20 000 francs. Le numéro 5, presque personne ne l'utilise bien.</p>
+    <p><b>Un :</b> ChatGPT. Pour écrire le texte de la pub en 30 secondes. Je lui donne le produit, le prix, le public, et je corrige derrière.</p>
+    <p><b>Deux :</b> [ton outil d'images]. Pour rendre les photos des produits plus belles : un fond propre, une bonne lumière.</p>
+    <p><b>Trois :</b> [ton outil de voix]. Pour la voix en bambara. Je teste plusieurs voix avant de choisir.</p>
+    <p><b>Quatre :</b> CapCut. Pour le montage, les sous-titres automatiques et la musique.</p>
+    <p><b>Cinq :</b> WhatsApp Business. Le catalogue, les réponses rapides et les étiquettes pour suivre chaque client. Sans lui, je perdrais la moitié de mes ventes.</p>
+    <p>Et toi, tu utilises lequel ? Dis-le en commentaire. Et enregistre la vidéo pour plus tard.</p>
+  </div>
+
+  <div class="bm"><b>Bambara (accroche) :</b> « Nin ye baarakɛminɛn 5 ye, ne bɛ pub dilan minnu na 20 000 F la. Nimɔrɔ 5, mɔgɔ caman t'a kɛ ka ɲɛ. »</div>
+
+  <div class="caption"><b>Légende :</b> Mes 5 outils pour faire des pubs IA en bambara. Tu utilises lequel ? Enregistre pour plus tard. #outilsIA #ia #chatgpt #capcut #bamako #mali #entrepreneur</div>
+  <p class="tip"><b>Règle d'honnêteté :</b> remplace les [outils] par ceux que tu utilises vraiment. Si un outil est payant, dis-le.</p>
+</div>
+
+<!-- ================= VIDÉO 7 ================= -->
+<div class="page">
+  <div class="num">7</div>
+  <span class="tag">JOUR 7</span><span class="tag grey">PREUVE OU RÉPONSE</span>
+  <h2 style="margin-top:2mm">Option A : « Semaine 1 : les vrais chiffres »</h2>
+
+  <table class="meta">
+    <tr><td class="k">Objectif</td><td>Créer la confiance et donner envie de suivre la semaine 2.</td></tr>
+    <tr><td class="k">Modèle africain</td><td>@bigbouo, « Voici ce que je gagne après l'école » : 1,7 M de vues, 142 000 likes, 16 300 enregistrements</td></tr>
+    <tr><td class="k">Durée / lieu</td><td>35-45 s · face caméra, avec ton carnet ou suivi.csv à l'écran</td></tr>
+  </table>
+
+  <div class="hook"><div class="lbl">Texte à l'écran (0-3 s)</div><div class="txt">Jour 7 : ce que j'ai vraiment gagné (et perdu) cette semaine</div></div>
+
+  <h3>À dire</h3>
+  <div class="read">
+    <p>Une semaine que je montre tout. Voilà les vrais chiffres.</p>
+    <p>Vidéos publiées : 7. Meilleure vidéo : [titre], [X] vues.</p>
+    <p>Restaurants contactés pour BonApp : [X]. Restaurants qui testent : [X].</p>
+    <p>Pubs IA vendues : [X]. Argent encaissé : [X] francs. Et tout ça part dans BonApp.</p>
+    <p>Ma plus grosse erreur cette semaine : [ta vraie erreur]. Ce que je change : [ton action].</p>
+    <p>Objectif de la semaine 2 : [objectif chiffré]. On se retrouve au jour 8.</p>
+  </div>
+  <div class="warn"><b>Même si les chiffres sont à zéro, publie.</b> « 0 restaurant cette semaine, et voilà pourquoi » crée plus de confiance qu'un faux succès.</div>
+
+  <h2 style="margin-top:6mm">Option B : réponse à un commentaire</h2>
+  <p>À choisir si une question revient dans les commentaires. Dans TikTok : tu appuies sur le commentaire, puis « Répondre avec une vidéo », et le commentaire s'affiche tout seul.</p>
+  <p class="small"><b>Modèles :</b> @alycoulibaly9 (Mali), réponse en langue locale : 398 000 vues · @bigbouo, réponse à un sceptique avec preuve : 166 000 vues, 837 commentaires</p>
+
+  <table class="shot">
+    <tr><th>Commentaire probable</th><th>Ta réponse (à dire)</th></tr>
+    <tr><td><b>« C'est combien ? »</b></td><td>« On me le demande souvent. Pour les restos, BonApp est gratuit pour commencer. Pour les pubs vidéo en bambara : 20 000 F les 30 secondes, livrées en 48 h, avec 50 % d'acompte. Écris-moi en privé. »</td></tr>
+    <tr><td><b>« Ça ne marchera jamais au Mali »</b></td><td>« Peut-être que tu as raison sur un point : [admets-le]. Mais regarde ça. » → tu montres une vraie preuve (un resto qui teste, une commande reçue). « Je te tiens au courant dans les prochains jours. »</td></tr>
+    <tr><td><b>Question en bambara</b></td><td>Réponds <b>en bambara</b>, avec des sous-titres en français.</td></tr>
+  </table>
+
+  <div class="caption"><b>Légende (option A) :</b> Semaine 1 en build in public : les vrais chiffres. Rendez-vous au jour 8. #buildinpublic #entrepreneur #etudiant #mali #bamako #startup</div>
+</div>
+
+<!-- ================= SUIVI ================= -->
+<div class="page">
+  <h2>Fiche de suivi (à remplir chaque soir à 21 h)</h2>
+  <p class="small">Les chiffres se trouvent dans TikTok : tu ouvres la vidéo, puis « … », puis Statistiques. Le chiffre le plus important est <b>le % de personnes qui ont regardé jusqu'au bout</b>.</p>
+  <table class="plan">
+    <tr><th>Jour</th><th>Vidéo</th><th>Vues 24 h</th><th>% vu en entier</th><th>Likes</th><th>Enreg.</th><th>Partages</th><th>Comm.</th><th>« BONAPP » / « PUB »</th></tr>
+    <tr><td>1</td><td>Jour 1 – mon visage</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>2</td><td>Arrêtez le cahier</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>3</td><td>20 000 F par pub IA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>4</td><td>Pub de film – riz gras</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>5</td><td>Menu papier</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>6</td><td>5 outils</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>7</td><td>Bilan / réponse</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+
+  <h3>Comment lire tes résultats à la fin de la semaine</h3>
+  <ul>
+    <li><b>La vidéo avec le meilleur % vu en entier</b> : son format marche, refais-le 2 fois en semaine 2.</li>
+    <li><b>Beaucoup d'enregistrements</b> (tutos, liste d'outils) : fais-en davantage, TikTok les pousse longtemps.</li>
+    <li><b>Beaucoup de commentaires</b> : chaque question devient une vidéo de réponse.</li>
+    <li><b>Des « BONAPP » ou « PUB » en commentaire</b> : réponds en privé <b>dans l'heure</b> et note-les dans suivi.csv.</li>
+  </ul>
+
+  <h3>Semaine 2 (aperçu)</h3>
+  <ul>
+    <li>Partie 2 de la série « Pubs de film » : le capitaine braisé.</li>
+    <li>« J'ai présenté BonApp à [X] restos : voilà ce qu'ils m'ont dit » (build in public).</li>
+    <li>« Pourquoi ce resto de Bamako est toujours plein » (étude de cas, modèle @oumar_coulby).</li>
+    <li>« Mon 1er resto client » (étape franchie), dès qu'un restaurant utilise BonApp.</li>
+  </ul>
+
+  <div class="hook" style="margin-top:8mm"><div class="lbl">À retenir</div><div class="txt" style="font-size:11.5pt">Ton visage, des vrais chiffres, du local (Bamako, bambara), un seul appel à l'action. Et publier tous les jours.</div></div>
+</div>
+
+</body>
+</html>

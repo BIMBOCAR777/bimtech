@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E05520" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#E05520"/>
+      <stop offset="1" stop-color="#F28A3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="#FFFFFF"/>
+  <!-- arc dynamique -->
+  <path d="M150 365 C 330 480, 960 480, 1120 300" fill="none" stroke="url(#sw)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M260 110 C 520 40, 900 50, 1060 150" fill="none" stroke="#0B1F4D" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <!-- icône : écran + barres de croissance + curseur -->
+  <g transform="translate(150,140)">
+    <circle cx="110" cy="110" r="108" fill="#0B1F4D"/>
+    <rect x="62" y="125" width="24" height="45" rx="5" fill="#FFFFFF"/>
+    <rect x="98" y="98" width="24" height="72" rx="5" fill="#FFFFFF"/>
+    <rect x="134" y="66" width="24" height="104" rx="5" fill="#E05520"/>
+    <path d="M58 105 L100 72 L124 88 L168 46" fill="none" stroke="#F28A3C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150 44 L170 44 L170 64" fill="none" stroke="#F28A3C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- curseur -->
+    <g transform="translate(160,150) rotate(-20)">
+      <path d="M0 0 L0 54 L14 41 L24 64 L34 60 L24 37 L42 37 Z" fill="#E05520" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="420" y="255" font-family="Inter" font-weight="900" font-size="104" fill="#E05520" letter-spacing="1">BIM <tspan fill="#0B1F4D">DIGITAL</tspan></text>
+  <rect x="424" y="282" width="615" height="4" rx="2" fill="#0B1F4D" opacity="0.15"/>
+  <text x="424" y="332" font-family="Inter" font-weight="700" font-size="25" fill="#32373C" letter-spacing="2.5">VOTRE BUSINESS, PROPULSÉ PAR LE DIGITAL</text>
+</svg>

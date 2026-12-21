@@ -1,0 +1,6 @@
+node_modules/
+cache/
+out/stills/
+out/*.wav
+out/*-silent.mp4
+out/render.log
